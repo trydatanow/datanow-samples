@@ -1,0 +1,41 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-04-18   Party: M. Pevensley
+Method: bridge, sounding reel; stations from IP on left bank; units metres
+Using meter #OTT-58214
+gage ht 1.618 m @ 08:05
+LEW is the wall at 9.0; depth there 0.13
+10.4 / 0.77 / 83 in 45.5 @ 2/10, 53 in 43.1 @ .8
+13.2 / 1.79 / 186 in 47.6 @ 0.2, 139 in 55.2 @ 0.8
+13.7 / 1.94 / 217 in 51.6 @ 2/10, 163 in 55.9 @ 80%
+15.2 / 2.26 / 192 in 41.7 @ two-tenths, 173 in 48.1 @ 8/10
+16.5 / 2.45 / 325 in 63.7 @ .2, 197 in 51.2 @ 80%
+17.6 / 2.54 / 289 in 53.3 @ .2, 195 in 47.6 @ 0.8
+18.8 / 2.58 / 346 in 62.1 @ 2/10, 216 in 53.3 @ 80%   <- scratch this, weed on cups
+18.8 / 2.58 / 350 in 62.1 @ .2, 219 in 53.3 @ 0.8
+20.6 / 2.51 / 350 in 58.0 @ 0.2, 273 in 61.3 @ .8   <- scratch this, weed on cups
+20.6 / 2.51 / 343 in 58.0 @ 0.2, 271 in 61.3 @ 8/10
+[crossed out] 21.5 / 2.45 / 284 in 47.6 @ 20%, 215 in 48.3 @ 0.8 / 5 deg off normal
+21.5 / 2.35 / 284 in 47.6 @ 20%, 222 in 48.3 @ eight-tenths / 5 deg off normal
+23.7 / 2.23 / 370 in 64.5 @ 0.2, 281 in 51.2 @ 0.6, 266 in 63.5 @ .8
+hit pier: first face 24.5 (2.15 deep), far face 25.8 (2.01 deep)
+26.8 / 1.92 / 288 in 53.9 @ 2/10, 242 in 63.2 @ 0.8
+VOID 28.0 / 1.82 / 345 in 69.2 @ 2/10, 309 in 68.3 @ 60%, 254 in 68.5 @ 80%
+28.0 / 1.82 / 351 in 69.2 @ two-tenths, 312 in 68.3 @ six-tenths, 261 in 68.5 @ .8
+28.9 / 1.76 / 265 in 57.9 @ 2/10, 243 in 72.3 @ .8
+VOID 29.6 / 1.72 / 234 in 51.0 @ 20%, 221 in 61.3 @ eight-tenths
+29.6 / 1.72 / 226 in 51.0 @ 20%, 212 in 61.3 @ 0.8
+30.4 / 1.65 / 257 in 56.1 @ 2/10, 138 in 44.3 @ 8/10
+30.9 / 1.61 / 175 in 42.0 @ two-tenths, 162 in 52.1 @ .8
+32.5 / 1.45 / 174 in 53.9 @ 2/10, 109 in 43.5 @ 0.8 / cos .98
+33.0 / 1.37 / 154 in 51.8 @ 0.2, 131 in 54.4 @ eight-tenths
+~~34.0 / 1.20 / 145 in 52.6 @ .2, 68 in 40.2 @ 8/10~~
+34.0 / 1.20 / 146 in 52.6 @ 2/10, 71 in 40.2 @ 8/10
+34.9 / 0.95 / 124 in 67.4 @ 0.2, 75 in 57.1 @ .8
+REW 36.5 (sloping bank, dry)
+Correction: depth at 10.4 = 0.87
+went back to 16.5 (meter fouled first time):
+16.5 / 2.45 / 311 in 60.6 @ 2/10, 184 in 48.1 @ 80%
+Correction: depth at 21.5 = 2.45
+Redo 28.9:
+28.9 / 1.76 / 250 in 54.8 @ 0.2, 238 in 69.2 @ 80%
+GH 1.636 m at 09:20

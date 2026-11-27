@@ -1,0 +1,18 @@
+Expense notes - Corisande Ivesdon - trip to Takaseno
+
+C6196: flights, return trip, seat upgrade USD 129 personal
+C6243: taxi
+C6245: taxi
+C6255: personal - please deduct
+C6210: breakfast, just me
+C6216: Quorvane dinner: me + four of theirs
+C6225: lunch w/ M. Tavenor, my 1/2 only, 3300 JPY of it was wine, Mirela paid the tip
+C6203: 2 nights
+C6226: Lumaris breakfast: me + three of theirs, forgot receipt
+C6233: lunch, split w/ B. Tolland, T. Quarlow and M. Dravant, my share 1/4, bar 2,540 yen not claimed
+C6240: ride-hail to client
+C6247: ride-hail to client
+L1: lunch w/ Marisette from Quorvane, bar 2680 yen not claimed, 15630 JPY, 10/27
+L2: dinner, split w/ M. Haverel, my share 1/2, Mirela paid the tip, 10/27, JPY 25,920
+L3: cab to the office, the 27th, 8160 yen
+L4: Tue: taxi back to hotel, 5,350 yen (receipt lost)

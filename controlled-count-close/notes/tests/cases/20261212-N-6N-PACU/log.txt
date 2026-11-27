@@ -1,0 +1,61 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / PACU
+Night shift 2026-12-12 1900 to 2026-12-13 0700
+
+#1 1901 T. Hollenby: start of shift, cabinets checked online
+#2 1919 Arvelle Nunwick: bay 1: Versed 2 mg/2 mL one vial pulled from PACU; giving 1 mg (1 mL)
+#3 1925 Brisande Edrington: PACU: wd morph x 1 bay 2 (giving 2 mg/0.5 mL)
+#4 1945 Edrington, B.: wasted half the carpuject (2 mg) from the bay 2 MSO4, w/ Treharne
+#5 1947 A. Nunwick: wasting 1mg (1mL) left from my 1919 pull. wit. V Treharne RPh
+#6 1957 Jessaly Esterby: pulled Versed 2mg/2mL qty 1 from 6 North for room 635, gave 1ml
+#7 2033 Treharne, V.: 6N cabinet screen cleaned, touch calibration ok
+#8 2116 J. Esterby: 6N - HYDROmorphone 2mg x 1 out for room 611, for a 0.25ml dose
+#9 2122 Zorabel Brockless: 6N - hydromorph 2 mg x1 out for rm636, 0.75ml ordered
+#10 2124 Brockless, Z.: waste from line #9: 0.5mg, Arvelle RN witnessed
+#11 2125 T. Hollenby: resolved discrepancy #6 Versed after review with nurse, no count change
+#12 2130 Jessaly Esterby: charge RN reviewed open items on PACU with pharmacy
+#13 2144 J. Esterby: room 611: dilaudid 2 mg x1 pulled from 6 North; for a 0.5mg dose
+#14 2148 J. Esterby: wasting 1.5 mg/0.75 mL left from entry 8. wit. Zorabel RN
+#15 2214 Brisande Edrington: withdrew hydromorph 2mg one carpujet (PACU cab) for bay 3, gave 1mg. half the carpuject (1 mg) waste in rx destroyer, w/ T Hollenby RPh
+#16 2252 Esterby, J.: #13 entered in error (dup of #8), disregard
+#17 2313 Brisande Edrington: withdrew morph 4mg/mL qty 1 (PACU cab) for bay 8, gave 3mg
+#18 2321 Edrington, B.: my 2313 pull waste - 1 mg, witness Valden
+#19 2329 Arvelle Nunwick: *late* 2119 - PACU: wd midaz 1mg/mL x1 bay 2 (dose 1 mg)
+#20 2329 Brisande Edrington: pulled morph 4 mg carpuject 1 carpuject from PACU for bay 8, dose 0.75ml
+#21 2337 B. Edrington: cabinet keys handed to relief RN for break, back at the cart
+#22 2341 A. Nunwick: wasting half the vial (1 mg) left from #19. wit. V Treharne
+#23 2352 Arvelle Nunwick: PACU: wd morphine x1 bay 3 (gave 3mg, 0.75mL), wasted 0.25ml, witness Brisande
+#24 0018 Grenhalt, Y.: 6N Dilaudid x3 pulled, sent to main pharmacy - lot recall
+#25 0049 Valden Treharne: #20 entered in error (dup of #17), disregard
+#26 0050 Arvelle Nunwick: withdrew fentanyl 100 mcg vial one vial (PACU cab) for bay 12, for 1.5ml dose
+#27 0137 B. Edrington: biomed called, PACU drawer 3 sticking, still usable
+#28 0138 T. Hollenby: PACU cabinet rebooted after network blip, back up 2 min later
+#29 0139 Grenhalt, Y.: transfer 4 Versed 6 North to PACU
+#30 0214 Arvelle Nunwick: pulled fentanyl x3 from PACU for bay 2, gave 150mcg
+#31 0225 Jessaly Esterby: 6N: wd oxycodone two tabs room 638 (10 mg ordered)
+#32 0225 Yselle Grenhalt: 6 North Roxicodone x1 pulled, sent to main pharmacy - expired
+#33 0228 Edrington, B.: received 3 midaz 2 mg/2 mL from 6 North (entry 29), loaded in PACU - 4 sent, 3 arrived
+#34 0255 Nunwick, A.: waste from #30: 0.5 mL, witness Yselle
+#35 0311 Grenhalt, Y.: pharmacy restock: 6N morphine x10
+#36 0320 T. Hollenby: pharmacy notified that 6 North is low on par, will check at next run
+#37 0332 Arvelle Nunwick: withdrew HM 1 carpuject (PACU cab) for bay 11, 1 mL ordered
+#38 0401 Nunwick, A.: took one vial Versed from PACU for bay 3. for 1ml dose
+#39 0410 Brockless, Z.: took one vial midaz 2mg/2mL from 6N for rm635. for a 1mg (1mL) dose
+#40 0427 A. Nunwick: remainder of entry 38 wasted (1ml), no second RN free, cosign later
+#41 0435 Zorabel Brockless: #39 waste - 1 mL, wit. T. Hollenby
+#42 0500 T. Hollenby: correction to #30: quantity should be 2, not 3
+#43 0512 Jessaly Esterby: pulled dilaudid 2mg 1 carpuject from 6N for rm617, pt refused dose
+#44 0526 Jessaly Esterby: 1 HYDROmorphone to return bin (from the rm 617 HYDROmorphone)
+#45 0548 A. Nunwick: removed one vial midazolam PACU for bay 9 - for 1 mg (1 mL) dose
+#46 0555 Brockless, Z.: removed qty 1 morph 4mg/mL 6N for rm 635 - gave 2 mg/0.5 mL
+#47 0555 Tobrin Hollenby: resolved discrepancy #34 Sublimaze after review with nurse, no count change
+#48 0607 Jessaly Esterby: took 1 vial lorazepam 2mg/mL from 6N for room 638. 0.5 mg ordered
+#49 0610 Jessaly Esterby: 6N: wd midaz 2 mg/2 mL qty 1 rm630 (2mg ordered)
+#50 0615 Nunwick, A.: wasting 1ml left from the bay 9 midazolam. w/ V. Treharne
+#51 0616 Treharne, V.: unit huddle, nothing for the log
+#52 0626 Esterby, J.: wasting 2 mg (1 mL) from #48. Zorabel Brockless witnessed
+#53 0628 Yselle Grenhalt: PACU restock MSO4 +13
+#54 0630 Edrington, B.: pulled midaz 2mg/2mL x1 from PACU for bay 3, dose 1 mg
+#55 0631 Brockless, Z.: the room 635 morph waste - 2 mg/0.5 mL, w/ T. Hollenby
+#56 0631 Edrington, B.: wasted 1 mL from the bay 3 versed, w/ Valden
+#57 0633 Nunwick, A.: PACU - morphine qty 1 out for bay 9, 0.25 mL ordered
+#58 0650 Arvelle Nunwick: wasting 4 mg from line #57. witnessed by Z. Brockless

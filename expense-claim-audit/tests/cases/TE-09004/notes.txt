@@ -1,0 +1,11 @@
+Expense notes - Kasimir Pradine - trip to Tamberlin
+
+C6435: dinner split three ways, 70.94 USD of it was wine
+C6445: parking
+C6448: rideshare
+C6437: breakfast split two ways, tip $10.19
+C6440: lunch
+C6430: hotel, 2 nights
+L1: Feb 5: breakfast, 30.68 USD
+L2: dinner, incl. wine 26.39 USD, incl. $24.87 tip, 2/4, 120.18 USD
+L3: mileage 3 Feb: 380 mi round trip to Tamberlin

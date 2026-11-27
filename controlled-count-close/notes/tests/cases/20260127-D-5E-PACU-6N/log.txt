@@ -1,0 +1,66 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU / 6N
+Day shift 2026-01-27 0700 to 1900
+
+#1 0702 D. Orwenby: start of shift, cabinets checked online
+#2 0800 Morvenna Ulverby: unit huddle, nothing for the log
+#3 0820 U. Drennick: took x1 fentaNYL 100 mcg/2 mL from 5 East for pt 516. gave 2ml, wasted 50 mcg, w/ Zorabel Dorrell
+#4 0841 Drennick, U.: #3 dose was charted as 2ml in error, correct dose is 50 mcg (1 mL)
+#5 0841 M. Brockless: PACU - Versed 2mg/2mL 1 vial out for bay 2
+#6 0841 D. Orwenby: par change: 2 morph out of 5E back to pharmacy
+#7 0849 Bevin Lorrimer: pharmacy restock: PACU morph 4 mg carpuject x6
+#8 0850 M. Ulverby: took x 1 ativan 2mg vial from 6 North for rm639. giving 1mg (0.5mL). wasted rest (1mg), no witness available, will get cosign
+#9 0853 Zorabel Dorrell: pulled fentanyl qty 1 from 5E for rm523, for 25mcg dose
+#10 0857 Nolwen Underhay: PACU - morphine x1 out for bay 5, for 2mg dose. wasted half the carpuject (2 mg), witness Dariel Orwenby RPh
+#11 0903 S. Varcoe: 6 North - oxy IR 5 mg x1 out for rm 607, giving 5mg
+#12 0918 Z. Dorrell: waste from #9: 1ml, no witness available, will get cosign
+#13 0956 Dariel Orwenby: witnessed waste for #12 (Zorabel Dorrell), cosigning
+#14 1012 Z. Dorrell: withdrew fentaNYL qty 1 (5E cab) for room 502, for 50 mcg (1 mL) dose
+#15 1013 U. Drennick: 5E printer jammed, label paper replaced
+#16 1044 Dorrell, Z.: pulled dilaudid qty 1 from 5 East for pt 500, for a 0.25ml dose
+#17 1050 Dorrell, Z.: wasted 50 mcg fentaNYL from #14, witnessed by Nolwen RN
+#18 1102 Dorrell, Z.: wasted 1.5mg from my 1044 HM, w/ Orwenby RPh
+#19 1104 Z. Dorrell: pulled oxycodone IR 5mg 1 tab from 5E for pt 500, dose 5 mg
+#20 1104 Nolwen Underhay: Late entry (0920): removed x 1 fentanyl PACU for bay 8 - 50 mcg ordered
+#21 1105 Brockless, M.: pulled morph 4mg two carpujects from PACU for bay 11, gave 6mg
+#22 1106 Bevin Lorrimer: 5E restock hydromorphone +8
+#23 1127 Brockless, M.: #21: wasted 1ml, no witness available, will get cosign
+#24 1131 Dariel Orwenby: resolved discrepancy #12 after review with nurse, no count change
+#25 1140 Nolwen Underhay: PACU - midaz 1mg/mL 1 vial out for bay 11, dose 1mg (1mL)
+#26 1149 Saffrel Varcoe: took one vial midazolam 2 mg/2 mL from 6N for rm 625. dose 0.5 mL; 1.5ml wasted, witness Dariel (late entry, happened at 0918)
+#27 1155 Mabriel Brockless: took x 1 fentanyl from PACU for bay 3. gave 1 mL, wasted rest (half the vial, 50 mcg), witnessed by D. Orwenby
+#28 1202 Orwenby, D.: pharmacy restock: PACU morphine 4 mg x8
+#29 1204 Lorrimer, B.: transfer 2 morphine 4mg 5E to PACU
+#30 1224 U. Norbrook: 5E - oxy IR 5mg two tabs out for room 502, for a 10mg dose
+#31 1227 Z. Dorrell: LATE ENTRY for 1131: pt 502: Roxicodone IR 5mg x2 pulled from 5 East; 10mg ordered
+#32 1251 Zorabel Dorrell: took x 1 Dilaudid 2 mg/mL from 5 East for room 510. dose 0.75ml
+#33 1255 Nolwen Underhay: rec'd transfer #29: 2 morphine 4mg/1mL into PACU
+#34 1257 Dariel Orwenby: resolved discrepancy #20 fentaNYL after review with nurse, no count change
+#35 1306 Lorrimer, B.: outdated: 1 oxycodone-APAP out of 5E back to pharmacy
+#36 1322 Varcoe, S.: withdrew ativan 2mg vial qty 1 (6 North cab) for rm 639, for 0.25ml dose
+#37 1332 Bevin Lorrimer: loaded 6 HM into 6N
+#38 1333 Ulverby, M.: 6N: wd Ativan 2mg x 1 rm626 (giving 1mg, 0.5mL)
+#39 1337 S. Varcoe: late entry, actual time 1110. took one tab oxy IR 5 mg from 6N for room 626.
+#40 1340 Dorrell, Z.: remainder of the 12:51 pull wasted (0.25 mL), Nolwen Underhay witnessed
+#41 1347 Zorabel Dorrell: room 521: Sublimaze x2 pulled from 5 East; for a 150 mcg dose, wasted rest (50mcg), witnessed by Dariel Orwenby
+#42 1356 Underhay, N.: pulled fentaNYL 50 mcg/mL one vial from PACU for bay 7, giving 50 mcg; wasted rest (50 mcg, 1 mL), w/ U Drennick
+#43 1400 Underhay, N.: PACU: wd HM 2 mg x1 bay 4 (1 mg ordered); 1mg waste in rx destroyer, D. Orwenby RPh witnessed
+#44 1404 Dorrell, Z.: withdrew MSO4 1 carpuject (5E cab) for rm502, 2mg (0.5mL) ordered, 0.5 mL waste in rx destroyer, witnessed by Dorrell
+#45 1405 Ulverby, M.: remainder of entry 38 wasted (1 mg/0.5 mL), wit. Dariel RPh
+#46 1405 Varcoe, S.: wasted 0.75 mL from the rm 639 ativan, witness Ursel
+#47 1430 D. Orwenby: fire drill on the floor, cabinets locked during drill
+#48 1457 Zorabel Dorrell: correction #44 - waste witness N Underhay (not Zorabel Dorrell)
+#49 1508 M. Brockless: took x 1 Versed 1mg/mL from PACU for bay 11. dose 1 mL. 1 mL waste in rx destroyer, witness Nolwen Underhay
+#50 1559 Ulverby, M.: pulled Ativan 2mg/mL qty 1 from 6N for room 625, dose 0.5ml; remaining 1mg (0.5mL) wasted, w/ D. Orwenby RPh
+#51 1602 Z. Dorrell: pt 521: Percocet 5/325mg 2 tabs pulled from 5E
+#52 1603 M. Brockless: transfer 1 Versed 2 mg/2 mL PACU to 6N
+#53 1644 Ulverby, M.: 6N - Ativan 2mg/mL qty 1 out for rm 612, giving 0.5ml. 1 mg wasted, Saffrel Varcoe witnessed
+#54 1729 N. Underhay: PACU - fent 100 mcg/2 mL qty 1 out for bay 7, 50 mcg ordered; wasted 50 mcg (1 mL), w/ M Brockless
+#55 1754 Ulverby, M.: 6N recieved 1 versed from PACU, transfer #52
+#56 1756 Saffrel Varcoe: 6 North: wd morphine one carpuject rm 607
+#57 1803 Brockless, M.: bay 1: midaz one vial pulled from PACU
+#58 1833 Z. Dorrell: withdrew morph 4mg/1mL x 1 (5E cab) for room 516, held, pt refused
+#59 1839 Ursel Drennick: 5E: wd dilaudid 2 mg x1 rm502 (gave 1.5mg, 0.75mL)
+#60 1840 Drennick, U.: wasted 0.5 mg/0.25 mL hydromorph from entry 59, witnessed by Zorabel Dorrell
+#61 1842 Z. Dorrell: 1 unopened MSO4 back in pocket, from line #58
+#62 1849 M. Brockless: *late* 1752 - PACU: wd Sublimaze 1 vial bay 4 (gave 1.5 mL)
+#63 1850 M. Brockless: wasting 25 mcg left from #62. witnessed by Nolwen Underhay RN

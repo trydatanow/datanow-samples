@@ -1,0 +1,40 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-06-03   Party: J. Aubry / S. Quillan
+Method: wading, tag line; stations from IP on left bank; units metres
+Meter s/n SW-772
+GH 2.890 m at 12:06
+LEW 0.9 (sloping bank, dry)
+1.3 / 0.26 / 25 in 52.8 @ six-tenths
+2.6 / 0.63 / 57 in 45.1 @ six-tenths
+3.0 / 0.72 / 82 in 60.3 @ six-tenths
+3.6 / 0.83 / 91 in 48.1 @ two-tenths, 86 in 52.1 @ 60%, 70 in 54.6 @ 80%
+4.1 / 0.80 / 124 in 58.1 @ 2/10, 73 in 43.3 @ .6, 63 in 40.3 @ 0.8
+~~4.1 / 0.90 / 131 in 58.1 @ 0.2, 81 in 43.3 @ .6, 64 in 40.3 @ 8/10~~
+4.8 / 0.89 / 100 in 45.8 @ 20%, 93 in 57.7 @ .8
+5.1 / 0.95 / 138 in 58.6 @ 20%, 81 in 48.6 @ .8 / angle coeff .91
+5.4 / 0.94 / 91 in 41.8 @ 0.2, 136 in 69.1 @ 60%, 114 in 66.8 @ 0.8
+5.9 / 0.92 / 128 in 52.4 @ 2/10, 97 in 56.2 @ 8/10 / 8 deg off normal
+from here on meter 21447
+6.3 / 0.90 / 67 in 63.5 @ 0.2, 46 in 58.7 @ eight-tenths / cf .96
+(disregard) 6.8 / 0.85 / 62 in 59.3 @ two-tenths, 33 in 50.5 @ 80%
+6.8 / 0.85 / 63 in 59.3 @ 20%, 40 in 50.5 @ 80%
+7.1 / 0.83 / 74 in 69.8 @ 0.2, 51 in 58.5 @ .6, 36 in 49.0 @ 80% / angle coeff .94
+7.4 / 0.80 / 69 in 67.8 @ 2/10, 46 in 61.3 @ .8
+[crossed out] 7.5 / 0.80 / 73 in 67.8 @ .2, 55 in 61.3 @ eight-tenths
+GH 2.887 m at 1:00 pm
+7.7 / 0.77 / 50 in 49.6 @ 0.2, 36 in 47.6 @ 0.8
+8.5 / 0.76 / 32 in 40.8 @ 0.6
+1:07 pm gage reads 2.886 m
+9.1 / 0.66 / 41 in 45.7 @ 0.6
+9.1 again:
+9.1 / 0.66 / 34 in 42.6 @ 6/10
+10.1 / 0.60 / 37 in 58.9 @ 60%
+10.7 / 0.56 / 26 in 49.1 @ six-tenths
+11.1 / 0.50 / 32 in 62.8 @ .6
+11.6 / 0.43 / 17 in 40.2 @ six-tenths
+12.0 / 0.34 / 12 in 40.2 @ six-tenths
+REW @ 12.6 depth 0
+Correction: depth at 4.1 = 0.90
+4.8 depth should have been 0.94
+Correction: depth at 8.5 = 0.71
+gage ht 2.885 m @ 1:29 pm

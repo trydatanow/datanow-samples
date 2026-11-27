@@ -1,0 +1,81 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / ICU / 5E
+Night shift 2026-06-01 1900 to 2026-06-02 0700
+
+#1 1902 Bevin Kirtlow: CS log opened for shift
+#2 1911 Quarmby, U.: 5E - fentaNYL 100mcg qty 1 out for rm507, giving 1 mL
+#3 1914 D. Gorrick: withdrew morph qty 1 (ICU cab) for bed 5
+#4 1916 Bramscott, V.: took x1 hydromorphone from 6 North for room 616. 2 mg (1 mL) ordered
+#5 1920 Gorrick, D.: removed 1 carpuject MSO4 4 mg carpuject ICU for bed 5 - gave 0.25 mL
+#6 1927 Jestock, R.: removed 2 tabs oxy IR 5 mg 5 East for rm 528 - giving 5mg, waste 5 mg witness Bramscott RN
+#7 1930 Dariel Gorrick: ICU: wd versed 1mg/mL one vial bed 14 (0.5ml ordered)
+#8 1932 Jestock, R.: withdrew hydromorphone 2mg x1 (5 East cab) for rm 522, dose 0.5mg; 1.5mg waste in rx destroyer, w/ V Bramscott RN
+#9 1933 Ulvenne Quarmby: 5 East: wd oxy/APAP 5-325 1 tab rm 526 (giving 5 mg)
+#10 1935 Brisande Drennick: pt 633: oxy two tabs pulled from 6N; for 7.5 mg dose, wasted half a tab, wit. Bevin Kirtlow
+#11 1943 R. Orwenby: transfer 3 midaz 2mg vial ICU to 6N
+#12 1945 D. Gorrick: remainder of entry 5 wasted (3mg), wit. Bevin RPh
+#13 1949 Quarmby, U.: line #2 waste - half the vial (50 mcg), Bevin witnessed
+#14 1959 D. Gorrick: waste from #7: 1.5 mg, w/ Kirtlow
+#15 2021 Dariel Gorrick: LATE ENTRY for 1924: removed x 1 ativan 2 mg/mL ICU for bed 19 - gave 1mg; remaining 1mg wasted, witnessed by L. Ivarsen
+#16 2022 O. Tolhurst: loaded 11 HYDROmorphone 2mg/mL into 5E
+#17 2025 Rhosyn Orwenby: 6N cabinet rebooted after network blip, back up 2 min later
+#18 2036 B. Drennick: rm633: morphine 4 mg x1 pulled from 6N; for a 0.25 mL dose
+#19 2054 Brisande Drennick: 6N received 3 Versed 1mg/mL from ICU, transfer entry 11
+#20 2101 Ulvenne Quarmby: 5E: wd oxy IR 5mg 1 tab room 516 (gave 2.5mg)
+#21 2109 Lavisse Ivarsen: pharmacy notified that ICU is low on par, will check at next run
+#22 2122 B. Drennick: waste from line #18: 3 mg/0.75 mL, Bevin Kirtlow witnessed
+#23 2124 Quarmby, U.: remainder of the pt 516 oxyCODONE wasted (half a tab), w/ Rovena Jestock
+#24 2148 Ulvenne Quarmby: withdrew morphine 4mg x1 (5E cab) for rm507, for 0.5ml dose, wasted rest (half the carpuject, 2 mg), no witness available, will get cosign
+#25 2218 D. Gorrick: withdrew fentaNYL one vial (ICU cab) for bed 3, dose 2ml
+#26 2221 Kirtlow, B.: witnessed waste for #24 (U Quarmby), cosigning
+#27 2238 D. Gorrick: ICU - Ativan 2mg/mL x1 out for bed 10, for 0.5 mg dose
+#28 2238 Ulvenne Quarmby: took x2 oxy 5 mg from 5E for rm 517. dose 5 mg
+#29 2303 Ulvenne Quarmby: 1 Roxicodone to return bin (from entry 28)
+#30 2326 Gorrick, D.: waste from #27: 0.75 mL, witnesed by R. Orwenby
+#31 2345 Valden Bramscott: removed x1 Roxicodone 5mg 6 North for room 637 - gave 7.5 mg
+#32 0002 Oderin Tolhurst: 6N restock versed +6
+#33 0021 R. Jestock: withdrew MSO4 1 carpujet (5E cab) for rm507, for a 1 mL dose
+#34 0022 Bevin Kirtlow: pharmacy restock: ICU fentanyl x14
+#35 0033 Bramscott, V.: waste from the rm 637 oxy IR: 1/2 tab, wit. L Ivarsen
+#36 0034 B. Drennick: transfer 2 hydromorphone 6 North to 5E
+#37 0112 Gorrick, D.: removed 1 vial lorazepam 2 mg/mL ICU for bed 4 - 0.5 mL ordered
+#38 0117 R. Orwenby: withdrew Dilaudid 2 mg qty 1 (ICU cab) for bed 5, for 2mg (1mL) dose (late entry, happened at 2302)
+#39 0123 Lavisse Ivarsen: amend #31: quantity 2
+#40 0134 Dariel Gorrick: wasting 1 mg left from my 0112 pull. witnesed by V Bramscott
+#41 0219 Ulvenne Quarmby: rec'd transfer entry 36: 2 dilaudid 2mg/mL into 5E
+#42 0229 U. Quarmby: withdrew oxy IR 5mg three tabs (5E cab) for pt 528, gave 7.5 mg; half a tab wasted, wit. Lavisse Ivarsen
+#43 0248 Dariel Gorrick: ICU - Sublimaze 100 mcg/2 mL x1 out for bed 3, 25 mcg (0.5 mL) ordered. remaining 1.5 mL wasted, w/ Valden Bramscott RN
+#44 0256 U. Quarmby: took one carpuject dilaudid 2 mg/1 mL from 5E for rm528. dose 1mg
+#45 0308 Ulvenne Quarmby: 5E - HYDROmorphone 2mg/mL x 1 out for room 528, 1mg ordered
+#46 0324 Ulvenne Quarmby: wasting half the carpuject (1 mg) left from the 0256 pull. cosign pending
+#47 0329 Ivarsen, L.: #45 entered in error (dup of #44), disregard
+#48 0337 Rovena Jestock: unit huddle, nothing for the log
+#49 0403 Bramscott, V.: pt 627: morphine x 1 pulled from 6 North; 4 mg ordered, 2mg wasted after dose, witness Bevin Kirtlow
+#50 0404 Rhosyn Orwenby: ICU: wd Sublimaze 100mcg one vial bed 19 (dose 1.5ml)
+#51 0427 Oderin Tolhurst: 6 North printer jammed, label paper replaced
+#52 0430 Tolhurst, O.: pharmacy restock: 5E fentanyl 100 mcg/2 mL x9
+#53 0439 Rhosyn Orwenby: remainder of line #50 wasted (0.5 mL), w/ B. Kirtlow
+#54 0443 D. Gorrick: ICU - HYDROmorphone qty 1 out for bed 5, for a .25mg dose; waste 1.75mg (0.875mL) wit. V Bramscott
+#55 0455 B. Kirtlow: co-sign for Ulvenne Quarmby's waste at #46
+#56 0456 Valden Bramscott: withdrew morph x 1 (6 North cab) for pt 638
+#57 0456 Rhosyn Orwenby: bed 14: lorazepam 2mg qty 1 pulled from ICU; 1mg (0.5mL) ordered; remaining half the vial (1 mg) wasted, no second RN free, cosign later
+#58 0507 Drennick, B.: removed x1 Ativan 6N for rm633 - gave 1mg, half the vial (1 mg) wasted, Bevin Kirtlow witnessed (late entry, happened at 02:52)
+#59 0509 Bramscott, V.: withdrew oxy 5mg x2 (6 North cab) for rm 616, 7.5 mg ordered
+#60 0514 V. Bramscott: took two tabs oxyCODONE from 6N for room 627. gave 5 mg
+#61 0533 R. Jestock: LATE ENTRY for 0418: withdrew MSO4 4 mg carpuject 1 carpuject (5 East cab) for rm516, dose 1mg
+#62 0538 Bramscott, V.: wasting half a tab left from #59. Valden witnessed
+#63 0538 Ivarsen, L.: amend #42: number pulled 2
+#64 0547 V. Bramscott: line #60: one Roxicodone into the return bin, sealed
+#65 0559 Valden Bramscott: pulled oxyCODONE 5 mg 1 tab from 6N for pt 609, 2.5mg ordered
+#66 0559 R. Jestock: #61 waste - 3 mg, witness U Quarmby
+#67 0610 Orwenby, R.: withdrew Sublimaze 100mcg x1 (ICU cab) for bed 5, giving 50mcg
+#68 0610 Lavisse Ivarsen: resolved discrepancy #62 after review with nurse, no count change
+#69 0612 Dariel Gorrick: ICU - fent 100mcg x 1 out for bed 19, 25 mcg ordered, waste 75 mcg (1.5 mL) V Bramscott witnessed
+#70 0616 U. Quarmby: withdrew fentanyl qty 1 (5 East cab) for pt 528, giving 25mcg; waste 1.5 mL w/ B. Kirtlow
+#71 0620 Bramscott, V.: took qty 1 Versed from 6N for room 627. gave 1 mg (1 mL)
+#72 0633 R. Jestock: LATE ENTRY for 0542: pulled fentaNYL x 1 from 5E for room 522, dose 0.5ml. 75mcg waste in rx destroyer, witnessed by V Bramscott RN
+#73 0635 Ivarsen, L.: loaded 11 dilaudid 2 mg/1 mL into 6N
+#74 0640 Rovena Jestock: fire drill on the floor, cabinets locked during drill
+#75 0644 Valden Bramscott: waste from the rm 627 versed: .5mg, witness B. Drennick
+#76 0645 Valden Bramscott: the pt 609 oxy waste - 1/2 tab, wit. Valden Bramscott
+#77 0651 R. Orwenby: wasted 1 mL fentaNYL from entry 67, w/ Bramscott
+#78 0654 Bramscott, V.: re #76: waste witness charted Valden in error, actual R. Orwenby

@@ -1,0 +1,36 @@
+Q-meas HS-204 -- Corvin Ck at Haddow Br
+Date 2026-06-17   Party: J. Aubry / S. Quillan
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter OTT-58214 (spin test ok)
+Gauge 2.196 m 08:14
+water's edge right bank 22.3, nil depth
+21.5 / 0.20 / 67 in 45.1 @ .6
+21.0 / 0.25 / 143 in 69.0 @ 60%
+20.6 / 0.30 / 170 in 62.3 @ six-tenths / angle 8 deg
+19.2 / 0.38 / 219 in 56.5 @ 6/10
+18.3 / 0.42 / 236 in 56.9 @ 0.6
+17.7 / 0.44 / 211 in 42.3 @ 6/10
+16.1 / 0.48 / 367 in 66.9 @ six-tenths
+15.0 / 0.51 / 416 in 68.6 @ 0.6
+14.4 / 0.53 / 439 in 68.5 @ six-tenths / 10° to normal
+13.9 / 0.55 / 271 in 43.7 @ six-tenths
+13.2 / 0.58 / 336 in 52.4 @ .6
+12.6 / 0.60 / 327 in 50.3 @ 6/10
+(disregard) 12.6 / 0.60 / 328 in 50.3 @ six-tenths
+11.8 / 0.63 / 358 in 54.9 @ 6/10
+tag line & rod in feet from here on
+36.5 / 2.15 / 304 in 46.1 @ six-tenths
+GH 7.21 ft at 9:07 am
+33.5 / 2.20 / 327 in 50.9 @ 60%
+28.5 / 2.20 / 391 in 66.7 @ 6/10
+(disregard) 28.0 / 2.20 / 383 in 66.7 @ .6
+25.5 / 2.15 / 374 in 68.6 @ 60%
+23.5 / 2.05 / 275 in 54.1 @ .6
+21.0 / 1.85 / 278 in 53.7 @ .6
+21.0 / 1.85 / 272 in 53.7 @ 6/10   <- scratch this, weed on cups
+18.0 / 1.60 / 284 in 63.8 @ 6/10 / ang coef 0.97
+11.5 / 0.85 / 94 in 41.9 @ .6
+9.5 / 0.55 / 90 in 61.8 @ six-tenths
+9.0 / 0.55 / 85 in 61.8 @ 6/10   <- scratch this, weed on cups
+water's edge left bank 7.5, nil depth
+gage ht 7.22 ft @ 09:44

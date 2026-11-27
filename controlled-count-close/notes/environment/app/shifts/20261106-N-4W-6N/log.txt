@@ -1,0 +1,37 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / 6N
+Night shift 2026-11-06 1900 to 2026-11-07 0700
+
+#1 1902 Y. Fallbrook: 4W cabinet screen cleaned, touch calibration ok
+#2 1902 L. Kirtlow: start of shift, cabinets checked online
+#3 2127 Belisande Orchardson: charge RN reviewed open items on 4W with pharmacy
+#4 2138 R. Stanforth: 4W: wd HYDROmorphone 2mg x1 room 424 (giving 0.5mg)
+#5 2217 F. Mossop: 4W: wd lorazepam 2mg x1 room 409 (0.5mg ordered), waste 1.5 mg no witness available, will get cosign
+#6 2224 R. Stanforth: waste from #4: 0.75 mL, witness Fallbrook
+#7 2259 Rovena Stanforth: pulled oxycodone/APAP x1 from 4W for rm 424, dose 5 mg
+#8 0033 Belisande Orchardson: removed x1 versed 6N for rm 620 - giving 0.5mg
+#9 0035 Lavisse Kirtlow: witnessed waste for #5 (F. Mossop), cosigning
+#10 0049 Esmery Gastrell: removed x1 HYDROmorphone 2 mg 6N for room 620 - dose 0.5mg
+#11 0112 E. Gastrell: waste from #10: 1.5 mg, w/ L. Kirtlow
+#12 0117 R. Stanforth: LATE ENTRY for 0015: pulled dilaudid 2mg/mL x1 from 4W for room 425, 0.125 mL ordered, wasted 1.75mg, w/ Mossop
+#13 0123 Belisande Orchardson: waste from #8: 1.5mg, witness Kirtlow
+#14 0144 Y. Fallbrook: transfer 3 morphine 4 mg 6N to 4W
+#15 0152 E. Gastrell: removed x1 dilaudid 6N for room 600 - giving 0.25mg
+#16 0154 F. Mossop: pulled perc 5-325 1 tab from 4W for rm 439, dose 5 mg
+#17 0206 Farrion Mossop: removed 1 tab oxycodone/APAP 5-325 4W for rm 439 - dose 5 mg
+#18 0215 Rovena Stanforth: rec'd transfer #14: 3 morphine into 4W
+#19 0237 Esmery Gastrell: wasted 0.875 mL HYDROmorphone from #15, w/ R. Stanforth
+#20 0239 Farrion Mossop: #17 entered in error (dup of #16), disregard
+#21 0324 R. Stanforth: removed 1 carpuject hydromorphone 2mg/mL 4W for room 437 - 0.125 mL ordered, waste 2 mg w/ L. Kirtlow
+#22 0352 Lavisse Kirtlow: loaded 10 ativan 2 mg/mL into 4W
+#23 0357 B. Orchardson: LATE ENTRY for 0319: pulled ativan x1 from 6N for rm 620, giving 1mg. wasted 1.5mg, witness R. Stanforth
+#24 0445 Belisande Orchardson: 6N: wd oxycodone 1 tab room 625 (giving 2.5 mg). half tab wasted, w/ Gastrell
+#25 0458 Lavisse Kirtlow: cabinet keys handed to relief RN for break, back at the cart
+#26 0510 E. Gastrell: pulled lorazepam 2mg x1 from 6N for rm 616, 0.5 mL ordered
+#27 0523 Lavisse Kirtlow: resolved discrepancy #21 HYDROmorphone after review with nurse, no count change
+#28 0548 E. Gastrell: waste from #26: 1 mg, witness R. Stanforth
+#29 0554 B. Orchardson: 6N: wd lorazepam 2 mg/mL x1 room 616 (giving 2mg)
+#30 0554 Yselle Fallbrook: loaded 11 oxycodone into 6N
+#31 0557 E. Gastrell: removed 1 carpuject hydromorphone 2 mg 6N for rm 632 - 0.25 mL ordered
+#32 0604 B. Orchardson: removed x1 ativan 2 mg/mL 6N for room 625 - 1 mL ordered
+#33 0635 E. Gastrell: waste from #31: 0.75 mL, w/ Stanforth
+#34 0639 R. Stanforth: removed 1 carpuject morph 4W for room 413 - giving 4mg

@@ -1,0 +1,14 @@
+Expense notes - Zenobia Olesko - trip to Mireval
+
+C5848: flights, return trip
+C5852: breakfast, no receipt
+C5854: Brindlewick dinner: me + three of theirs, tip was €26,25
+C5860: train to the client site
+L1: lunch split four ways, 132.42€, 4/11
+L2: taxi, EUR 4.91, the 11th, lost the receipt
+L3: paid cash Saturday: rideshare, 35.35 EUR
+L4: €51.35 taxi to the airport on 11 Apr
+L5: mileage Sat: 79 mi, home to airport, return drive included
+L6: fix line 2: total 9.82€
+L7: paid cash Saturday: lunch split 4 ways (S. Zorrin, N. Quellan and M. Odrisk), €132.42
+L8: L7 was a mistake, delete it

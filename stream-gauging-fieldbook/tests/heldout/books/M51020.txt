@@ -1,0 +1,85 @@
+Q-meas HS-117 -- Larch Run blw Tolley Mill
+Date 2026-06-06   Party: J. Aubry / S. Quillan
+Method: bridge, sounding reel; stations from IP on left bank; units metres
+current meter 21447 (spin test ok)
+GH 3.455 m at 11:21
+LEW @ 3.2 depth 0
+Vert at 8.0, depth 1.64
+    .2  42 rev  44.1 sec
+    0.8  48 rev  63.0 sec
+Vert at 10.2, depth 2.11
+    2/10  87 rev  66.2 sec
+    0.6  51 rev  43.0 sec
+    0.8  49 rev  54.0 sec
+Vert at 11.4, depth 2.32
+    2/10  62 rev  43.9 sec
+    80%  65 rev  58.6 sec
+Vert at 12.7, depth 2.53
+    20%  106 rev  64.0 sec
+    8/10  56 rev  46.8 sec
+Vert at 15.4, depth 2.83
+    .2  114 rev  65.4 sec
+    eight-tenths  68 rev  49.7 sec
+Vert at 17.1, depth 2.94
+    .2  108 rev  57.8 sec
+    .8  95 rev  68.0 sec
+Vert at 19.4, depth 2.98
+    0.2  90 rev  42.6 sec
+    8/10  89 rev  63.2 sec
+Vert at 20.9, depth 2.96
+    .2  102 rev  48.1 sec
+    8/10  66 rev  42.3 sec
+Vert at 23.0, depth 2.87
+    2/10  121 rev  56.9 sec
+    80%  68 rev  43.7 sec
+Vert at 24.0, depth 2.81
+    .2  123 rev  58.0 sec
+    eight-tenths  88 rev  56.9 sec
+Vert at 24.9, depth 2.75
+    2/10  102 rev  51.6 sec
+    .6  93 rev  48.9 sec
+    eight-tenths  74 rev  50.5 sec
+hit pier: first face 25.7 (2.69 deep), far face 26.9 (2.60 deep)
+Vert at 27.7, depth 2.54
+    20%  85 rev  46.3 sec
+    .8  65 rev  44.6 sec
+gage ht 3.465 m @ 12:02
+Vert at 29.0, depth 2.44
+    .2  117 rev  62.5 sec
+    six-tenths  88 rev  53.1 sec
+    .8  80 rev  53.4 sec
+Vert at 32.3, depth 2.22
+    .2  109 rev  57.5 sec
+    8/10  64 rev  51.6 sec
+Vert at 34.7, depth 2.08
+    two-tenths  96 rev  54.7 sec
+    8/10  65 rev  53.1 sec
+Vert at 36.1, depth 2.01
+    two-tenths  78 rev  49.6 sec
+    8/10  71 rev  65.6 sec
+Sta 36.2: d=2.01; 0.2 83r 49.6s; .8 71r 65.6s   <- scratch this, weed on cups
+Vert at 37.3, depth 1.96
+    two-tenths  71 rev  46.8 sec
+    0.8  64 rev  58.8 sec
+(disregard) Sta 37.4: d=1.96; 2/10 72r 46.8s; 80% 58r 58.8s
+gage ht 3.469 m @ 12:19
+Vert at 38.0, depth 1.92
+    .2  100 rev  67.6 sec
+    80%  52 rev  46.7 sec
+Vert at 39.1, depth 1.85
+    two-tenths  60 rev  45.6 sec
+    eight-tenths  53 rev  52.0 sec
+Vert at 40.1, depth 1.79
+    2/10  56 rev  43.1 sec
+    .8  64 rev  63.6 sec
+Vert at 41.7, depth 1.65
+    0.2  54 rev  50.1 sec
+    .8  52 rev  60.9 sec
+Vert at 42.9, depth 1.51
+    .2  62 rev  60.2 sec
+    .8  39 rev  56.8 sec
+Vert at 44.4, depth 1.28
+    .2  45 rev  53.5 sec
+    0.8  33 rev  60.6 sec
+water's edge right bank 48.0, nil depth
+GH 3.476 m at 12:48

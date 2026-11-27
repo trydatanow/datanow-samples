@@ -1,0 +1,114 @@
+Q-meas HS-251 -- Mistle R nr Penwick
+Date 2026-09-28   Party: M. Pevensley
+Method: bridge, sounding reel; stations from IP on left bank; units metres
+Using meter #21447
+gage ht 1.131 m @ 11:19
+LEW @ 10.8 depth 0
+Vert at 16.4, depth 1.22
+    0.2  25 rev  42.4 sec
+    0.6  29 rev  55.4 sec
+    0.8  23 rev  51.0 sec
+    cf .97
+Vert at 20.4, depth 1.75
+    2/10  58 rev  65.9 sec
+    eight-tenths  34 rev  48.1 sec
+Vert at 22.4, depth 1.99
+    two-tenths  63 rev  57.3 sec
+    .8  46 rev  61.7 sec
+    10 deg off normal
+~~Sta 22.4: d=1.99; 0.2 68r 57.3s; eight-tenths 38r 61.7s (10° to normal)~~
+Vert at 25.6, depth 2.32
+    20%  67 rev  58.0 sec
+    eight-tenths  42 rev  50.7 sec
+Vert at 27.4, depth 2.50
+    .2  69 rev  54.0 sec
+    .8  38 rev  41.4 sec
+    angle 5 deg
+Vert at 30.8, depth 2.77
+    20%  86 rev  59.0 sec
+    6/10  65 rev  48.9 sec
+    .8  70 rev  64.8 sec
+    cos .98
+Vert at 33.0, depth 2.91
+    two-tenths  93 rev  58.3 sec
+    0.8  51 rev  45.4 sec
+Vert at 36.1, depth 3.07
+    .2  91 rev  58.3 sec
+    0.8  53 rev  43.7 sec
+Vert at 40.7, depth 3.20
+    20%  89 rev  43.3 sec
+    eight-tenths  95 rev  70.8 sec
+Vert at 42.3, depth 3.22
+    .2  112 rev  59.9 sec
+    six-tenths  97 rev  58.2 sec
+    0.8  76 rev  57.9 sec
+Vert at 47.8, depth 3.19
+    2/10  111 rev  60.1 sec
+    eight-tenths  62 rev  45.1 sec
+Vert at 50.6, depth 3.08
+    0.2  121 rev  63.1 sec
+    .8  89 rev  69.3 sec
+Vert at 52.2, depth 3.08
+    two-tenths  111 rev  56.0 sec
+    80%  69 rev  47.4 sec
+pier from 56.2 (d 2.94) to 57.5 (d 2.89)
+VOID Sta 59.6: d=2.80; .2 125r 66.1s; 80% 63r 44.5s (25 deg off normal)
+Vert at 59.6, depth 2.80
+    2/10  128 rev  66.1 sec
+    .8  62 rev  44.5 sec
+    ang 25°
+Vert at 64.6, depth 2.61
+    two-tenths  110 rev  58.9 sec
+    80%  91 rev  63.6 sec
+Vert at 66.7, depth 2.53
+    2/10  107 rev  58.5 sec
+    .6  86 rev  51.2 sec
+    .8  80 rev  60.0 sec
+Vert at 68.6, depth 2.46
+    0.2  139 rev  71.2 sec
+    8/10  93 rev  68.9 sec
+    coef 0.99
+Vert at 71.3, depth 2.37
+    .2  95 rev  60.1 sec
+    eight-tenths  70 rev  61.8 sec
+Vert at 74.8, depth 2.27
+    2/10  97 rev  59.6 sec
+    .8  55 rev  48.2 sec
+Vert at 86.4, depth 1.94
+    two-tenths  78 rev  67.8 sec
+    eight-tenths  44 rev  47.3 sec
+Vert at 88.4, depth 1.85
+    0.2  62 rev  56.1 sec
+    80%  32 rev  41.3 sec
+Vert at 90.8, depth 1.73
+    20%  63 rev  58.8 sec
+    eight-tenths  41 rev  56.2 sec
+~~Sta 90.8: d=1.73; 2/10 65r 58.8s; .8 38r 56.2s~~
+Vert at 93.1, depth 1.58
+    2/10  40 rev  45.4 sec
+    80%  28 rev  41.6 sec
+    cos .99
+Vert at 97.1, depth 1.23
+    .2  27 rev  44.0 sec
+    8/10  30 rev  68.7 sec
+REW 102.9 depth 0.09 (wall)
+Redo 40.7:
+Vert at 40.7, depth 3.20
+    0.2  76 rev  40.2 sec
+    .8  84 rev  67.7 sec
+NB depth @ 50.6 misread, s/b 3.13
+Redo 64.6:
+Vert at 64.6, depth 2.61
+    20%  104 rev  55.8 sec
+    0.8  77 rev  60.5 sec
+66.7 again:
+Vert at 66.7, depth 2.53
+    2/10  99 rev  55.4 sec
+    60%  75 rev  48.1 sec
+    .8  73 rev  56.9 sec
+Redo 68.6:
+Vert at 68.6, depth 2.46
+    .2  124 rev  68.1 sec
+    80%  81 rev  65.8 sec
+    cos .99
+12:53 gage reads 1.124 m

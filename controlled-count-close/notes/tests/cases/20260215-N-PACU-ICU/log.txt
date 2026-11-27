@@ -1,0 +1,39 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / ICU
+Night shift 2026-02-15 1900 to 2026-02-16 0700
+
+#1 1901 Valden Corrander: shift opened, CS keys received
+#2 1916 S. Drennick: pulled morphine 2 carpujects from PACU for bay 13, dose 1.5 mL. 2mg wasted, witness B. Varcoe
+#3 2011 Elvarra Gastrell: pulled fent x2 from ICU for bed 2, held, pt refused
+#4 2027 E. Gastrell: pulled versed 2mg/2mL 2 vials from ICU for bed 17, 1 mg ordered
+#5 2043 Elvarra Gastrell: returned 2 fentanyl to stock, unopened, from #3
+#6 2116 E. Gastrell: waste from #4: 1 mL, no witness available, will get cosign
+#7 2144 Farrion Treharne: ICU restock morphine +14
+#8 2159 Saffrel Drennick: removed x1 morph PACU for bay 13 - giving 4 mg
+#9 2205 Wenna Mossop: ICU: wd dilaudid 1 carpuject bed 17 (giving 0.25 mg)
+#10 2219 B. Varcoe: PACU: wd versed 2mg/2mL x1 bay 6 (giving 0.5 mg). waste 1.5 mg witness D. Umberly
+#11 2232 W. Mossop: wasted 0.875 mL hydromorphone from my 2205 pull, witness V. Corrander
+#12 2256 E. Gastrell: late entry, actual time 2204. pulled hydromorphone 2mg x1 from ICU for bed 1, dose 0.25mg. waste 1.75 mg w/ B. Varcoe
+#13 2323 E. Gastrell: amend #4: quantity 1
+#14 2330 Saffrel Drennick: removed 1 vial midazolam PACU for bay 13 - 0.5 mg ordered, waste 1.5mg w/ V. Corrander
+#15 0007 Saffrel Drennick: LATE ENTRY for 2138: PACU: wd morph x1 bay 6 (dose 1 mg)
+#16 0019 D. Umberly: cosign #6 waste
+#17 0028 Saffrel Drennick: wasted 0.75 mL morphine from #15, w/ V. Corrander
+#18 0044 B. Varcoe: PACU: wd fent 100mcg 1 vial bay 9 (giving 75 mcg). 25mcg wasted, w/ Corrander
+#19 0129 F. Treharne: loaded 8 morphine into PACU
+#20 0129 Wenna Mossop: removed 1 carpuject morph 4 mg ICU for bed 10 - giving 3mg, waste 1mg witness Umberly RPh
+#21 0138 S. Drennick: PACU: wd fent 100 mcg/2 mL 1 vial bay 2 (dose 50mcg), wasted half the vial (50 mcg), w/ Corrander RPh
+#22 0230 V. Corrander: pharmacy notified that PACU is low on par, will check at next run
+#23 0321 Wenna Mossop: ICU: wd lorazepam x1 bed 9 (giving 2mg)
+#24 0335 Belisande Varcoe: transfer 3 HYDROmorphone PACU to ICU
+#25 0341 Wenna Mossop: ICU: wd ativan 2mg x1 bed 10 (1 mg ordered)
+#26 0348 Elvarra Gastrell: unit huddle, nothing for the log
+#27 0353 Elvarra Gastrell: ICU printer jammed, label paper replaced
+#28 0414 Farrion Treharne: PACU restock fent 100mcg +13
+#29 0416 W. Mossop: wasted half the vial (1 mg) from my 0341 ativan, w/ Gastrell
+#30 0426 E. Gastrell: fire drill on the floor, cabinets locked during drill
+#31 0432 W. Mossop: pulled ativan 2 mg/mL x1 from ICU for bed 1, giving 1mg, wasted half the vial (1 mg), witness Corrander RPh
+#32 0512 E. Gastrell: removed 1 carpuject dilaudid ICU for bed 17 - 0.5mg ordered. 2mg wasted, w/ W. Mossop
+#33 0525 Wenna Mossop: rec'd transfer #24: 2 dilaudid 2 mg into ICU (only 2 in the bag, 3 were sent)
+#34 0546 D. Umberly: RPh paged about the tube station on ICU, working again
+#35 0608 B. Varcoe: PACU: wd dilaudid 1 carpuject bay 9 (giving 1 mL)
+#36 0630 S. Drennick: PACU: wd dilaudid 1 carpuject bay 13 (giving 0.5mg), waste 0.75 mL w/ W. Mossop

@@ -1,0 +1,17 @@
+Expense notes - Leocadia Quellan - trip to Edgemarsh
+
+C6453: airfare
+C6463: took J. Tavenor from Varnley to dinner, incl. USD 22.80 tip
+C6469: lunch, split evenly with K. Ulvane, incl. 4.41 USD tip
+C6496: taxi back to hotel
+C6502: rideshare, forgot receipt
+C6511: mine, personal
+C6474: lunch, split evenly with K. Abrenne, $8.14 tip on the bill
+C6455: hotel, 2 nights + minibar 8.01 USD + room service 25.14 USD (both personal)
+C6483: Ostrey Partners breakfast: me + four of theirs
+C6489: lunch for 3 incl. me, Quorvane, 11.94 USD tip on the bill, forgot receipt
+C6491: ride app back from dinner
+L1: 8/4: dinner alone, 86.99 USD
+L2: 31.30 USD cab to the office on 8/3
+L3: taxi back to hotel, $31.30, Aug 3
+L4: withdraw L3

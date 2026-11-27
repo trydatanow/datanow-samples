@@ -1,0 +1,65 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU / 4W
+Day shift 2026-11-26 0700 to 1900
+
+#1 0702 Ivarra Quarmby: shift opened, CS keys received
+#2 0712 Tobrin Zanetto: bay 9: MSO4 1 carpuject pulled from PACU; for 2mg dose. waste 0.5ml witness to follow
+#3 0732 Kelmara Chelwyn: 4W - ativan x 1 out for rm439, held, pt refused
+#4 0734 D. Varcoe: witnessing waste #2 for Zanetto
+#5 0741 Zorabel Zellwood: transferring three percocet 5-325 from 5E over to 4 West
+#6 0754 Chelwyn, K.: rm 401: oxycodone-APAP 5/325mg two tabs pulled from 4W
+#7 0802 Chelwyn, K.: return to stock one vial Ativan (line #3)
+#8 0806 Ambrecht, L.: PACU: wd versed x1 bay 7 (for a 1mg, 1mL dose), remaining 1 mg (1 mL) wasted, wit. Quarmby
+#9 0816 K. Chelwyn: removed x1 perc 5/325mg 4W for rm 439 - dose 5 mg
+#10 0817 Corrander, Q.: transfer #5 in: percocet x3 to 4 West pocket
+#11 0818 Stanforth, A.: removed x1 Dilaudid 2 mg/1 mL 5E for pt 536 - gave 1.5 mg, 2 mg wasted after dose, w/ Quarmby RPh
+#12 0826 Ambrecht, L.: cabinet keys handed to relief RN for break, back at the cart
+#13 0828 Quarmby, I.: #6 quantity should read 1 (not 2)
+#14 0849 Ambrecht, L.: took one vial Versed 2 mg/2 mL from PACU for bay 12. dose 1 mL
+#15 0852 Quorra Corrander: biomed called, PACU drawer 3 sticking, still usable
+#16 0924 Zanetto, T.: PACU: wd Versed qty 1 bay 7
+#17 0932 Ambrecht, L.: waste from entry 14: 1mg (1mL), w/ Ivarra
+#18 1011 Ambrecht, L.: PACU - hydromorph x2 out for bay 13, giving 0.5mg (0.25mL) (late entry, happened at 0755)
+#19 1012 Zellwood, Z.: removed one tab oxycodone 5mg tab 5E for rm 528 - gave 5mg
+#20 1045 Ambrecht, L.: wasted 1.5mg HM from #18, need cosign
+#21 1046 Z. Zellwood: 5E: wd perc x2 pt 521 (dose 5mg), 5mg waste in rx destroyer, Arvelle witnessed
+#22 1059 Brisande Edrington: cosign #20 waste
+#23 1147 Zanetto, T.: bay 9: fentaNYL one vial pulled from PACU; 1.5 mL ordered, wasted rest (25 mcg, 0.5 mL), witnessed by L Ambrecht RN
+#24 1156 Stanforth, A.: pulled oxycodone two tabs from 5E for pt 527, dose 7.5mg
+#25 1205 Edrington, B.: transferring three morphine 4mg from 4W over to 5E
+#26 1218 Stanforth, A.: transfer entry 25 in: MSO4 4mg/1mL x3 to 5E pocket
+#27 1219 A. Stanforth: wasted 1/2 tab Roxicodone from #24, witnessed by Tobrin RN
+#28 1223 Ambrecht, L.: #18 quantity should read x1 (not x2)
+#29 1236 Z. Zellwood: 5E cabinet rebooted after network blip, back up 2 min later
+#30 1237 Zellwood, Z.: pulled MSO4 4mg/mL x 2 from 5 East for pt 521, for 1.5ml dose
+#31 1316 L. Ambrecht: pulled morphine 4 mg qty 1 from PACU for bay 14, gave 2mg (0.5mL), wasted rest (2mg), witnessed by I. Quarmby
+#32 1325 Zellwood, Z.: wasting half the carpuject (2 mg) left from #30. w/ I Quarmby
+#33 1329 Q. Corrander: pulled oxyCODONE 5 mg 1 tab from 4W for room 416, for 5mg dose
+#34 1335 D. Varcoe: PACU restock Versed +4
+#35 1351 Chelwyn, K.: took x1 LORazepam 2mg/mL from 4W for pt 402.
+#36 1406 Brisande Edrington: refilled hydromorph 2 mg/mL in 5E, 14 added
+#37 1421 Ambrecht, L.: bay 4: midaz x1 pulled from PACU; gave 1 mg (1 mL)
+#38 1445 L. Ambrecht: wasting 1 mg left from the bay 4 versed. witnessed by Tobrin Zanetto
+#39 1452 Lorrin Ambrecht: took one carpuject Dilaudid 2 mg/mL from PACU for bay 13. gave 0.125ml
+#40 1513 Quarmby, I.: returned 1 Roxicodone to pharmacy from 5 East, exp end of month
+#41 1532 Lorrin Ambrecht: wasting 2mg from #39. w/ Ivarra Quarmby RPh
+#42 1538 Edrington, B.: 4W restock oxycodone 5mg tab +8
+#43 1540 B. Edrington: 5E refill - 7 oxycodone-APAP loaded to pocket
+#44 1551 Zanetto, T.: pulled morphine 4mg/1mL x 1 from PACU for bay 9, pt refused
+#45 1553 A. Stanforth: 5 East - fent 100mcg qty 2 out for room 536, dose 75 mcg. waste 0.5ml witness Tobrin Zanetto RN
+#46 1556 Zanetto, T.: return to stock one carpuject morphine (entry 44)
+#47 1559 Lorrin Ambrecht: removed one vial fentaNYL 100 mcg vial PACU for bay 14 - 1 mL ordered, 1ml wasted, witness Tobrin
+#48 1606 Zellwood, Z.: removed x 1 hydromorphone 5 East for room 521 - for 0.25 mg dose
+#49 1623 Zellwood, Z.: removed one carpuject HYDROmorphone 5E for rm 521 - for a 0.125ml dose
+#50 1624 A. Stanforth: room 533: fent 100 mcg/2 mL qty 1 pulled from 5 East; dose 1.5 mL. wasted 0.5 mL, witnessed by I. Quarmby
+#51 1640 Chelwyn, K.: LATE ENTRY for 15:27: withdrew oxy one tab (4W cab) for rm412, gave 5mg. half a tab waste in rx destroyer, I. Quarmby witnessed
+#52 1642 Quorra Corrander: withdrew oxycodone-APAP one tab (4W cab) for rm 402, 5mg ordered
+#53 1652 I. Quarmby: void #49, charted twice
+#54 1653 B. Edrington: pharmacy restock: 4 West ativan 2mg vial x13
+#55 1706 Varcoe, D.: correction to #51: dose given should be 2.5mg, not 5mg
+#56 1726 D. Varcoe: lot recall: 3 HM 2mg/mL out of PACU back to pharmacy
+#57 1730 Kelmara Chelwyn: room 435: oxycodone/APAP 5/325mg 1 tab pulled from 4W; gave 5mg
+#58 1756 Corrander, Q.: pt 439: MSO4 4 mg two carpujets pulled from 4 West; dose 0.25ml
+#59 1800 Ivarra Quarmby: correction #45 - qty 1 (not 2)
+#60 1815 Lorrin Ambrecht: LATE ENTRY for 1552: PACU - morphine 4mg/mL x1 out for bay 7, 2 mg/0.5 mL ordered, 0.5ml waste in rx destroyer, cosign pending
+#61 1824 Corrander, Q.: pulled perc 5-325 x1 from 4 West for rm 439, dose 5mg
+#62 1837 Q. Corrander: wasted 3mg (0.75mL) morphine from the 1756 pull, witnessed by Z Zellwood

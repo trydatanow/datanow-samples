@@ -1,0 +1,16 @@
+Expense notes - Mirela Ruskell - trip to Haddon Falls
+
+C1214: air ticket
+C1222: solo lunch, alcohol USD 3.89
+C1223: took Evander R. from Tessaly to breakfast
+C1230: client dinner with Evander R. (Wrenmark), tip USD 18.32
+C1232: lunch for 5 incl. me, Stonefold, tip was $35.64 (reciept lost)
+C1218: lodging, 2 night stay
+C1235: took J. Tavenor from Quorvane to breakfast, forgot receipt
+C1244: lunch w/ D. Fenlow from Tessaly
+C1252: ride app back from dinner
+C1256: taxi to the airport (receipt lost)
+C1257: taxi to the airport
+L1: 4/25: taxi to the airport, 30.11 USD
+L2: fix C1223: 0 guests
+L3: correction to C1244: 0 guests, not 1 guest

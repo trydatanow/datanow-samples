@@ -1,0 +1,19 @@
+Expense notes - Evander Quarlow - trip to Durnholt
+
+C3286: air ticket
+C3295: Tessaly lunch: me + three of theirs, tip was USD 44.31
+C3316: taxi back to hotel
+C3320: rideshare (receipt lost)
+C3297: took M. Quellan from Teldrin Systems to breakfast, $9.16 tip on the bill
+C3299: solo dinner
+C3300: Lumaris lunch: me + four of theirs
+C3309: breakfast, just me, USD 5.63 tip on the bill
+C3294: lodging, 4 night stay
+C3310: solo breakfast, tip $7.11
+L1: taxi, 26 Aug, 46.45 USD
+L2: $35.52 taxi on 8/23
+L3: dinner with Wrenmark, 4 of us, 169.43 USD, 8/27, receipt missing
+L4: Wed: cab to the office, 52.10 USD
+L5: drove to the airport Sun, 22 mi counting the drive home
+L6: C3297 should say tip $6.11, not tip USD 9.16
+L7: L3 should say 3 of us incl. me, not 4 of us incl. me

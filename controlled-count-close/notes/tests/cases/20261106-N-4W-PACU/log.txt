@@ -1,0 +1,45 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / PACU
+Night shift 2026-11-06 1900 to 2026-11-07 0700
+
+#1 1903 Isandre Nunwick: CS log opened for shift
+#2 1928 Stanforth, K.: 4W - lorazepam 2mg/mL x 1 out for pt 406, 1 mg ordered
+#3 1928 L. Dunsevick: PACU: wd Versed 2mg vial 1 vial bay 7 (dose 1mg, 1mL), 1 mL wasted, no witness available, will get cosign
+#4 2002 Corrander, S.: pt 404: oxycodone 3 tabs pulled from 4W; giving 7.5 mg. half a tab waste in rx destroyer, cosign pending
+#5 2003 Stanforth, K.: wasted half the vial (1 mg) LORazepam from entry 2, w/ Corrander
+#6 2048 Dariel Ambrecht: pt 438: Roxicodone 5mg tab 1 tab pulled from 4W
+#7 2053 A. Quarmby: refilled fent 100mcg in PACU, 13 added
+#8 2058 Dariel Ambrecht: withdrew Roxicodone one tab (4 West cab) for rm 402, for 2.5mg dose. 1/2 tab waste in rx destroyer, witnessed by Nerith Wimbourne RPh
+#9 2126 N. Wimbourne: co-sign for L. Dunsevick's waste at #3
+#10 2148 D. Ambrecht: fire drill on the floor, cabinets locked during drill
+#11 2201 Stanforth, K.: pulled hydromorphone 2mg/mL 1 carpuject from 4W for rm427, 0.25 mg ordered; wasted 0.875 mL, witness N. Kenderdine
+#12 2230 Nolwen Kenderdine: co-sign for Saffrel's waste at #4
+#13 2241 Nolwen Kenderdine: PACU: wd fentaNYL one vial bay 2 (held, pt refused)
+#14 2313 Isandre Nunwick: re #4: number pulled charted 3 in error, actual 2
+#15 2318 Kenderdine, N.: line #13: one fentanyl into the return bin, sealed
+#16 2326 Ambrel Quarmby: returned 1 MSO4 4mg to pharmacy from 4W, over par
+#17 2336 L. Dunsevick: PACU - fentanyl 50 mcg/mL one vial out for bay 13, dose 2 mL
+#18 2340 Wimbourne, N.: RPh paged about the tube station on 4W, working again
+#19 2343 Nerith Wimbourne: removed 1 oxycodone-APAP 5/325mg from 4 West for return to pharmacy (recalled lot)
+#20 2350 K. Stanforth: 4W cabinet screen cleaned, touch calibration ok
+#21 2352 Lorrin Dunsevick: PACU: morphine x1 out to 4W (transfer)
+#22 0013 K. Stanforth: received 1 morphine 4 mg carpuject from PACU (#21), loaded in 4W
+#23 0107 Nerith Wimbourne: refilled Percocet 5/325mg in 4W, 11 added
+#24 0337 Dunsevick, L.: PACU: wd fent 100 mcg vial x1 bay 13 (gave 75mcg)
+#25 0338 N. Kenderdine: Late entry (0318): bay 13: midazolam 2mg/2mL qty 1 pulled from PACU; gave 2 mg (2 mL)
+#26 0405 Dunsevick, L.: removed x 1 Versed PACU for bay 10 - giving 1 mg
+#27 0406 L. Dunsevick: waste from entry 24: 25 mcg, Wimbourne witnessed
+#28 0415 I. Nunwick: charge RN reviewed open items on PACU with pharmacy
+#29 0424 Dunsevick, L.: LATE ENTRY for 01:49: removed 1 vial Versed PACU for bay 14 - pt refused
+#30 0431 D. Ambrecht: 4 West: wd MSO4 4mg/mL qty 1 pt 400 (for a 0.5 mL dose)
+#31 0436 Dunsevick, L.: 1 versed to return bin (from line #29)
+#32 0444 D. Ambrecht: waste from line #30: 1mg, wit. N. Wimbourne
+#33 0448 L. Dunsevick: wasting 2mg from #26. wit. D. Ambrecht RN
+#34 0450 Kelmara Stanforth: 4W: wd LORazepam 2mg vial qty 1 pt 406 (for a 1mg dose), remaining half the vial (1 mg) wasted, w/ Saffrel LPN
+#35 0508 N. Kenderdine: bay 10: morph one carpuject pulled from PACU; for a 0.5 mL dose, 2 mg/0.5 mL waste in rx destroyer, w/ N. Wimbourne
+#36 0529 Lorrin Dunsevick: withdrew HYDROmorphone 2mg carpuject 1 carpuject (PACU cab) for bay 7, giving 1.5 mg
+#37 0543 L. Dunsevick: pulled midazolam 2 mg/2 mL 1 vial from PACU for bay 7, giving 1 mg (1 mL). wasted rest (1ml), witnessed by N. Kenderdine
+#38 0557 Nunwick, I.: resolved discrepancy #33 versed after review with nurse, no count change
+#39 0559 L. Dunsevick: remainder of #36 wasted (0.25 mL), witnessed by D Ambrecht RN
+#40 0630 N. Kenderdine: discrepancy #34 ativan resolved per charge RN
+#41 0635 Kelmara Stanforth: 4W: wd morph 4 mg carpuject qty 1 pt 427 (for 4mg, 1mL dose)
+#42 0640 Quarmby, A.: PACU refill - 8 Versed loaded to pocket

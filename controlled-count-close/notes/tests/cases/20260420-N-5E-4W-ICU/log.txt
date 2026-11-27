@@ -1,0 +1,76 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / 4W / ICU
+Night shift 2026-04-20 1900 to 2026-04-21 0700
+
+#1 1903 Esmery Felsham: shift opened, CS keys received
+#2 1945 Marbeck, F.: took three tabs Roxicodone 5mg from 5E for room 519. 5mg ordered
+#3 1946 D. Dunsevick: sent 2 MSO4 4mg/1mL to 5 East from ICU cab (transfer)
+#4 1946 Carridge, G.: pharmacy notified that 4 West is low on par, will check at next run
+#5 1953 Oderin Brightmore: room 402: hydromorph 2mg carpuject one carpuject pulled from 4W; gave 1.5mg (0.75mL), wasted 0.5mg, no second RN free, cosign later
+#6 1954 Marbeck, F.: wasting 5 mg from the 19:45 pull. witnessed by N Tregallow RPh
+#7 1955 Orchardson, S.: sent 4 dilaudid 2 mg/1 mL to 4 West from 5 East cab (transfer)
+#8 2004 Oderin Brightmore: removed 1 vial lorazepam 2mg/mL 4 West for room 425 - 0.5ml ordered. waste 0.5ml Q Fallbrook RN witnessed
+#9 2027 Farrion Marbeck: late entry, actual time 1958. pulled morph 4 mg x1 from 5 East for room 504, giving 2 mg. remaining half the carpuject (2 mg) wasted, w/ E Felsham
+#10 2040 D. Dunsevick: ICU: wd Sublimaze two vials bed 16 (for a 150mcg dose). half the vial (50 mcg) wasted, w/ N Tregallow
+#11 2045 Dunsevick, D.: ICU: wd fent 1 vial bed 20 (for a 100 mcg dose)
+#12 2100 Farrion Marbeck: rec'd transfer entry 3: 2 morphine into 5E
+#13 2101 S. Orchardson: returned 2 ativan to pharmacy from 4 West, lot recall
+#14 2111 Marbeck, F.: #2 quantity should read x2 (not x3)
+#15 2114 O. Brightmore: transfer #7 in: hydromorphone 2 mg/mL x4 to 4W pocket
+#16 2141 Dunsevick, D.: pulled hydromorphone x1 from ICU for bed 7, gave 1 mL
+#17 2147 D. Dunsevick: withdrew ativan 1 vial (ICU cab) for bed 16
+#18 2216 Saffrel Orchardson: pharmacy restock: ICU versed x6
+#19 2228 Orchardson, S.: pharmacy restock: 5E oxy 5 mg x10
+#20 2243 Orchardson, S.: transfer 4 oxycodone/APAP 5/325mg 5 East to 4W
+#21 2302 D. Dunsevick: took x 1 Ativan 2mg from ICU for bed 17. giving 1mg
+#22 2313 Hollenby, M.: ICU - HM 2 mg/mL 1 carpuject out for bed 2, held, pt refused
+#23 2313 Quorra Fallbrook: received 4 oxycodone/APAP 5-325 from 5E (#20), loaded in 4W
+#24 2321 Hollenby, M.: dropped 1 unopened hydromorph in return bin - #22
+#25 2330 Marbeck, F.: 5E: wd percocet 5/325 one tab room 518
+#26 2346 Dunsevick, D.: remainder of the bed 17 lorazepam wasted (1mg, 0.5mL), Felsham witnessed
+#27 0000 G. Carridge: 5E - morphine x1 out for room 539, for 0.5 mL dose
+#28 0012 Saffrel Orchardson: loaded 12 oxy IR 5mg into 4W
+#29 0032 Dariel Dunsevick: ICU: wd HM 2 mg one carpuject bed 16 (giving 0.5mg, 0.25mL)
+#30 0058 O. Brightmore: room 410: lorazepam 2mg vial qty 1 pulled from 4 West; giving 0.5ml. 1 mg/0.5 mL wasted, witnessed by G. Carridge
+#31 0104 Q. Fallbrook: 4W - perc 1 tab out for rm427, dose 5mg (late entry, happened at 2330)
+#32 0112 Dariel Dunsevick: unit huddle, nothing for the log
+#33 0120 Quorra Fallbrook: Late entry (0050): withdrew oxy IR 5 mg one tab (4W cab) for rm425, gave 5mg
+#34 0126 Mabriel Hollenby: ICU - ativan x1 out for bed 17, giving 1 mg
+#35 0134 O. Brightmore: ICU printer jammed, label paper replaced
+#36 0150 Dunsevick, D.: ICU - versed x 1 out for bed 20
+#37 0155 M. Hollenby: bed 14: fent two vials pulled from ICU; for a 150mcg dose
+#38 0209 Farrion Marbeck: fire drill on the floor, cabinets locked during drill
+#39 0213 Hollenby, M.: waste from the bed 17 Ativan: 1 mL, witnessed by Tregallow RPh
+#40 0214 G. Carridge: room 518: perc x1 pulled from 5 East
+#41 0216 Orchardson, S.: ICU restock Dilaudid 2 mg +14
+#42 0218 Hollenby, M.: the 01:55 pull: wasted 75 mcg, cosign pending
+#43 0250 N. Tregallow: pharmacy restock: 5 East MSO4 x9
+#44 0254 Nerith Tregallow: RPh paged about the tube station on 5 East, working again
+#45 0259 Farrion Marbeck: took 1 carpuject dilaudid from 5E for rm 518. gave 1.5 mg
+#46 0317 G. Carridge: 4 West cabinet screen cleaned, touch calibration ok
+#47 0319 Galenne Carridge: pulled Percocet 1 tab from 5E for rm 529, gave 5mg
+#48 0333 Dariel Dunsevick: withdrew midazolam 2mg vial two vials (ICU cab) for bed 14, dose 2 mg
+#49 0335 Marbeck, F.: waste from line #45: 0.5mg (0.25mL), w/ Felsham
+#50 0345 G. Carridge: #27 dose given should read 4mg (not 2mg)
+#51 0350 O. Brightmore: pt 427: HM 2mg 1 carpuject pulled from 4 West; for a .5mg dose; wasted 1.5mg, witnessed by Q Fallbrook
+#52 0352 Dunsevick, D.: #48 qty was charted as 2 in error, correct qty is 1
+#53 0407 Q. Fallbrook: pulled MSO4 2 carpujects from 4 West for rm 430, giving 6mg (1.5mL)
+#54 0409 Dunsevick, D.: bed 13: ativan x1 pulled from ICU; for a 0.5mg (0.25mL) dose, waste 1.5 mg witness Nerith Tregallow
+#55 0410 Quorra Fallbrook: #53 waste - 0.5 mL, need cosign
+#56 0424 Dunsevick, D.: #39: talked to pharmacy, resolved on our end
+#57 0438 Esmery Felsham: co-sign for M Hollenby's waste at #42
+#58 0439 Saffrel Orchardson: returned 1 Versed 2mg vial to pharmacy from ICU, lot recall
+#59 0511 Carridge, G.: pt 529: oxycodone-APAP 1 tab pulled from 5 East; pt refused dose
+#60 0511 Quorra Fallbrook: 4W: wd morph 4mg/1mL one carpuject pt 427 (for 1ml dose), 2 mg waste in rx destroyer, witness Galenne Carridge
+#61 0512 Galenne Carridge: took one vial fentaNYL from 5E for room 539. 1ml ordered
+#62 0518 S. Orchardson: co-sign for Q. Fallbrook's waste at #55
+#63 0535 Galenne Carridge: 1 perc to return bin (from my 05:11 oxy/APAP)
+#64 0539 Galenne Carridge: 5E - oxycodone-APAP x1 out for pt 518, for 5mg dose
+#65 0556 Nerith Tregallow: #60 dose was charted as 4 mg (1 mL) in error, correct dose is 0.5ml
+#66 0559 Marbeck, F.: removed 1 carpuject morph 5E for room 525 - for a 2 mg/0.5 mL dose; waste 0.5 mL Fallbrook witnesed
+#67 0602 Galenne Carridge: #61 waste - half the vial (50 mcg), witnessed by N Tregallow RPh
+#68 0614 G. Carridge: withdrew Percocet two tabs (5E cab) for room 532
+#69 0624 Mabriel Hollenby: withdrew versed x 1 (ICU cab) for bed 17
+#70 0635 Dariel Dunsevick: *late* 0504 - bed 17: morph 1 carpujet pulled from ICU; giving 2mg (0.5mL)
+#71 0638 Dunsevick, D.: wasted 2mg (0.5mL) MSO4 from #70, no witness available, will get cosign
+#72 0640 Q. Fallbrook: removed x 1 Ativan 2mg 4W for rm 402 - gave 0.5 mL
+#73 0641 Q. Fallbrook: waste from entry 72: 0.5ml, wit. N Tregallow

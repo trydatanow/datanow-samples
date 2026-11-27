@@ -1,0 +1,81 @@
+DISCHARGE MEASUREMENT NOTES   HS-204  Corvin Ck at Haddow Br
+Date 2026-04-07   Party: M. Pevensley
+Method: wading, tag line; stations from IP on left bank; units metres
+Using meter #SW-772
+12:18 pm gage reads 2.695 m
+LEW @ 2.3 depth 0
+Vert at 3.3, depth 0.27
+    six-tenths  31 rev  54.2 sec
+Sta 3.3: d=0.27; .6 26r 54.2s   <- scratch this, weed on cups
+Vert at 3.9, depth 0.38
+    60%  47 rev  56.8 sec
+Vert at 4.6, depth 0.48
+    0.6  66 rev  57.4 sec
+~~Sta 5.6: d=0.62; 0.6 84r 56.4s~~
+Vert at 5.6, depth 0.62
+    0.6  85 rev  56.4 sec
+VOID Sta 5.9: d=0.65; 60% 68r 45.7s (angle 15 deg)
+Vert at 5.9, depth 0.65
+    60%  71 rev  45.7 sec
+    15° to normal
+Vert at 6.4, depth 0.68
+    six-tenths  104 rev  60.1 sec
+Vert at 6.9, depth 0.72
+    .6  96 rev  53.4 sec
+from here on meter 4410
+Vert at 7.6, depth 0.75
+    20%  158 rev  69.8 sec
+    80%  109 rev  69.3 sec
+Redo 7.6:
+Vert at 7.6, depth 0.75
+    two-tenths  152 rev  66.7 sec
+    8/10  101 rev  66.2 sec
+Vert at 8.3, depth 0.76
+    .2  117 rev  50.5 sec
+    0.8  86 rev  53.8 sec
+Vert at 8.6, depth 0.76
+    2/10  131 rev  61.7 sec
+    .8  75 rev  43.3 sec
+Vert at 9.0, depth 0.76
+    0.2  123 rev  53.9 sec
+    eight-tenths  108 rev  68.7 sec
+    ang coef 0.99
+Vert at 9.7, depth 0.74
+    6/10  102 rev  52.5 sec
+Vert at 10.4, depth 0.71
+    .6  130 rev  60.8 sec
+    angle 15 deg
+Vert at 11.0, depth 0.68
+    .6  125 rev  63.0 sec
+Vert at 11.5, depth 0.65
+    60%  96 rev  49.9 sec
+Vert at 11.9, depth 0.63
+    6/10  94 rev  47.2 sec
+Sta 12.0: d=0.63; .6 103r 47.2s   <- scratch this, weed on cups
+Vert at 12.3, depth 0.61
+    .6  113 rev  57.5 sec
+Vert at 12.8, depth 0.59
+    60%  108 rev  55.3 sec
+Vert at 13.2, depth 0.57
+    0.6  126 rev  64.5 sec
+Vert at 13.8, depth 0.55
+    six-tenths  102 rev  54.7 sec
+Vert at 14.2, depth 0.63
+    60%  110 rev  63.5 sec
+Vert at 14.5, depth 0.52
+    6/10  92 rev  55.6 sec
+Vert at 15.3, depth 0.50
+    .6  85 rev  59.9 sec
+Vert at 16.5, depth 0.45
+    60%  87 rev  64.7 sec
+    10 deg off normal
+Vert at 17.2, depth 0.40
+    0.6  61 rev  61.5 sec
+gage ht 2.693 m @ 1:51 pm
+Vert at 17.7, depth 0.35
+    six-tenths  41 rev  49.0 sec
+Vert at 18.5, depth 0.24
+    0.6  26 rev  47.6 sec
+water's edge right bank 19.3, nil depth
+Correction: depth at 14.2 = 0.53
+gage ht 2.693 m @ 2:02 pm

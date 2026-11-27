@@ -1,0 +1,21 @@
+Expense notes - Evander Kovane - trip to Belcourt
+
+C3779: flight Corriston-Belcourt, seat upgrade 129.00 USD personal
+C3790: lunch w/ M. Kovane, my 1/2 only, Mirela paid the tip
+C3827: rideshare
+C3793: breakfast w/ K. Odrisk from Tessaly
+C3797: client lunch with Marisette (Wrenmark), C$7.18 tip on the bill
+C3784: lodging, 2 night stay; room service 29.30 CAD was personal
+C3802: breakfast split 4 ways (M. Tavenor, M. Kovane and C. Tavenor), Marisette paid the tip
+C3811: airport parking (receipt lost)
+C3818: taxi, forgot receipt
+L1: Mar 15: dinner, just me, tip 15.69 CAD, 89.08 CAD
+L2: Sun: taxi, CAD 81.19
+L3: train, the 15th, CAD 70.20, receipt missing
+L4: paid cash Mar 14: dinner, split w/ G. Nuvell, C. Pradine and B. Sevrin, my share 1/4, Gwenna paid the tip, 204.98 CAD
+L5: C$100.77 client dinner with M. Quellan (Quorvane), tip was CAD 17.19 on Monday
+L6: the 14th: ride-hail to client, CAD 59.56
+L7: drove to the airport Mar 14, 85 mi counting the drive home
+L8: re the Amberlea charge: 0 guests (I wrote 1 guest)
+L9: fix L3: total C$46.80
+L10: re L4: total C$409.96 (I wrote amount 204.98 CAD)

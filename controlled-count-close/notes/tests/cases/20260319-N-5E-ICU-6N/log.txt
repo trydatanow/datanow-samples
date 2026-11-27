@@ -1,0 +1,74 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / ICU / 6N
+Night shift 2026-03-19 1900 to 2026-03-20 0700
+
+#1 1902 Chelwyn, A.: CS log opened for shift
+#2 1907 Ambrel Chelwyn: pharmcy restock: 5E morph x11
+#3 1929 Grenhalt, R.: cabinet keys handed to relief RN for break, back at the cart
+#4 1935 C. Quarmby: withdrew morphine two carpujects (5E cab) for pt 528, 6mg ordered
+#5 1935 Nerith Stanforth: removed qty 1 ativan ICU for bed 10 - gave 0.5 mL
+#6 1943 Wendlow, K.: withdrew fent 100 mcg/2 mL x 2 (5E cab) for pt 510, for 1 mL dose
+#7 1948 Caddowen Quarmby: remainder of #4 wasted (0.5ml), Cadris witnessed
+#8 1950 Stanforth, N.: remainder of #5 wasted (half the vial, 1 mg), witness C Ambrecht RN
+#9 1952 S. Dunsevick: room 624: HM 2 mg/1 mL 1 carpuject pulled from 6 North; gave 0.5 mL, waste half the carpuject (1 mg) witnessed by Ursel Norbrook
+#10 1958 Kelmara Wendlow: withdrew fentanyl 100 mcg/2 mL x2 (5E cab) for rm510, 1ml ordered
+#11 2005 Chelwyn, A.: ICU refill - 6 morphine loaded to pocket
+#12 2008 G. Kirtlow: returned 1 HYDROmorphone to pharmacy from 6N, over par
+#13 2010 Nerith Stanforth: ICU - Sublimaze 100 mcg vial 1 vial out for bed 1, for 50 mcg dose. wasted rest (half the vial, 50 mcg), wit. Kelmara Wendlow
+#14 2016 Caddowen Quarmby: biomed called, ICU drawer 3 sticking, still usable
+#15 2032 K. Wendlow: wasted 50 mcg fentanyl from #6, wit. Caddowen Quarmby
+#16 2053 Nerith Stanforth: ICU: wd morph 4 mg carpuject 1 carpuject bed 17 (gave 0.25 mL), remaining 3 mg wasted, K. Wendlow witnessed
+#17 2057 Caddowen Quarmby: sent 1 MSO4 to 6 North from 5E cab (transfer)
+#18 2129 Kelmara Wendlow: disregard #10, double charted (same as #6)
+#19 2142 Rovena Grenhalt: returned 1 Sublimaze to pharmacy from 5E, lot recall
+#20 2146 Rovena Grenhalt: 6N restock Roxicodone IR 5mg +8
+#21 2210 R. Grenhalt: sent 1 hydromorphone to 5 East from 6 North cab (transfer)
+#22 2223 K. Wendlow: #6 quantity was charted as x2 in error, correct quantity is x1
+#23 2233 Saffrel Dunsevick: removed x1 LORazepam 2mg vial 6 North for pt 606 - 1ml ordered. waste 0.5 mL wit. Wendlow RN
+#24 2233 U. Norbrook: rec'd transfer #17: 1 morphine 4mg/1mL into 6N
+#25 2246 Kelmara Wendlow: received 1 Dilaudid from 6N (entry 21), loaded in 5E
+#26 2324 Wendlow, K.: removed qty 1 hydromorphone 2mg carpuject 5E for pt 500 - giving 0.25ml
+#27 2336 C. Ambrecht: ICU cabinet rebooted after network blip, back up 2 min later
+#28 2341 Ursel Norbrook: pt 606: dilaudid 2 mg/mL 1 carpujet pulled from 6N
+#29 2342 Wendlow, K.: withdrew morph 4 mg carpuject 1 carpuject (5E cab) for pt 524, dose 4mg (1mL)
+#30 2355 Cadris Ambrecht: transferring three Sublimaze from ICU over to 5 East
+#31 0002 S. Dunsevick: amend #23: dose 0.5 mL
+#32 0007 K. Wendlow: waste from #26: 0.75 mL, witness C. Ambrecht
+#33 0016 Wendlow, K.: LATE ENTRY for 2218: took qty 1 HM from 5 East for pt 539. gave 0.5 mL
+#34 0024 Ambrecht, C.: removed x 1 dilaudid ICU for bed 1 - dose 0.5 mg
+#35 0026 S. Dunsevick: 6N: wd Versed 2 mg/2 mL 1 vial rm 624 (for 0.5mg, 0.5mL dose)
+#36 0034 Wendlow, K.: wasting 1 mg/0.5 mL left from line #33. w/ Ambrel Chelwyn
+#37 0035 C. Ambrecht: line #34 waste - 0.75 mL, Chelwyn witnessed
+#38 0041 Stanforth, N.: took qty 1 midazolam 1mg/mL from ICU for bed 1. for a 2mg dose
+#39 0109 Ursel Norbrook: LATE ENTRY for 2315: withdrew versed 2 mg/2 mL x 1 (6N cab) for room 624, gave 1ml. 1 mg (1 mL) wasted, w/ S. Dunsevick
+#40 0118 Quarmby, C.: took 2 tabs percocet from 5E for rm524. gave 5 mg, 5 mg waste in rx destroyer, Cadris Ambrecht witnessed
+#41 0122 Kelmara Wendlow: 5E received 3 fentaNYL 100 mcg vial from ICU, transfer entry 30
+#42 0136 U. Norbrook: took one vial Ativan from 6 North for pt 610. giving 1 mg/0.5 mL; remaining 1 mg wasted, w/ Galenne Kirtlow RPh
+#43 0148 Wendlow, K.: 5E: wd morphine x1 rm 505
+#44 0155 C. Quarmby: removed x1 oxycodone/APAP 5E for room 503 - giving 5mg
+#45 0212 Norbrook, U.: took x1 Versed from 6N for rm635. pt refused dose
+#46 0240 U. Norbrook: 1 unopened Versed back in pocket, from #45
+#47 0242 C. Ambrecht: ICU: wd midaz 2mg vial qty 1 bed 3 (for a 2 mg, 2 mL dose)
+#48 0327 Saffrel Dunsevick: pharmacy notified that 5E is low on par, will check at next run
+#49 0329 Cadris Ambrecht: bed 1: HM 2mg/mL 1 carpuject pulled from ICU; 2mg ordered
+#50 0341 R. Grenhalt: unit huddle, nothing for the log
+#51 0403 U. Norbrook: rm606: Dilaudid 1 carpuject pulled from 6 North; for a 1mg (0.5mL) dose
+#52 0412 Quarmby, C.: pulled morph 4mg/1mL x 1 from 5E for rm539, for a 1 mg dose
+#53 0425 Quarmby, C.: 5E: wd oxycodone x1 pt 526
+#54 0425 Ursel Norbrook: remainder of my 0403 pull wasted (half the carpuject, 1 mg), witness S. Dunsevick
+#55 0436 Saffrel Dunsevick: late entry, actual time 0255. pulled midaz 1mg/mL one vial from 6N for pt 624, gave 2mg; waste 1.5ml w/ Ursel
+#56 0443 Quarmby, C.: remainder of the room 539 morphine wasted (3mg), witnessed by K Wendlow
+#57 0446 Dunsevick, S.: 5E printer jammed, label paper replaced
+#58 0452 Nerith Stanforth: ICU: wd versed 2 mg/2 mL 1 vial bed 5 (for a 1mg, 1mL dose). 0.5 mg/0.5 mL waste in rx destroyer, witnessed by Chelwyn RPh
+#59 0512 Nerith Stanforth: removed x1 Versed ICU for bed 17 - dose 1 mg; 2 mg wasted after dose, wit. K. Wendlow
+#60 0523 A. Chelwyn: #55 dose given should read 0.5ml (not 2 mg, 2 mL)
+#61 0524 Norbrook, U.: rm606: midazolam 1mg/mL x1 pulled from 6N; for a 1 mL dose
+#62 0526 U. Norbrook: 6N - morphine 4mg/1mL 1 carpuject out for rm607, giving 0.5 mL, remaining 2 mg wasted, w/ A. Chelwyn
+#63 0532 C. Quarmby: pt 503: hydromorph 2 mg x 1 pulled from 5E; giving 0.5mg
+#64 0551 K. Wendlow: removed qty 1 morph 4 mg 5E for rm505 - dose 4 mg
+#65 0553 Ursel Norbrook: took 1 tab Roxicodone from 6N for pt 624. giving 5mg
+#66 0607 Saffrel Dunsevick: removed one carpuject HM 6N for room 607 - for a 1.5 mg/0.75 mL dose
+#67 0608 Quarmby, C.: wasting 1.5 mg/0.75 mL left from #63. wit. G Kirtlow RPh
+#68 0610 Norbrook, U.: waste from my 0524 Versed: 1mg, cosign pending
+#69 0635 Cadris Ambrecht: took qty 2 fentanyl 100 mcg vial from ICU for bed 5. for 50mcg dose; 1ml waste in rx destroyer, wit. Ambrel Chelwyn
+#70 0635 Dunsevick, S.: wasting 0.5mg (0.25mL) left from #66. no second RN free, cosign later
+#71 0650 Nerith Stanforth: fire drill on the floor, cabinets locked during drill

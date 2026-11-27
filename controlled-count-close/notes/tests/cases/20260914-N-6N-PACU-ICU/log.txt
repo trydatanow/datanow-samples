@@ -1,0 +1,59 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / PACU / ICU
+Night shift 2026-09-14 1900 to 2026-09-15 0700
+
+#1 1904 R. Elsworthy: shift opened, CS keys received
+#2 1912 Gastrell, N.: removed qty 1 HM 2mg carpuject PACU for bay 4 - for 0.25ml dose
+#3 1916 X. Norbrook: bay 4: Versed 2mg vial one vial pulled from PACU; 1mg ordered
+#4 1925 Xandrel Norbrook: PACU - HM 2 mg/1 mL 1 carpuject out for bay 8, for 1.5mg (0.75mL) dose
+#5 1936 X. Norbrook: wasting 1mg left from entry 3. witnessed by Nolwen
+#6 1939 V. Tregallow: 6 North - HYDROmorphone 2mg qty 2 out for room 618, giving 0.75 mL, waste: .5mg, witnessed by M. Brightmore
+#7 1944 Valden Tregallow: withdrew midaz 2mg vial x 1 (6N cab) for rm603, for 0.5ml dose, wasted half the vial (1 mg), witnessed by M Brightmore RN
+#8 1947 Brightmore, M.: pulled 10 mg oxycodone from 6 North for rm605
+#9 1955 Nolwen Gastrell: wasted 1.5 mg/0.75 mL dilaudid from my 1912 pull, w/ Rovena
+#10 2002 V. Tregallow: re #6: quantity charted x2 in error, actual x1
+#11 2004 X. Norbrook: remainder of the bay 8 HM wasted (0.25 mL), w/ Tregallow
+#12 2220 Morvenna Brightmore: pulled lorazepam 2mg/mL qty 1 from 6 North for pt 618, for 1 mg dose
+#13 2225 M. Brightmore: removed qty 1 midaz 2mg/2mL 6N for pt 603 - gave 1 mg (1 mL)
+#14 2242 X. Norbrook: sent 4 morphine 4mg to ICU from PACU cab (transfer)
+#15 2246 Valden Tregallow: charge RN reviewed open items on PACU with pharmacy
+#16 2251 Zorabel Carridge: loaded 8 morphine into PACU
+#17 2255 Brightmore, M.: wasted half the vial (1 mg) from my 2220 lorazepam, witness Rovena
+#18 2258 Brightmore, M.: waste from #13: 1mg (1mL), witnessed by Valden
+#19 2258 Valden Tregallow: amend #7: dose given 1 mg
+#20 2309 Isandre Orchardson: bed 20: midaz 1mg/mL one vial pulled from ICU; 1ml ordered
+#21 2341 I. Orchardson: wasted 1mg Versed from my 2309 pull, w/ Esterby
+#22 2343 Norbrook, X.: PACU: wd hydromorphone x1 bay 12 (giving 0.5mg)
+#23 2356 U. Esterby: bed 2: Sublimaze 50 mcg/mL 1 vial pulled from ICU; for a 2 mL dose
+#24 2357 U. Esterby: rec'd transfer entry 14: 4 MSO4 4mg/1mL into ICU
+#25 0020 Norbrook, X.: remainder of #22 wasted (1.5 mg/0.75 mL), witness R. Elsworthy
+#26 0027 Z. Carridge: cabinet keys handed to relief RN for break, back at the cart
+#27 0034 Esterby, U.: biomed called, ICU drawer 3 sticking, still usable
+#28 0127 Orchardson, I.: withdrew ativan x 1 (ICU cab) for bed 2, pt refused
+#29 0133 Ulvenne Esterby: bed 14: dilaudid qty 1 pulled from ICU; gave 0.5 mL
+#30 0137 Orchardson, I.: RB x1 ativan, entry 28
+#31 0222 U. Esterby: waste from #29: 1 mg/0.5 mL, witness Isandre
+#32 0242 Ulvenne Esterby: withdrew fentanyl 100 mcg/2 mL 1 vial (ICU cab) for bed 7, 1ml ordered. wasted rest (50mcg), w/ Elsworthy
+#33 0258 X. Norbrook: 6N cabinet rebooted after network blip, back up 2 min later
+#34 0305 V. Tregallow: sent 1 morphine 4 mg carpujet to ICU from 6 North cab (transfer)
+#35 0309 Rovena Elsworthy: loaded 5 HM 2 mg/mL into ICU
+#36 0323 Nolwen Gastrell: took x 1 fentanyl from PACU for bay 1. pt refused
+#37 0324 Orchardson, I.: transfer #34 in: morph x1 to ICU pocket
+#38 0329 R. Elsworthy: returned 2 oxyCODONE IR 5mg to pharmacy from 6N, par change
+#39 0335 N. Gastrell: RB x1 fentaNYL, entry 36
+#40 0354 Ulvenne Esterby: ICU: wd fentaNYL x 1 bed 2
+#41 0355 Xandrel Norbrook: LATE ENTRY for 0303: PACU - dilaudid 1 carpuject out for bay 9, giving 0.5mg (0.25mL). waste: 2.5mg, wit. Nolwen Gastrell RN
+#42 0405 I. Orchardson: removed x1 ativan 2mg vial ICU for bed 14
+#43 0422 M. Brightmore: 6 North - oxyCODONE 5 mg x2 out for rm632, 7.5 mg ordered
+#44 0425 Esterby, U.: ICU - hydromorph 2 mg qty 1 out for bed 7, gave 1 mg/0.5 mL
+#45 0435 Brightmore, M.: pt 617: Dilaudid 2mg carpuject 1 carpuject pulled from 6 North; giving 0.75 mL. 0.5 mg waste in rx destroyer, witness Elsworthy
+#46 0435 Ulvenne Esterby: my 0425 pull waste - 1 mg, V Tregallow RN witnessed
+#47 0435 Brightmore, M.: transferring three midaz from 6N over to PACU
+#48 0511 Valden Tregallow: pulled oxy 5mg 2 tabs from 6N for room 603, gave 7.5mg. 2.5 mg (half tab) wasted, wit. Elsworthy RPh
+#49 0536 Xandrel Norbrook: transfer #47 in: versed 2 mg/2 mL x3 to PACU pocket
+#50 0544 M. Brightmore: pharmacy notified that ICU is low on par, will check at next run
+#51 0620 Norbrook, X.: Late entry (0350): bay 4: midaz 1mg/mL x 1 pulled from PACU; for 1 mg (1 mL) dose; waste 0.5 mL witnessed by N Gastrell RN
+#52 0623 Tregallow, V.: 6 North - oxy IR 5 mg 1 tab out for pt 632, 5 mg ordered
+#53 0638 Carridge, Z.: refilled versed 2 mg/2 mL in 6N, 14 added
+#54 0654 Norbrook, X.: late entry, actual time 0429. withdrew fentaNYL qty 1 (PACU cab) for bay 9, giving 1 mL
+#55 0655 X. Norbrook: #54 waste - 50 mcg, witnessed by Gastrell
+#56 0659 R. Elsworthy: discrepancy #41 dilaudid closed after RN interview

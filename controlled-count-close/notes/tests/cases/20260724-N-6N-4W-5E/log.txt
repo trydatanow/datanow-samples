@@ -1,0 +1,61 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / 4W / 5E
+Night shift 2026-07-24 1900 to 2026-07-25 0700
+
+#1 1900 Tolhurst, N.: shift opened, CS keys received
+#2 1906 A. Fallbrook: removed x 1 morphine 4mg/mL 5 East for rm515 - gave 4mg (1mL)
+#3 1915 Kirtlow, Y.: removed 1 vial LORazepam 4 West for rm428 - gave 2mg
+#4 1918 Orwenby, F.: removed qty 1 morphine 4mg 4W for rm408 - pt refused dose
+#5 1934 F. Orwenby: 1 unopened MSO4 back in pocket, from #4
+#6 1957 Chelwyn, Z.: rm 510: Percocet x1 pulled from 5E; gave 5 mg
+#7 2021 Zorabel Chelwyn: removed 2 tabs Roxicodone 5 mg 6N for rm637 - gave 10mg
+#8 2054 Y. Kirtlow: pt 408: MSO4 4mg one carpuject pulled from 4 West; for a 1 mg dose
+#9 2117 Dorrell, K.: took x2 perc from 5E for pt 535. giving 10mg
+#10 2132 Y. Kirtlow: #8 waste - 0.75 mL, witness N Tolhurst
+#11 2220 Kelmara Dorrell: 5E printer jammed, label paper replaced
+#12 2225 Bevin Tregallow: pharmacy restock: 4W percocet 5/325 x4
+#13 2242 Tregallow, B.: refilled oxycodone 5mg tab in 6N, 6 added
+#14 2304 Davena Brightmore: 6N: wd HM 2mg qty 1 room 630 (for 0.5 mg/0.25 mL dose). waste 0.5ml wit. Orwenby RN
+#15 2315 K. Dorrell: withdrew dilaudid 2mg carpuject 1 carpuject (5E cab) for rm525, giving 0.75ml, wasted 0.25ml, w/ Stanforth
+#16 2329 Davena Brightmore: Late entry (2232): 6 North: wd hydromorphone 2mg carpuject qty 1 pt 632 (giving 0.5mg); waste 1.5mg witnessed by Nerith
+#17 2332 K. Dorrell: fire drill on the floor, cabinets locked during drill
+#18 2355 Z. Chelwyn: pulled oxy IR 5mg 2 tabs from 6 North for rm602, giving 7.5 mg (late entry, happened at 22:41)
+#19 0010 Yselle Kirtlow: pt 428: lorazepam 1 vial pulled from 4W; for 0.5ml dose, 0.5 mL waste in rx destroyer, witness N Tolhurst
+#20 0012 Morvenna Felsham: rm 630: lorazepam 2mg x 1 pulled from 6N; dose 0.5 mg/0.25 mL; wasted 1.5 mg, witnessed by Isandre Stanforth RPh
+#21 0016 Zorabel Chelwyn: remainder of #18 wasted (half a tab), witness N. Tolhurst RPh
+#22 0027 Felsham, M.: withdrew LORazepam 1 vial (6N cab) for rm 632, giving 1mg (0.5mL)
+#23 0049 Yselle Kirtlow: *late* 23:02 - 4 West: wd MSO4 x 1 rm410 (dose 3 mg/0.75 mL); wasted rest (1 mg/0.25 mL), need cosign
+#24 0051 Arvelle Fallbrook: LATE ENTRY for 2246: removed 2 tabs oxy 5 East for rm 535 - dose 5 mg
+#25 0110 B. Tregallow: transferring two dilaudid from 5E over to 6N
+#26 0116 Faruel Orwenby: witnessed waste for #23 (Y Kirtlow), cosigning
+#27 0117 M. Felsham: wasting 1mg left from entry 22. witnessed by F Orwenby
+#28 0120 Davena Brightmore: rec'd transfer entry 25: 2 HM 2 mg into 6 North
+#29 0122 Nerith Tolhurst: pharmacy restock: 5 East oxy x8
+#30 0128 Arvelle Fallbrook: return bin: Roxicodone x1 from #24
+#31 0133 Stanforth, I.: refilled Ativan 2mg in 4 West, 6 added
+#32 0134 Orwenby, F.: pulled lorazepam x 1 from 4W for rm 421, for a 1 mg/0.5 mL dose. waste 1 mg witness N Tolhurst
+#33 0216 B. Tregallow: RPh paged about the tube station on 5E, working again
+#34 0244 Dorrell, K.: removed x2 perc 5-325 5E for pt 508 - giving 5 mg; 5mg wasted, no second RN free, cosign later
+#35 0254 Arvelle Fallbrook: rm 535: oxycodone x1 pulled from 5E; dose 5mg
+#36 0256 Davena Brightmore: re #14: dose charted 0.5mg in error, actual 1mg
+#37 0310 Morvenna Felsham: took x1 HYDROmorphone from 6N for room 635. dose 2 mg
+#38 0337 Davena Brightmore: 6N: wd morphine x 1 rm602 (giving 4 mg)
+#39 0338 Fallbrook, A.: removed qty 1 fentaNYL 100mcg/2mL 5E for rm510 - giving 50 mcg
+#40 0356 A. Fallbrook: wasting half the vial (50 mcg) left from my 03:38 fentanyl. K Dorrell witnessed
+#41 0406 Orwenby, F.: 4W - MSO4 4mg/mL 1 carpuject out for room 439, 3 mg ordered
+#42 0412 Y. Kirtlow: rm 407: Percocet 5/325 one tab pulled from 4 West
+#43 0417 Stanforth, I.: loaded 5 midazolam 2mg/2mL into 6N
+#44 0422 F. Orwenby: wasting 1mg left from my 0406 morphine. witnessed by Brightmore
+#45 0427 Davena Brightmore: Late entry (0341): 6 North - HM qty 1 out for pt 635, 0.5 mg/0.25 mL ordered; remaining 1.5mg wasted, w/ D Brightmore RN
+#46 0451 Kelmara Dorrell: pulled oxycodone-APAP 5/325mg 2 tabs from 5E for rm535, giving 5mg
+#47 0500 Yselle Kirtlow: transfer 1 hydromorphone 2 mg/mL 4W to 5E
+#48 0506 D. Brightmore: amend #45: witness I Stanforth
+#49 0508 Zorabel Chelwyn: removed x1 oxy 5 mg 4W for room 421 - for a 2.5mg dose. 2.5 mg (half tab) waste in rx destroyer, Nerith Tolhurst witnessed
+#50 0510 Dorrell, K.: received 1 HM 2 mg/1 mL from 4W (#47), loaded in 5E
+#51 0524 Kelmara Dorrell: return bin: oxy/APAP x1 from #46
+#52 0524 Fallbrook, A.: late cosign - I witnesed the waste at #34
+#53 0529 Tregallow, B.: loaded 9 fentaNYL 100mcg/2mL into 5 East
+#54 0609 Faruel Orwenby: removed one vial lorazepam 2mg vial 4W for rm407 - dose 1mg
+#55 0611 Yselle Kirtlow: took x1 oxy 5mg tab from 4W for rm407. dose 5 mg
+#56 0617 D. Brightmore: 4W cabinet screen cleaned, touch calibration ok
+#57 0632 Zorabel Chelwyn: withdrew Percocet 1 tab (5E cab) for rm 535, gave 5mg
+#58 0636 F. Orwenby: the 0609 pull: wasted 1.5mg (0.75mL), w/ N. Tolhurst

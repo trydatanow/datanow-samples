@@ -1,0 +1,77 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / ICU / 6N
+Night shift 2026-10-20 1900 to 2026-10-21 0700
+
+#1 1900 G. Underhay: shift opened, CS keys recieved
+#2 1916 Lavisse Ambrecht: withdrew ativan 2 mg/mL one vial (6 North cab) for rm 622, for a 2mg (1mL) dose
+#3 1919 Wenna Edrington: room 638: morph one carpuject pulled from 6N
+#4 1957 S. Bramscott: 4W - Percocet 5/325 one tab out for pt 435
+#5 2028 Ambrecht, L.: cabinet keys handed to relief RN for break, back at the cart
+#6 2035 S. Bramscott: rm 426: Roxicodone x1 pulled from 4W
+#7 2100 Zorabel Kenderdine: pharmacy restock: 6 North dilaudid x13
+#8 2125 Bramscott, S.: Late entry (21:02): withdrew hydromorph one carpuject (4 West cab) for room 406, for 0.5mg dose
+#9 2129 Saffrel Bramscott: rm406: HM 2 mg/mL x 1 pulled from 4W; gave 0.5 mg/0.25 mL
+#10 2141 Bramscott, S.: withdrew Ativan 2 mg/mL qty 1 (4W cab) for room 423, gave 0.5 mL. remaining 0.5 mL wasted, witness Chelwyn
+#11 2143 Tobrin Dorrell: took 1 carpuject HYDROmorphone from ICU for bed 1. pt refused
+#12 2152 S. Bramscott: withdrew Ativan x1 (4W cab) for rm433, for a 2 mg (1 mL) dose
+#13 2152 Bramscott, S.: wasted 1.5mg (0.75mL) HYDROmorphone from line #8, witness Dariel SN
+#14 2153 Tobrin Dorrell: RTS x1 dilaudid from the 2143 pull
+#15 2201 S. Bramscott: correction #13 - waste witness T Dorrell (not Stanforth)
+#16 2204 I. Chelwyn: took qty 1 morphine from 4W for rm426. pt refused
+#17 2210 Tobrin Dorrell: bed 11: morphine 4mg x1 pulled from ICU; giving 0.5 mL
+#18 2218 Ivarra Chelwyn: put 1 morphine back in the pocket unopend - the room 426 morph
+#19 2220 Dorrell, T.: pulled midaz qty 1 from ICU for bed 2
+#20 2220 Fallbrook, F.: ICU refill - 4 versed loaded to pocket
+#21 2223 Kenderdine, Z.: over par: 1 Versed out of ICU back to pharmacy
+#22 2224 S. Bramscott: wasted 1 mg LORazepam from entry 12, witnessed by G Underhay RPh
+#23 2226 Tobrin Dorrell: pulled versed x1 from ICU for bed 5, for a 1 mg dose
+#24 2237 T. Dorrell: withdrew morphine 1 carpuject (ICU cab) for bed 17, for 4 mg (1 mL) dose
+#25 2237 Edrington, W.: 6 North - oxy IR 5mg two tabs out for rm 602, 5 mg ordered
+#26 2247 Edrington, W.: 1 oxy to return bin (from entry 25)
+#27 2251 Tobrin Dorrell: wasting 0.5ml left from #17. Galenne witnessed
+#28 2255 Faruel Fallbrook: void #9 - duplicate of #8
+#29 2305 Z. Kenderdine: 4W: hydromorphone 2 mg/mL x2 out to ICU (transfer)
+#30 2310 T. Dorrell: wasted half the vial (1 mg) Versed from #23, w/ Saffrel RN
+#31 2318 L. Ambrecht: 6 North: wd Versed 2mg/2mL x1 rm 602 (0.5 mg/0.5 mL ordered), 1.5mg (1.5mL) waste in rx destroyer, D Stanforth witnessed
+#32 2325 I. Chelwyn: rm 433: hydromorph qty 1 pulled from 4W; for 0.5ml dose
+#33 2325 Tobrin Dorrell: received 2 HYDROmorphone 2 mg/1 mL from 4 West (entry 29), loaded in ICU
+#34 2336 Fallbrook, F.: correction to #12: dose should be 0.5 mL, not 2mg
+#35 2345 Faruel Fallbrook: 4W refill - 4 Ativan loaded to pocket
+#36 2346 L. Ambrecht: pulled morphine 4mg/1mL x1 from 6N for pt 609, giving 0.75ml
+#37 2351 Chelwyn, I.: waste from the room 433 HYDROmorphone: 0.5 mL, wit. Bramscott
+#38 0013 Ambrecht, L.: biomed called, 6N drawer 3 sticking, still usable
+#39 0018 Ambrecht, L.: correction #31 - witness G. Underhay (not Stanforth)
+#40 0023 L. Ambrecht: wasting 0.25ml left from #36. witness to follow
+#41 0033 Chelwyn, I.: took x 1 hydromorphone 2mg carpuject from 4W for rm435. 0.25 mL ordered
+#42 0104 Chelwyn, I.: entry 41 waste - 1.5 mg/0.75 mL, T. Dorrell witnessed
+#43 0108 Brockless, K.: ICU - lorazepam 2mg/mL qty 1 out for bed 18, for a 1mg (0.5mL) dose
+#44 0113 Underhay, G.: ICU refill - 7 hydromorphone 2mg carpuject loaded to pocket
+#45 0150 Bramscott, S.: 4W - Dilaudid 2 mg 1 carpuject out for rm435, giving 0.5mg. wasted rest (1.5mg, 0.75mL), wit. Zorabel
+#46 0153 Brockless, K.: my 01:08 pull waste - 0.5 mL, witness Fallbrook
+#47 0158 Lavisse Ambrecht: LATE ENTRY for 0054: 6 North - oxy 5 mg x2 out for rm 631
+#48 0159 W. Edrington: took x 1 midazolam from 6N for rm609. gave 1 mL
+#49 0203 W. Edrington: waste from the 0159 pull: 1.5 mL, Bramscott RN witnessed
+#50 0203 K. Brockless: 4W cabinet rebooted after network blip, back up 2 min later
+#51 0210 Saffrel Bramscott: withdrew MSO4 4 mg carpuject qty 1 (4W cab) for pt 437, for a 3 mg/0.75 mL dose
+#52 0212 Bramscott, S.: discrepancy #40 morphine resolved per charge RN
+#53 0219 Bramscott, S.: waste from entry 51: 1mg, w/ Fallbrook RPh
+#54 0224 Fallbrook, F.: refilled LORazepam in 6N, 8 added
+#55 0228 Dorrell, T.: bed 17: morph 4mg/mL two carpujects pulled from ICU; giving 6mg
+#56 0232 Bramscott, S.: #45 witness was charted as Zorabel Kenderdine in error, correct witness is T Dorrell
+#57 0313 T. Dorrell: wasting half the carpuject (2 mg) left from entry 55. wit. Galenne RPh
+#58 0330 Stanforth, D.: witnesed waste for #40 (L. Ambrecht), cosigning
+#59 0439 T. Dorrell: removed x 1 Ativan 2 mg/mL ICU for bed 13 - giving 1mg. 1 mg/0.5 mL waste in rx destroyer, w/ G. Underhay
+#60 0447 Fallbrook, F.: 4W LORazepam 2 mg/mL x1 pulled, sent to main pharmacy - over par
+#61 0501 Dorrell, T.: pulled Dilaudid x 1 from ICU for bed 5, for a 2 mg dose (late entry, happened at 0337)
+#62 0511 Ivarra Chelwyn: withdrew perc x2 (4 West cab) for room 423, gave 5 mg
+#63 0513 K. Brockless: bed 18: versed 2 mg/2 mL x1 pulled from ICU; dose 0.5mg (0.5mL). 1.5 mL waste in rx destroyer, witnessed by Bramscott
+#64 0524 S. Bramscott: LATE ENTRY for 0454: took two tabs Roxicodone 5 mg from 4 West for pt 437. 7.5mg ordered, 2.5 mg (half tab) waste in rx destroyer, no second RN free, cosign later
+#65 0530 Saffrel Bramscott: took x2 LORazepam from 4W for room 437. dose 2 mg (1 mL)
+#66 0537 Lavisse Ambrecht: took x 1 morph from 6N for room 608. for 3mg dose
+#67 0540 Saffrel Bramscott: withdrew oxy IR 2 tabs (4W cab) for rm 437, giving 5 mg
+#68 0543 Chelwyn, I.: 1 unopened percocet back in pocket, from the rm 423 oxycodone/APAP
+#69 0552 S. Bramscott: 1 unopened Roxicodone back in pocket, from entry 67
+#70 0554 Wenna Edrington: #48 dose should read 0.5mg (0.5mL) (not 1mg)
+#71 0557 Zorabel Kenderdine: pharmacy notified that 6N is low on par, will check at next run
+#72 0606 Dorrell, T.: removed qty 1 Versed 2mg/2mL ICU for bed 5 - giving 1 mg, wasted 1mg (1mL), K Brockless RN witnesed
+#73 0626 L. Ambrecht: wasted 1 mg/0.25 mL morphine from entry 66, witness Fallbrook
+#74 0647 Fallbrook, F.: correction to #65: qty should be 1, not 2

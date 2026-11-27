@@ -1,0 +1,78 @@
+DISCHARGE MEASUREMENT NOTES   HS-117  Larch Run blw Tolley Mill
+Date 2026-09-27   Party: M. Pevensley
+Method: wading, tag line; stations from IP on left bank; units metres
+Meter s/n SW-772
+gage ht 0.898 m @ 09:07
+REW 32.9 (sloping bank, dry)
+Vert at 31.3, depth 0.33
+    six-tenths  35 rev  48.7 sec
+Vert at 30.7, depth 0.39
+    .6  38 rev  43.0 sec
+    5° to normal
+Vert at 30.0, depth 0.44
+    6/10  44 rev  41.7 sec
+Vert at 29.1, depth 0.49
+    0.6  51 rev  41.6 sec
+Vert at 28.2, depth 0.53
+    six-tenths  70 rev  49.7 sec
+Vert at 26.5, depth 0.58
+    60%  93 rev  63.1 sec
+    10 deg off normal
+Vert at 24.8, depth 0.62
+    0.6  85 rev  48.0 sec
+VOID Sta 24.7: d=0.62; .6 90r 48.0s
+Meter changed to s/n 21447
+Vert at 24.1, depth 0.54
+    0.6  36 rev  43.4 sec
+Vert at 23.3, depth 0.66
+    60%  36 rev  43.6 sec
+Vert at 22.6, depth 0.69
+    .6  52 rev  55.8 sec
+Vert at 21.4, depth 0.72
+    60%  42 rev  46.2 sec
+Vert at 20.9, depth 0.74
+    6/10  53 rev  53.0 sec
+Vert at 19.5, depth 0.79
+    two-tenths  58 rev  51.3 sec
+    8/10  46 rev  61.9 sec
+Vert at 18.6, depth 0.83
+    2/10  49 rev  45.5 sec
+    80%  53 rev  62.5 sec
+Vert at 18.1, depth 0.74
+    2/10  54 rev  50.1 sec
+    .8  54 rev  62.9 sec
+~~Sta 18.1: d=0.84; 0.2 58r 50.1s; 0.8 50r 62.9s~~
+Vert at 16.2, depth 0.89
+    two-tenths  67 rev  59.7 sec
+    8/10  52 rev  68.8 sec
+    ang 25°
+Vert at 14.1, depth 0.88
+    20%  67 rev  62.1 sec
+    8/10  49 rev  68.6 sec
+Vert at 13.2, depth 0.86
+    two-tenths  65 rev  66.9 sec
+    0.8  30 rev  43.2 sec
+Sta 13.2: d=0.86; two-tenths 69r 66.9s; 80% 38r 43.2s   <- scratch this, weed on cups
+Vert at 12.7, depth 0.84
+    2/10  44 rev  50.2 sec
+    80%  26 rev  40.3 sec
+Vert at 11.1, depth 0.75
+    two-tenths  47 rev  59.7 sec
+    .8  29 rev  48.1 sec
+Vert at 9.5, depth 0.61
+    6/10  28 rev  50.2 sec
+Vert at 9.0, depth 0.56
+    six-tenths  25 rev  44.4 sec
+    ang 25°
+Gauge 0.872 m 10:24
+Vert at 7.9, depth 0.44
+    0.6  37 rev  65.5 sec
+7.9 again:
+Vert at 7.9, depth 0.44
+    60%  25 rev  62.4 sec
+Vert at 7.1, depth 0.33
+    6/10  17 rev  53.8 sec
+LEW 5.5, d 0.00
+Correction: depth at 24.1 = 0.64
+Correction: depth at 18.1 = 0.84
+Gauge 0.867 m 10:41 am

@@ -1,0 +1,56 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / 4W / 6N
+Day shift 2026-03-18 0700 to 1900
+
+#1 0701 Lorrin Chelwyn: shift opened, CS keys received
+#2 0711 S. Underhay: removed qty 1 hydromorphone 5E for room 534 - 1 mg/0.5 mL ordered, waste 0.5ml witnessed by Ivarra Wendlow RN
+#3 0724 Isandre Wimbourne: fire drill on the floor, cabinets locked during drill
+#4 0743 D. Marbeck: pulled LORazepam 2mg vial qty 1 from 4W for rm 412, for 1mg (0.5mL) dose. half the vial (1 mg) waste in rx destroyer, wit. Isandre RPh
+#5 0801 Bevin Carridge: 4 West: wd perc x3 room 427 (dose 10mg)
+#6 0805 I. Wendlow: pt 519: Sublimaze one vial pulled from 5E; 0.5 mL ordered; 1.5ml waste in rx destroyer, witnessed by B. Carridge RN
+#7 0827 B. Carridge: 4 West: wd oxycodone-APAP x1 rm427
+#8 0832 Wendlow, I.: took x1 oxycodone from 5E for pt 530. for 2.5 mg dose
+#9 0853 Wendlow, I.: waste from line #8: 2.5 mg (half tab), I. Wimbourne witnessed
+#10 0932 B. Carridge: pt 408: Roxicodone 1 tab pulled from 4W
+#11 0949 Mabriel Quarmby: RPh paged about the tube station on 5E, working again
+#12 0951 Halvene Esterby: 6N restock hydromorphone +14
+#13 1006 Yselle Zellwood: removed x 1 HYDROmorphone 2mg/mL 6N for rm603 - dose .5mg, 0.75ml waste in rx destroyer, witnessed by Mabriel Quarmby
+#14 1013 Halvene Esterby: 5E restock Percocet +11
+#15 1029 I. Wimbourne: correction to #5: qty should be 2, not 3
+#16 1035 Bevin Carridge: removed x1 LORazepam 2 mg/mL 4W for pt 412 - gave 0.5 mg. 0.75ml waste in rx destroyer, wit. Ivarra
+#17 1046 Y. Zellwood: *late* 08:36 - pulled oxy IR 5mg tab two tabs from 6N for rm630, gave 7.5 mg. waste 1.25 mg I Wendlow witnessed
+#18 1047 Esterby, H.: loaded 5 oxy/APAP 5-325 into 4W
+#19 1059 M. Quarmby: withdrew LORazepam 2mg/mL one vial (6N cab) for rm614, for 1 mg dose
+#20 1103 Wendlow, I.: took qty 1 HM from 5E for rm 505.
+#21 1131 Bevin Carridge: rm 409: HYDROmorphone 2 mg/mL x 1 pulled from 4W; gave 1mg. wasted 1 mg, witness to follow
+#22 1151 I. Wimbourne: #17 waste amount should read 1/2 tab (not 1.25 mg)
+#23 1200 M. Quarmby: LATE ENTRY for 1128: removed x1 Ativan 2mg/mL 6 North for rm 605 - for a 0.25ml dose. wasted 1.5mg (0.75mL), Ivarra witnessed
+#24 1208 Dariel Marbeck: rm 412: percocet 5/325mg two tabs pulled from 4 West; for 5mg dose
+#25 1235 Isandre Wimbourne: 5 East cabinet screen cleaned, touch calibration ok
+#26 1251 Marbeck, D.: RTS x1 perc from the rm 412 Percocet
+#27 1251 Y. Zellwood: 6N - oxyCODONE 5 mg x2 out for room 630, 5 mg ordered
+#28 1258 Carridge, B.: took two tabs oxycodone from 4 West for pt 409. dose 10mg
+#29 1329 S. Underhay: withdrew morphine 4mg/1mL x 1 (5E cab) for rm524, gave 1 mL
+#30 1329 Y. Zellwood: dropped 1 unopened oxy in return bin - #27
+#31 1330 Halvene Esterby: pharmcy restock: 4W lorazepam 2mg/mL x7
+#32 1330 Ivarra Wendlow: charge RN reviewed open items on 6N with pharmacy
+#33 1403 Halvene Esterby: 5E restock oxycodone 5mg tab +5
+#34 1418 Halvene Esterby: cabinet keys handed to relief RN for break, back at the cart
+#35 1427 S. Underhay: #21 hydromorph discrepancy closed by charge nurse
+#36 1446 Mabriel Quarmby: took x1 oxyCODONE 5mg from 6N for rm 603. 7.5mg ordered, half tab wasted after dose, wit. Wimbourne RPh
+#37 1511 I. Wendlow: pulled fentanyl one vial from 5E for rm500, gave 25mcg, 100mcg wasted, witness Lorrin Chelwyn
+#38 1530 Mabriel Quarmby: withdrew oxy IR 1 tab (6N cab) for room 630, giving 2.5mg; 1/2 tab wasted, witness I. Wendlow
+#39 1532 Marbeck, D.: 4 West - oxy IR 5mg tab 1 tab out for pt 406, gave 5mg
+#40 1550 S. Underhay: pt 524: oxycodone two tabs pulled from 5 East
+#41 1600 Y. Zellwood: rm639: hydromorphone 2 mg x1 pulled from 6N; 0.5 mL ordered; remaining 0.5ml wasted, witness Isandre Wimbourne
+#42 1612 B. Carridge: 4 West - oxy 5mg one tab out for room 414, 5mg ordered
+#43 1626 H. Esterby: 5E: morphine x1 out to 4W (transfer)
+#44 1631 Ivarra Wendlow: removed x 2 Sublimaze 100 mcg/2 mL 5 East for pt 504 - gave 150mcg
+#45 1639 Bevin Carridge: return to stock one tab oxy (entry 42)
+#46 1702 Ivarra Wendlow: remainder of line #44 wasted (1ml), witness L. Chelwyn
+#47 1708 Carridge, B.: withdrew dilaudid 2 mg/mL one carpuject (4W cab) for pt 412, held, pt refused
+#48 1721 D. Marbeck: discrepancy #43 morphine resolved per charge RN
+#49 1740 B. Carridge: 1 hydromorphone to return bin (from my 1708 pull)
+#50 1808 Quarmby, M.: 6 North: wd morph qty 1 rm639 (2mg, 0.5mL ordered)
+#51 1817 Dariel Marbeck: pt 414: hydromorph 1 carpujet pulled from 4 West; for 2mg dose
+#52 1833 Lorrin Chelwyn: re #36: number pulled charted 1 in error, actual 2
+#53 1843 M. Quarmby: the rm 639 morphine waste - 2 mg/0.5 mL, w/ I. Wimbourne

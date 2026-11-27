@@ -1,0 +1,17 @@
+Expense notes - Niamh Morrant - trip to Pellbridge
+
+C4945: airfare
+C4958: breakfast for 5 incl. me, Lumaris
+C4966: dinner
+C4975: lunch w/ 2 from Stonefold, alcohol GBP 16.22, tip was GBP 11.54
+C4978: taxi back to hotel
+C4951: two nights at the hotel
+L1: Mar 24: ride-hail to client, GBP 19.76
+L2: paid cash Tue: lunch alone, tip 1.46 GBP, £10.41
+L3: ride to the office, GBP 46.18, 23 Mar
+L4: ride app back from dinner, Mar 23, 14.02 GBP, lost the receipt
+L5: dinner w/ 2 from Lumaris, incl. £17.75 tip, 106.64 GBP, Mar 22, forgot receipt
+L6: drove to the airport 22 Mar, 22 miles counting the drive home
+L7: L3 should say amount GBP 38.48, not amount GBP 46.18
+L8: line 4 should say amount 17.53 GBP, not total 14.02 GBP
+L9: correction to L6: 12 mi, not 22 mi

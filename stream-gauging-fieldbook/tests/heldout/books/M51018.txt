@@ -1,0 +1,43 @@
+DISCHARGE MEASUREMENT NOTES   HS-251  Mistle R nr Penwick
+Date 2026-07-24   Party: K. Ardane
+Method: wading, tag line; stations from IP on left bank; units feet
+Using meter #OTT-58214
+Sta     Depth  Obs  Revs Sec
+Gauge 10.12 ft 7:13 am
+LEW 14.0, d 0.00
+17.5    0.85   .6    65   64.0  
+~~19.5    1.15   six-tenths 64   45.2  ~~
+19.5    1.15   0.6   64   45.2  
+22.0    1.45   0.6   125  64.9    20° to normal
+26.5    1.95   .6    129  51.1    angle 20 deg
+27.5    2.05   0.6   172  66.2  
+34.5    2.45   six-tenths 165  46.3  
+39.5    2.55   2/10  296  67.4    0.8   116  41.2  
+43.0    2.50   .2    248  62.6    eight-tenths 135  45.6  
+45.0    2.45   6/10  274  68.7    cos .99
+~~45.0    2.45   6/10  275  68.7    angle coeff .99~~
+46.0    2.45   six-tenths 215  59.7  
+47.5    2.40   six-tenths 262  69.6  
+50.5    2.30   six-tenths 198  51.1  
+53.0    2.20   six-tenths 268  69.0  
+55.0    2.10   0.6   172  46.7  
+57.0    2.00   0.6   148  41.6  
+60.0    1.90   six-tenths 172  51.3  
+~~62.0    1.85   0.6   156  45.1  ~~
+62.0    1.85   60%   156  45.1  
+64.0    1.80   0.6   143  47.4  
+65.5    1.75   six-tenths 166  58.7  
+70.5    1.60   60%   147  60.0    ang coef 0.98
+72.0    1.55   six-tenths 140  60.0    angle coeff .91
+72.0    1.55   0.6   136  60.0    angle coeff .91   <- scratch this, weed on cups
+73.0    1.50   60%   115  47.1  
+74.5    1.45   0.6   121  55.6    ang 10°
+77.0    1.30   60%   98   52.5  
+VOID 80.5    1.00   60%   72   54.7    cf .96
+80.5    1.00   six-tenths 76   54.7    ang coef 0.96
+REW 85.5, d 0.00
+65.5 again:
+65.5    1.75   60%   156  55.6  
+74.5 again:
+74.5    1.45   6/10  110  52.5    ang 10°
+gage ht 10.18 ft @ 8:49 am

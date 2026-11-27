@@ -1,0 +1,69 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 4W / 5E
+Day shift 2026-09-25 0700 to 1900
+
+#1 0702 N. Chelwyn: shift opened, CS keys received
+#2 0711 C. Orchardson: 5E: wd morphine one carpuject room 533 (dose 2mg)
+#3 0718 Orchardson, C.: rm533: morphine one carpuject pulled from 5 East; giving 2 mg/0.5 mL
+#4 0739 Nerith Chelwyn: disregard #3, double charted (same as #2)
+#5 0747 Cadris Orchardson: waste from line #2: 1 mL, cosign pending
+#6 0753 Lorrimer, D.: bay 5: Versed qty 1 pulled from PACU; for a 1ml dose
+#7 0754 Zellwood, U.: pt 505: oxycodone/APAP 5/325mg two tabs pulled from 5E; gave 10 mg
+#8 0806 Lavisse Edrington: withdrew Dilaudid 1 carpuject (4W cab) for rm 426, dose 1 mg
+#9 0815 Q. Dorrell: loaded 4 fentaNYL 100mcg into 5 East
+#10 0846 Ulverby, I.: pharmacy notified that PACU is low on par, will check at next run
+#11 0857 Q. Dorrell: cosign #5 waste
+#12 0903 Ivarra Ulverby: 4 West - oxycodone 2 tabs out for pt 418, giving 5mg
+#13 0908 Ivarra Ulverby: pt 438: oxycodone 5 mg 1 tab pulled from 4W; gave 5 mg
+#14 0920 Dorrell, Q.: refilled morphine 4mg/mL in PACU, 5 added
+#15 0922 Stanforth, B.: withdrew fentanyl qty 1 (PACU cab) for bay 5, held, pt refused
+#16 0922 Quorra Dorrell: 4 West restock hydromorph 2mg/mL +4
+#17 0923 I. Ulverby: withdrew Percocet 5-325 one tab (4W cab) for rm426, dose 5mg
+#18 0923 U. Zellwood: unit huddle, nothing for the log
+#19 0924 D. Lorrimer: removed x1 midaz 1mg/mL PACU for bay 11 - for a 2ml dose
+#20 0931 I. Ulverby: my 0903 oxy: one Roxicodone into the return bin, sealed
+#21 0935 Bevin Stanforth: return to stock one vial fentanyl (my 09:22 pull)
+#22 0947 Orchardson, C.: withdrew MSO4 4 mg qty 1 (5E cab) for rm 528
+#23 0947 Orchardson, C.: 5 East: wd perc two tabs room 515 (giving 5mg)
+#24 0959 Ulverby, I.: room 426: Dilaudid 2mg x1 pulled from 4 West; dose 1 mg
+#25 1004 I. Ulverby: waste from the pt 426 HYDROmorphone: 1 mg, w/ Edrington
+#26 1013 D. Lorrimer: 5E printer jammed, label paper replaced
+#27 1035 Cadris Orchardson: waste from #23: 5mg, witnessed by Nerith Chelwyn RPh
+#28 1100 Nerith Chelwyn: resolved discrepancy #5 morphine after review with nurse, no count change
+#29 1124 Underhay, A.: took two tabs oxyCODONE from 5E for rm528. for 5 mg dose, wasted rest (5 mg), Cadris witnessed
+#30 1140 Lorrimer, D.: pulled fentaNYL 100 mcg vial x1 from PACU for bay 5, for a 100mcg dose
+#31 1144 Stanforth, B.: took x1 versed 2mg vial from PACU for bay 11. for 1 mL dose. 1 mg (1 mL) wasted, Underhay witnessed
+#32 1152 Underhay, A.: rm 531: Roxicodone two tabs pulled from 5 East; gave 5 mg
+#33 1156 A. Underhay: return bin: oxy IR x1 from the pt 531 oxycodone
+#34 1207 Cadris Orchardson: pt 505: morphine 4mg/mL one carpuject pulled from 5E; for 2 mg/0.5 mL dose
+#35 1250 Orchardson, C.: remainder of my 1207 pull wasted (2mg, 0.5mL), witness Stanforth
+#36 1257 Lavisse Edrington: LATE ENTRY for 1028: 4W: wd oxycodone x1 rm 418
+#37 1334 Bevin Stanforth: removed x1 fentaNYL PACU for bay 5 - giving 0.5ml, remaining 1.5ml wasted, wit. N. Chelwyn
+#38 1341 Lorrimer, D.: transfer 2 MSO4 PACU to 4W
+#39 1351 Cadris Orchardson: withdrew fentanyl 100 mcg vial 1 vial (5E cab) for rm500
+#40 1412 Underhay, A.: removed two tabs oxycodone 5mg tab 4W for pt 432 - for a 10mg dose
+#41 1413 Nerith Chelwyn: fire drill on the floor, cabinets locked during drill
+#42 1418 C. Orchardson: RPh paged about the tube station on PACU, working again
+#43 1427 Ambrel Underhay: my 1412 oxycodone: one oxyCODONE into the return bin, sealed
+#44 1455 Edrington, L.: 4W: wd ativan x 1 pt 424 (gave 1 mg)
+#45 1501 L. Edrington: #44 waste - 1.5 mg, w/ Stanforth
+#46 1516 U. Zellwood: transferring three Dilaudid 2 mg/mL from 5E over to 4W
+#47 1523 Edrington, L.: 4 West: wd hydromorph 1 carpuject pt 418 (for 2mg, 1mL dose)
+#48 1523 L. Edrington: re #45: waste amount charted 1.5 mg/0.75 mL in error, actual 0.5 mL
+#49 1527 Stanforth, B.: PACU: wd HYDROmorphone x1 bay 1 (giving 0.25 mL). 0.75 mL waste in rx destroyer, witnessed by I. Ulverby
+#50 1532 D. Lorrimer: PACU: wd midazolam 1 vial bay 10 (0.5mg ordered). wasted rest (1.5 mg), need cosign
+#51 1532 L. Edrington: rec'd transfer entry 38: 2 morph 4mg/mL into 4 West
+#52 1550 Ivarra Ulverby: pulled hydromorph qty 1 from 4W for rm412, for a 2 mg (1 mL) dose
+#53 1558 Underhay, A.: pulled perc 5/325 one tab from 5 East for rm531, for 5mg dose
+#54 1602 Ursel Zellwood: removed x2 oxy IR 5mg 5E for pt 512 - giving 5 mg, 5 mg wasted, witnessed by Nerith Chelwyn
+#55 1642 Zellwood, U.: 5E: wd oxyCODONE one tab rm 528 (giving 5 mg)
+#56 1705 C. Orchardson: removed x1 morphine 4 mg 5E for pt 505 - for a 1ml dose
+#57 1706 Lorrimer, D.: took one vial fentanyl from PACU for bay 4. dose 50 mcg (1 mL). 1 mL wasted, w/ Nerith
+#58 1712 Dariel Lorrimer: PACU: wd fentaNYL 3 vials bay 7 (giving 150 mcg)
+#59 1721 L. Edrington: rm 433: morph qty 2 pulled from 4W; for 1.5 mL dose
+#60 1725 Ursel Zellwood: pulled MSO4 4mg/1mL one carpuject from 5E for rm531, for 2mg dose, wasted 2mg (0.5mL), witness to follow (late entry, happened at 1630)
+#61 1734 Lorrimer, D.: entry 58: wasted 50 mcg (1 mL), w/ I Ulverby RN
+#62 1736 N. Chelwyn: #46: transfer discrepancy reviewed and resolved
+#63 1739 A. Underhay: #40 dose was charted as 10mg in error, correct dose is 5mg
+#64 1803 Q. Dorrell: late cosign - I witnessed the waste at #50
+#65 1805 Ivarra Ulverby: removed x1 oxycodone 5mg tab 4W for room 432 - giving 5 mg
+#66 1827 Bevin Stanforth: late entry, actual time 1645. withdrew versed x1 (PACU cab) for bay 10, for a 1mg (1mL) dose; 1mg (1mL) wasted, Dariel Lorrimer RN witnessed

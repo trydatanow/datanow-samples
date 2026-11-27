@@ -1,0 +1,37 @@
+DISCHARGE MEASUREMENT NOTES   HS-412  Wrennet Fork abv Kettering Falls
+Date 2026-09-04   Party: D. Merrowby / L. Vellacott
+Method: wading, tag line; stations from IP on left bank; units metres
+Meter s/n OTT-58214
+Sta     Depth  Obs  Revs Sec
+Gauge 0.924 m 11:40
+LEW @ 0.7 depth 0
+1.7     0.17   .6    83   68.8  
+2.6     0.26   .6    130  60.2  
+Gauge 0.926 m 11:52
+4.3     0.39   0.6   131  40.1  
+5.3     0.45   0.6   209  55.0  
+6.3     0.52   .6    248  60.7  
+7.6     0.58   0.6   241  47.8  
+8.7     0.62   0.6   270  48.9    ang coef 0.99
+9.9     0.75   .6    278  50.9  
+11.2    0.67   .6    233  41.8  
+12.8    0.67   0.6   260  41.7  
+14.7    0.64   .6    356  59.5  
+15.9    0.62   .6    409  63.3  
+17.8    0.57   .6    282  43.8    angle 15 deg
+Gauge 0.932 m 12:29
+19.4    0.54   0.6   339  61.6  
+20.2    0.52   0.6   309  54.1  
+21.5    0.49   0.6   287  51.6  
+Meter changed to s/n SW-772
+22.5    0.47   .6    198  43.5  
+23.1    0.47   .6    237  55.0  
+25.0    0.43   0.6   268  66.6    coef 0.91
+26.2    0.41   .6    178  50.0  
+28.1    0.36   0.6   183  70.2  
+Redo 28.1:
+28.1    0.36   .6    177  67.1  
+30.2    0.25   .6    97   56.2  
+REW 32.2 depth 0.03 (wall)
+Correction: depth at 9.9 = 0.65
+Gauge 0.939 m 13:10

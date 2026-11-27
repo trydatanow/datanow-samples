@@ -1,0 +1,74 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / 5E / 6N
+Night shift 2026-03-22 1900 to 2026-03-23 0700
+
+#1 1902 U. Dunsevick: start of shift, cabinets checked online
+#2 1905 Corrander, B.: withdrew fentanyl 50 mcg/mL x 1 (5E cab) for pt 531, 1.5 mL ordered
+#3 1919 U. Dunsevick: cabinet keys handed to relief RN for break, back at the cart
+#4 1924 T. Pimbury: 6N restock oxy IR 5mg +5
+#5 1933 Brisande Corrander: wasted 0.5 mL Sublimaze from the 1905 pull, wit. A. Brightmore
+#6 1943 A. Tolhurst: late entry, actual time 19:20. took x1 Percocet from 4 West for rm 411. for a 5mg dose
+#7 1954 Ambrel Tolhurst: withdrew oxycodone 5mg two tabs (4 West cab) for rm 436
+#8 2022 Ambrel Tolhurst: transfer 2 MSO4 4W to 5 East
+#9 2033 U. Nunwick: biomed called, 5 East drawer 3 sticking, still usable
+#10 2109 B. Corrander: withdrew dilaudid qty 1 (5E cab) for rm535, for 2 mg (1 mL) dose
+#11 2114 U. Nunwick: took 1 carpuject MSO4 4 mg carpuject from 6 North for rm 606. held, pt refused
+#12 2117 B. Corrander: late entry, actual time 19:38. pulled percocet 5/325mg one tab from 5E for room 517, giving 5 mg
+#13 2136 Lorrin Orwenby: 5E cabinet rebooted after network blip, back up 2 min later
+#14 2140 N. Underhay: 5E - hydromorphone x1 out for pt 510, pt refused dose
+#15 2145 Ulvenne Nunwick: LATE ENTRY for 20:13: withdrew morphine 4mg/1mL one carpuject (6N cab) for pt 637, dose 4 mg (1 mL)
+#16 2155 U. Nunwick: return bin: morphine x1 from the rm606 morph
+#17 2156 Brisande Corrander: removed qty 1 hydromorphone 2mg carpuject 5 East for rm517 - giving 0.5mg (0.25mL)
+#18 2157 N. Underhay: removed one carpuject hydromorphone 5E for rm 510 - pt refused dose
+#19 2200 Nolwen Underhay: 5E received 2 morphine from 4W, transfer #8
+#20 2212 Nolwen Underhay: returned 1 dilaudid to stock, unopened, from line #14
+#21 2216 B. Corrander: waste from the 2156 pull: 1.5 mg, wit. A Brightmore
+#22 2252 U. Nunwick: withdrew Dilaudid 2mg carpuject x 1 (6 North cab) for room 609, giving 0.75 mL; 0.5 mg wasted, witness Arvelle RN (late entry, happened at 2054)
+#23 2254 Lorrin Orwenby: pulled hydromorphone 2 mg qty 1 from 6N for rm 604, for 1mg dose
+#24 2316 Lorrin Orwenby: wasting 1 mg left from #23. wit. Nunwick
+#25 2324 Lorrin Orwenby: room 603: morph one carpujet pulled from 6N; giving 4 mg
+#26 2332 A. Brightmore: pharmacy notified that 4 West is low on par, will check at next run
+#27 2334 N. Underhay: void #18 - duplicate of #14
+#28 2338 N. Underhay: took x1 fentaNYL from 5 East for rm 535. for 1ml dose
+#29 2340 Dunsevick, U.: #27 voided in error - disregard that void, entry 18 stands
+#30 2351 A. Brightmore: *late* 2119 - room 436: oxycodone/APAP one tab pulled from 4W
+#31 0006 Tolhurst, A.: took x1 oxycodone/APAP from 4W for rm402. for a 5 mg dose
+#32 0015 A. Tolhurst: 4W - morphine x1 out for room 436, gave 3mg
+#33 0018 N. Underhay: the rm 535 fent: wasted 25mcg, Arvelle Brightmore RN witnessed
+#34 0036 T. Pimbury: lot recall: 1 oxy IR out of 6 North back to pharmacy
+#35 0046 Tolhurst, A.: waste from line #32: 1mg (0.25mL), cosign pending
+#36 0054 Pimbury, T.: loaded 15 Percocet 5/325 into 5E
+#37 0107 A. Brightmore: 4W - morphine qty 1 out for pt 436, giving 0.5 mL
+#38 0107 B. Corrander: LATE ENTRY for 0029: withdrew Percocet 5/325 1 tab (5E cab) for room 517, 5mg ordered
+#39 0112 Brightmore, A.: co-sign for A Tolhurst's waste at #35
+#40 0138 Nunwick, U.: 6N: wd dilaudid one carpuject pt 604 (dose 0.5 mL). remaining half the carpuject (1 mg) wasted, witness Orwenby
+#41 0142 Dunsevick, U.: resolved discrepancy #33 fent after review with nurse, no count change
+#42 0145 B. Corrander: rm500: fentanyl x1 pulled from 5E; for a 0.5 mL dose
+#43 0147 Brisande Corrander: line #42 waste - 1.5ml, A. Brightmore RN witnessed
+#44 0149 A. Brightmore: line #37 waste - 3 mg/0.75 mL, witnessed by Tobrin
+#45 0156 U. Nunwick: Late entry (0012): withdrew versed x 1 (6 North cab) for rm624, for 1 mg (1 mL) dose
+#46 0206 N. Underhay: transfer 4 dilaudid 2 mg/mL 5E to 6 North
+#47 0215 Nolwen Underhay: 5E - fentaNYL 100mcg qty 1 out for room 500, for 100 mcg dose
+#48 0219 Nolwen Underhay: took one vial fentaNYL from 5E for rm532. giving 1 mL
+#49 0220 Nunwick, U.: wasted 1 mL midazolam from line #45, A Brightmore witnessed
+#50 0222 U. Nunwick: rm 609: Dilaudid 2 mg/1 mL x1 pulled from 6N; 1.5 mg ordered, wasted 0.5mg (0.25mL), witnessed by Ursel
+#51 0232 Ulvenne Nunwick: rec'd transfer entry 46: 4 dilaudid 2mg/mL into 6N
+#52 0254 N. Underhay: the rm532 Sublimaze waste - 25 mcg (0.5 mL), witness Brightmore
+#53 0307 Pimbury, T.: loaded 7 ativan 2mg into 4W
+#54 0323 Tobrin Pimbury: 5 East: HM x1 out to 4 West (transfer)
+#55 0324 Brightmore, A.: took one vial lorazepam 2mg vial from 4W for room 420. giving 0.25 mL
+#56 0342 B. Corrander: late entry, actual time 0208. pt 500: fentaNYL x 1 pulled from 5E; dose 2ml
+#57 0359 Ambrel Tolhurst: 4W: wd Percocet x2 rm422 (giving 5mg)
+#58 0401 Tobrin Pimbury: pharmacy restock: 6N LORazepam x6
+#59 0410 Ulvenne Nunwick: withdrew morphine 4mg/mL 1 carpuject (6N cab) for rm 604, giving 1ml
+#60 0427 A. Tolhurst: 1 unopened Percocet back in pocket, from the room 422 percocet
+#61 0530 Brisande Corrander: #52: talked to pharmacy, resolved on our end
+#62 0532 Nolwen Underhay: 5E - oxyCODONE 5mg tab two tabs out for room 500, gave 10 mg
+#63 0532 Dunsevick, U.: unit huddle, nothing for the log
+#64 0606 Corrander, B.: withdrew MSO4 4mg/mL qty 1 (5 East cab) for rm517, dose 0.5ml
+#65 0613 U. Nunwick: 6N - oxycodone 2 tabs out for pt 604, dose 10mg
+#66 0615 Arvelle Brightmore: removed qty 2 morphine 4mg 4 West for rm411 - 4mg ordered
+#67 0629 B. Corrander: remainder of the room 517 MSO4 wasted (0.5 mL), witnessed by Underhay RN
+#68 0636 Ulvenne Nunwick: Late entry (04:30): 6N - midaz 2 mg/2 mL x 1 out for pt 611, 0.5 mg ordered
+#69 0638 Tolhurst, A.: took 1 vial LORazepam from 4W for rm 436. dose 1 mg/0.5 mL
+#70 0642 Ambrel Tolhurst: waste from #69: 0.5 mL, witness to follow
+#71 0658 Nunwick, U.: wasting 1.5ml left from line #68. witnessed by Ursel

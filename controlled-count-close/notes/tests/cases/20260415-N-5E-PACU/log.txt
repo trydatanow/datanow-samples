@@ -1,0 +1,60 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU
+Night shift 2026-04-15 1900 to 2026-04-16 0700
+
+#1 1900 Pimbury, E.: shift opened, CS keys received
+#2 1911 Jestock, K.: 5 East: wd HYDROmorphone one carpuject rm 505 (giving 1 mg)
+#3 1921 Jestock, K.: remainder of the rm505 HYDROmorphone wasted (0.5 mL), witness Q Kenderdine
+#4 1925 Fallbrook, U.: took x 1 morphine 4mg from PACU for bay 7. for a 3 mg/0.75 mL dose. waste 0.25 mL witnessed by Quarmby
+#5 1946 M. Dunsevick: PACU - fent 100 mcg/2 mL x1 out for bay 2, for 50mcg dose
+#6 2010 Fallbrook, U.: took x2 fent 50 mcg/mL from PACU for bay 10. for a 3 mL dose
+#7 2010 Rovena Quarmby: transfer 2 morphine 4 mg 5 East to PACU
+#8 2034 Morvenna Dunsevick: the bay 2 fentaNYL waste - half the vial (50 mcg), Quorra LPN witnessed
+#9 2038 Fallbrook, U.: entry 6 waste - 50 mcg (1 mL), wit. Morvenna Dunsevick
+#10 2107 Morvenna Dunsevick: re #8: witness charted Q. Kenderdine in error, actual U. Fallbrook
+#11 2116 Rovena Quarmby: took one vial Sublimaze 100mcg/2mL from 5E for pt 504. for 1 mL dose, waste half the vial (50 mcg) witnessed by Elvarra
+#12 2150 Kelmara Jestock: took 2 tabs oxycodone-APAP from 5E for pt 531. dose 10mg
+#13 2208 Dunsevick, M.: PACU: wd versed 2mg/2mL x 1 bay 10 (gave 1 mg, 1 mL)
+#14 2218 F. Zanetto: charge RN reviewed open items on 5 East with pharmacy
+#15 2233 Jestock, K.: return to stock one tab Percocet (#12)
+#16 2235 M. Dunsevick: waste from #13: 1 mL, witnessed by Elvarra Pimbury RPh
+#17 2249 Rovena Quarmby: cabinet keys handed to relief RN for break, back at the cart
+#18 2304 Jestock, K.: took one carpuject dilaudid 2mg carpuject from 5E for rm538. for a 0.25 mg dose. 1.5mg (0.75mL) wasted after dose, witness Dunsevick
+#19 2316 Jestock, K.: removed x 2 morphine 5E for rm512 - gave 1.5ml (late entry, happened at 2146)
+#20 2324 Kelmara Jestock: #19 waste - 0.5 mL, witness M. Dunsevick RN
+#21 2341 Ulvenne Fallbrook: took x 2 morph from PACU for bay 14. giving 6mg (1.5mL), 0.5ml wasted, w/ M. Dunsevick
+#22 2349 Zanetto, F.: sent 3 morph 4 mg carpuject to PACU from 5 East cab (transfer)
+#23 2359 Dunsevick, M.: PACU - versed 2mg vial x1 out for bay 7, dose 1mg (1mL)
+#24 0022 Kelmara Jestock: late entry, actual time 2359. rm531: fentanyl 50 mcg/mL one vial pulled from 5E; for a 1ml dose; wasted half the vial (50 mcg), w/ Elvarra Pimbury
+#25 0025 Kelmara Jestock: room 512: oxycodone-APAP 2 tabs pulled from 5 East; giving 5 mg
+#26 0047 Morvenna Dunsevick: wasted .5mg Versed from my 2359 pull, witness Rovena Quarmby RN
+#27 0048 Morvenna Dunsevick: biomed called, PACU drawer 3 sticking, still usable
+#28 0051 Ulvenne Fallbrook: received 3 MSO4 4mg/mL from 5E (#22), loaded in PACU
+#29 0058 Jestock, K.: rm 512: fent 100 mcg/2 mL x1 pulled from 5E; pt refused dose
+#30 0127 Elvarra Pimbury: PACU restock fentaNYL +12
+#31 0128 U. Fallbrook: took x 1 fent from PACU for bay 3. gave 25mcg
+#32 0132 K. Jestock: correction to #12: dose given should be 5 mg, not 10 mg
+#33 0139 Jestock, K.: 1 Sublimaze to return bin (from #29)
+#34 0140 Jestock, K.: LATE ENTRY for 0014: removed x1 dilaudid 2mg carpuject 5E for rm 504 - for 0.5ml dose. remaining half the carpuject (1 mg) wasted, witness Morvenna RN
+#35 0140 Pimbury, E.: #26 versed waste discrepancy reviewed with RN, resolved
+#36 0214 Fallbrook, U.: waste from line #31: 1.5ml, Elvarra Pimbury RPh witnessed
+#37 0244 Kelmara Jestock: re #18: dose given charted 0.125 mL in error, actual 0.5 mg/0.25 mL
+#38 0313 Zanetto, F.: sent 2 morphine to PACU from 5E cab (transfer)
+#39 0340 Faruel Zanetto: returned 1 HYDROmorphone 2mg carpujet to pharmacy from 5E, over par
+#40 0414 Kelmara Jestock: re #25: number pulled charted x2 in error, actual x1
+#41 0428 K. Jestock: took one vial fentaNYL from 5E for pt 538. giving 25mcg
+#42 0431 Jestock, K.: waste from the room 538 Sublimaze: 75mcg, witnessed by Elvarra
+#43 0437 Fallbrook, U.: took one vial midazolam from PACU for bay 2. 1mg ordered
+#44 0442 Kelmara Jestock: 5E: wd HM one carpuject room 531 (1 mg ordered)
+#45 0455 Morvenna Dunsevick: received 1 morph 4 mg from 5E (entry 38), loaded in PACU (only 1 in the bag, 2 were sent)
+#46 0459 Jestock, K.: wasted 1mg (0.5mL) HYDROmorphone from my 0442 pull, K. Jestock witnessed
+#47 0500 F. Zanetto: loaded 9 morphine into 5 East
+#48 0506 M. Dunsevick: withdrew morph qty 1 (PACU cab) for bay 14, giving 0.25 mL, waste 0.75 mL Pimbury witnessed
+#49 0519 Pimbury, E.: PACU cabinet rebooted after network blip, back up 2 min later
+#50 0526 U. Fallbrook: remainder of line #43 wasted (1mg), no witness available, will get cosign
+#51 0553 Rovena Quarmby: pulled oxycodone-APAP 5/325 two tabs from 5E for rm504, giving 5mg
+#52 0602 E. Pimbury: resolved discrepancy #50 midaz after review with nurse, no count change
+#53 0632 Fallbrook, U.: took 1 vial midazolam 2 mg/2 mL from PACU for bay 11. for a 0.5ml dose
+#54 0633 Ulvenne Fallbrook: remainder of line #53 wasted (1.5mg), wit. Dunsevick
+#55 0634 Ulvenne Fallbrook: PACU - fentaNYL qty 2 out for bay 12, 3 mL ordered
+#56 0653 Ulvenne Fallbrook: waste from the bay 12 fentanyl: half the vial (50 mcg), w/ Rovena Quarmby
+#57 0656 Kelmara Jestock: pharmacy notified that 5E is low on par, will check at next run

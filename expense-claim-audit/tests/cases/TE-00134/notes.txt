@@ -1,0 +1,10 @@
+Expense notes - Elske Tavenor - trip to Belcourt
+
+C4316: air ticket
+C4320: breakfast w/ Saoirse from Teldrin Systems, incl. 3.72 CAD tip
+C4329: lunch, just me, CAD 7.22 tip on the bill
+C4334: ride-hail to client (receipt lost)
+L1: taxi to the airport, 18 Apr, 14.81 CAD
+L2: train to the client site, CAD 17.21, Saturday
+L3: 14.81 CAD cab to the office on Saturday
+L4: withdraw line 3

@@ -1,0 +1,42 @@
+DISCHARGE MEASUREMENT NOTES   HS-538  Owlsmoor Ck at Pellam Rd
+Date 2026-04-23   Party: D. Merrowby / L. Vellacott
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter OTT-58214 (spin test ok)
+gage ht 3.497 m @ 08:47
+water's edge right bank 15.9, nil depth
+Sta 15.5: d=0.25; 6/10 19r 60.4s
+Sta 15.2: d=0.32; 60% 21r 51.6s
+Sta 14.6: d=0.48; .6 42r 59.8s
+Sta 13.8: d=0.62; .6 58r 63.9s
+Sta 13.5: d=0.55; 6/10 57r 45.3s
+Redo 13.5:
+Sta 13.5: d=0.55; 6/10 43r 42.2s
+Sta 12.9: d=0.58; 0.6 57r 50.1s (cf .96)
+09:16 gage reads 3.487 m
+swapped meter here -> #4410
+Sta 12.4: d=0.61; six-tenths 58r 59.6s
+Sta 12.2: d=0.63; .6 73r 68.3s
+Sta 11.8: d=0.65; six-tenths 67r 57.7s
+Sta 11.4: d=0.67; 60% 72r 66.3s (angle 5 deg)
+Sta 11.0: d=0.70; 6/10 56r 44.0s
+Sta 10.4: d=0.75; 0.2 78r 52.2s; .8 61r 57.2s
+Sta 10.1: d=0.78; two-tenths 93r 62.9s; 80% 56r 50.8s
+Sta 9.0: d=0.86; 2/10 87r 63.0s; eight-tenths 52r 51.7s
+Sta 8.7: d=0.88; two-tenths 74r 51.2s; 0.8 69r 63.3s
+Sta 8.2: d=0.89; .2 74r 49.4s; .8 71r 67.3s
+Sta 7.6: d=0.88; 2/10 78r 56.5s; eight-tenths 55r 57.6s
+Sta 7.4: d=0.87; 2/10 58r 47.0s; eight-tenths 40r 40.3s
+Sta 7.0: d=0.84; 2/10 57r 47.0s; 8/10 57r 61.8s
+Sta 6.6: d=0.80; two-tenths 69r 57.4s; .8 53r 59.5s
+Sta 5.8: d=0.68; 60% 54r 63.6s
+Sta 5.5: d=0.62; .6 37r 48.9s
+Sta 5.2: d=0.56; six-tenths 36r 48.3s
+VOID Sta 5.1: d=0.56; 6/10 33r 48.3s
+Sta 4.9: d=0.46; six-tenths 30r 51.7s
+(disregard) Sta 4.9: d=0.46; 6/10 25r 51.7s
+Sta 4.5: d=0.35; 6/10 29r 68.2s
+Sta 4.2: d=0.27; .6 15r 51.6s
+edge @ 3.7 against concrete wall, 0.07 deep
+Correction: depth at 14.6 = 0.43
+Correction: depth at 13.8 = 0.52
+10:30 gage reads 3.460 m

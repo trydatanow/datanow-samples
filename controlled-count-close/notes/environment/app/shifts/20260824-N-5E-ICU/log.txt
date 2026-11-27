@@ -1,0 +1,37 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / ICU
+Night shift 2026-08-24 1900 to 2026-08-25 0700
+
+#1 1903 J. Orchardson: start of shift, cabinets checked online
+#2 1923 T. Kenderdine: ICU: wd morph 1 carpuject bed 5 (0.75 mL ordered)
+#3 1932 Xandrel Marbeck: removed 1 carpuject morph 5E for rm 537 - dose 3mg. 1mg wasted, witness J. Orchardson
+#4 1938 Tobrin Kenderdine: pulled ativan 2mg 1 vial from ICU for bed 8
+#5 1955 T. Kenderdine: waste from #2: 1mg, witness Drennick
+#6 1956 Jessaly Orchardson: biomed called, ICU drawer 3 sticking, still usable
+#7 2153 Gavrel Drennick: ICU cabinet rebooted after network blip, back up 2 min later
+#8 2209 T. Kenderdine: pharmacy notified that 5E is low on par, will check at next run
+#9 2212 T. Kenderdine: removed x1 fent ICU for bed 7 - 75 mcg ordered, 25 mcg wasted, witness Dorrell RN
+#10 2215 Tobrin Kenderdine: unit huddle, nothing for the log
+#11 2221 J. Orchardson: 5E percocet x3 pulled, sent to main pharmacy - expired
+#12 2225 T. Kenderdine: transfer 2 fentanyl 100mcg ICU to 5E
+#13 2246 Gavrel Drennick: received 2 fent from ICU (#12), loaded in 5E
+#14 2310 Gavrel Drennick: pulled fent x1 from 5E for rm 538, dose 50mcg
+#15 2325 Xandrel Marbeck: removed x1 oxy 5 mg 5E for rm 503 - 5 mg ordered
+#16 2331 I. Jestock: loaded 14 oxy into 5E
+#17 2338 G. Drennick: waste from #14: half the vial (50 mcg), witness Marbeck
+#18 0107 T. Kenderdine: ICU: wd dilaudid 2mg x1 bed 4 (giving 1 mg)
+#19 0110 X. Marbeck: removed x1 fentanyl 100mcg 5E for room 503
+#20 0114 T. Kenderdine: wasted 0.5 mL HYDROmorphone from #18, w/ J. Orchardson RPh
+#21 0136 Xandrel Marbeck: LATE ENTRY for 2330: removed 1 vial fentanyl 100 mcg/2 mL 5E for room 509 - dose 75 mcg
+#22 0222 Kelmara Dorrell: ICU printer jammed, label paper replaced
+#23 0314 Kelmara Dorrell: ICU: wd morph 1 carpuject bed 7
+#24 0350 Xandrel Marbeck: 5E: wd dilaudid x2 rm 538 (dose 1.5 mg). wasted 1.5mg, w/ M. Lorrimer
+#25 0350 Ivarra Jestock: ICU restock HYDROmorphone +4
+#26 0426 Xandrel Marbeck: removed x1 morphine 4 mg 5E for room 527 - dose 3 mg, 1 mg wasted, witness Dorrell
+#27 0431 Ivarra Jestock: loaded 4 oxy into 5E
+#28 0436 Tobrin Kenderdine: fire drill on the floor, cabinets locked during drill
+#29 0438 Tobrin Kenderdine: removed x1 midazolam 2 mg/2 mL ICU for bed 8 - 1 mL ordered, wasted half the vial (1 mg), w/ Kenderdine
+#30 0526 Jessaly Orchardson: #24 HYDROmorphone waste discrepancy reviewed with RN, resolved
+#31 0531 T. Kenderdine: pulled midazolam x1 from ICU for bed 15, dose 1 mL
+#32 0533 K. Dorrell: ICU: wd hydromorphone 2mg/mL x1 bed 7 (2mg ordered)
+#33 0551 Xandrel Marbeck: RPh paged about the tube station on ICU, working again
+#34 0559 T. Kenderdine: waste from #31: 1mg, witness Kenderdine RN

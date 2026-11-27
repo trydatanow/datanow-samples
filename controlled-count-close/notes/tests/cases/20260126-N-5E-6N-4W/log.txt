@@ -1,0 +1,74 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / 6N / 4W
+Night shift 2026-01-26 1900 to 2026-01-27 0700
+
+#1 1903 Corrander, K.: shift opened, CS keys received
+#2 1905 Jestock, Z.: 6N: wd lorazepam x1 pt 607 (dose 0.5mg, 0.25mL)
+#3 1942 Saffrel Elsworthy: 4W restock oxycodone/APAP +5
+#4 1957 Y. Brightmore: 5E: wd MSO4 4 mg carpuject qty 2 room 507 (6mg, 1.5mL ordered)
+#5 2000 Z. Jestock: took x 1 lorazepam from 6 North for rm 621. gave .5mg
+#6 2002 Y. Brightmore: wasting 0.5ml left from #4. w/ A. Wendlow RN
+#7 2002 Varcoe, V.: 6N printer jammed, label paper replaced
+#8 2003 Jestock, Z.: remainder of the 2000 pull wasted (1.5 mg/0.75 mL), wit. Y Brightmore
+#9 2015 Kelmara Corrander: 4 West morphine x1 pulled, sent to main pharmacy - recalled lot
+#10 2017 Wendlow, A.: rm 533: perc two tabs pulled from 5E; gave 5 mg
+#11 2019 A. Wendlow: wasting 5 mg left from #10. w/ Z. Jestock
+#12 2024 Zorabel Jestock: took two tabs Roxicodone from 6 North for room 621. for 7.5 mg dose
+#13 2057 Jestock, Z.: wasting 1/2 tab left from the 2024 pull. w/ Jessaly Ambrecht
+#14 2057 Yselle Brightmore: transferring two morphine 4mg/mL from 5E over to 4W
+#15 2104 Yselle Brightmore: removed 1 tab oxy 5mg tab 5E for pt 507 - for a 2.5 mg dose; half tab wasted, witness Zorabel Jestock RN
+#16 2124 S. Elsworthy: 5E refill - 5 Sublimaze 50 mcg/mL loaded to pocket
+#17 2127 Brisande Chelwyn: removed two tabs oxy/APAP 5/325 4 West for room 434 - pt refused
+#18 2132 V. Varcoe: took x 1 lorazepam from 6N for room 605. dose 1mg
+#19 2200 Norbrook, C.: rec'd transfer entry 14: 2 morphine into 4 West
+#20 2207 B. Chelwyn: put 2 oxycodone-APAP back in the pocket unopened - entry 17
+#21 2211 Yselle Brightmore: took qty 1 fentaNYL from 5E for rm509. giving 75mcg
+#22 2211 Varcoe, V.: my 2132 pull waste - .5mg, witnessed by Jestock
+#23 2215 Arvelle Wendlow: 5E - hydromorph 1 carpuject out for pt 513, for a 1 mL dose
+#24 2219 Y. Brightmore: waste from #21: 0.5 mL, wit. Jestock
+#25 2234 K. Corrander: resolved discrepancy #13 Roxicodone after review with nurse, no count change
+#26 2239 B. Chelwyn: withdrew lorazepam 2mg x1 (4W cab) for rm415, 0.25 mL ordered
+#27 2245 S. Elsworthy: 5E MSO4 4mg/1mL x1 pulled, sent to main pharmacy - over par
+#28 2247 Valden Varcoe: pulled morph 4mg 1 carpuject from 6N for rm617, giving 4mg (1mL)
+#29 2254 Brisande Chelwyn: rm401: oxycodone-APAP one tab pulled from 4 West
+#30 2328 Brightmore, Y.: pulled fent 50 mcg/mL x1 from 5E for rm 538, gave 100mcg
+#31 2346 A. Wendlow: withdrew oxy/APAP two tabs (5 East cab) for rm513, for 10 mg dose
+#32 2353 B. Chelwyn: withdrew Roxicodone 5mg 2 tabs (4 West cab) for pt 401, for a 7.5 mg dose
+#33 2355 Edrington, C.: took x2 perc from 4W for rm 405. gave 5 mg
+#34 0019 B. Chelwyn: pulled ativan one vial from 4 West for pt 436, for a 1 mg dose
+#35 0022 Brisande Chelwyn: waste from the room 401 oxy IR: half a tab, wit. Cadris Norbrook RN
+#36 0022 C. Edrington: entry 33 waste - 5 mg, wit. C Norbrook
+#37 0026 Yselle Brightmore: took qty 1 morph from 5E for rm 513. gave 1 mL
+#38 0042 Yselle Brightmore: 5E: wd perc 5/325mg two tabs rm538 (dose 5 mg)
+#39 0056 Brightmore, Y.: put 1 oxycodone-APAP back in the pocket unopened - my 00:42 percocet
+#40 0058 Brisande Chelwyn: wasted 0.5ml LORazepam from my 00:19 pull, witness Cadris RN
+#41 0105 Valden Varcoe: pulled midazolam x1 from 6 North for pt 603, giving 1 mL; remaining 1 mL wasted, Yselle Brightmore RN witnessed
+#42 0119 Valden Varcoe: pulled morphine 4 mg 1 carpuject from 6 North for rm 621, for 0.25 mL dose
+#43 0120 Kelmara Corrander: #22 LORazepam waste discrepancy reviewed with RN, resolved
+#44 0144 Z. Jestock: fire drill on the floor, cabinets locked during drill
+#45 0151 Valden Varcoe: line #42 waste - 3mg, wit. K Corrander
+#46 0200 Y. Brightmore: removed qty 1 HM 2mg/mL 5 East for room 500 - gave 2 mg (1 mL) (late entry, happened at 01:33)
+#47 0207 K. Corrander: #26 dose should read 2 mg (1 mL) (not 0.25ml)
+#48 0242 Zorabel Jestock: 6N: morph x2 out to 5E (transfer)
+#49 0254 Yselle Brightmore: withdrew fent 100mcg qty 1 (5 East cab) for rm 513, 50 mcg ordered; remaining 1ml wasted, Corrander witnessed
+#50 0308 S. Elsworthy: 5E restock Sublimaze +14
+#51 0327 Wendlow, A.: 5 East - oxycodone-APAP 2 tabs out for room 509, 5mg ordered
+#52 0335 Wendlow, A.: return to stock one tab perc (line #51)
+#53 0356 Brisande Chelwyn: took 1 carpujet morphine 4 mg from 4W for pt 405. for 1 mL dose
+#54 0402 Arvelle Wendlow: 5E received 2 morph 4 mg from 6N, transfer #48
+#55 0406 Cadris Norbrook: LATE ENTRY for 0146: withdrew morph qty 1 (4W cab) for room 407, dose 0.75ml; 4 mg (1 mL) wasted after dose, witnessed by K. Corrander
+#56 0421 Saffrel Elsworthy: 6N restock lorazepam +11
+#57 0439 Jestock, Z.: pt 605: oxy IR one tab pulled from 6N; 5mg ordered
+#58 0504 Z. Jestock: 1 Roxicodone to return bin (from the rm605 oxy)
+#59 0509 Zorabel Jestock: withdrew ativan 2 mg/mL x1 (6N cab) for rm 617, for 0.25 mL dose; half the vial (1 mg) wasted after dose, need cosign
+#60 0511 Jestock, Z.: #57 qty was charted as 1 in error, correct qty is 2
+#61 0511 C. Norbrook: 4 West - Ativan x 1 out for pt 421, dose 0.25 mL, wasted 1.5mg, witnessed by Kelmara
+#62 0515 V. Varcoe: transferring two MSO4 4 mg carpuject from 6N over to 4 West
+#63 0523 V. Varcoe: cosign #59 waste
+#64 0533 Kelmara Corrander: correction to #55: amount wasted should be 0.25 mL, not 4 mg
+#65 0534 Norbrook, C.: rec'd transfer entry 62: 2 morphine into 4 West
+#66 0537 C. Norbrook: took 2 carpujects HYDROmorphone from 4 West for room 407. gave 0.5mg (0.25mL). waste: 1.25 mL, witnessed by Y. Brightmore RN
+#67 0540 A. Wendlow: removed one tab perc 5E for pt 516
+#68 0619 Valden Varcoe: withdrew morphine x 1 (6 North cab) for rm603, for 4mg (1mL) dose
+#69 0632 Kelmara Corrander: RPh paged about the tube station on 5 East, working again
+#70 0655 Kelmara Corrander: amend #66: amount wasted 1.5mg (0.75mL)
+#71 0656 Norbrook, C.: *late* 04:45 - withdrew lorazepam x1 (4 West cab) for rm401, for a 0.5mg (0.25mL) dose

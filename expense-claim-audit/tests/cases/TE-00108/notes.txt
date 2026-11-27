@@ -1,0 +1,8 @@
+Expense notes - Gwenna Tolland - trip to Tamberlin
+
+C4835: client lunch (Wrenmark), 4 guests + me
+C4840: train, lost the receipt
+L1: $16.15 rail ticket on Aug 24, forgot receipt
+L2: drove to Tamberlin and back, own car, 134 miles, left Monday
+L3: train, Mon, 16.15 USD, receipt missing
+L4: please remove L3, entered twice

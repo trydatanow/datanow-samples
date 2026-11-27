@@ -1,0 +1,67 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets ICU / 5E / 6N
+Day shift 2026-10-14 0700 to 1900
+
+#1 0703 Ivarsen, M.: start of shift, cabinets checked online
+#2 0747 Felsham, Y.: took x 1 midazolam 2mg/2mL from ICU for bed 7. 1 mg (1 mL) ordered; remaining 1mg (1mL) wasted, w/ Mabriel
+#3 0906 A. Kenderdine: 6N - midazolam 2mg vial x 1 out for pt 635, for a 1mg (1mL) dose
+#4 0930 Orwenby, O.: removed qty 1 morphine 6N for room 627
+#5 0934 Yselle Felsham: bed 10: MSO4 x1 pulled from ICU; dose 4mg
+#6 0945 Yselle Felsham: took two vials ativan 2mg from ICU for bed 8. for 2 mg dose
+#7 0950 A. Kenderdine: took one carpuject morphine from 6 North for rm 606. for 0.25ml dose, waste 3 mg/0.75 mL witness O Orwenby RN
+#8 0952 Arvelle Kenderdine: the 0906 pull waste - 1mg, witness Q Drennick
+#9 0955 Chelwyn, C.: withdrew Dilaudid 2 mg/1 mL x1 (5 East cab) for room 510, gave 0.5 mL
+#10 1002 Chelwyn, C.: rm510: fent 100 mcg vial one vial pulled from 5E; giving 50mcg; wasted 50 mcg (1 mL), witness Drennick
+#11 1010 Drennick, Q.: removed 3 Roxicodone IR 5mg from 5 East for return to pharmcy (expired)
+#12 1020 Y. Felsham: *late* 0835 - ICU: wd MSO4 one carpuject bed 17
+#13 1023 C. Chelwyn: remainder of #9 wasted (half the carpuject, 1 mg), witness M Ivarsen RPh
+#14 1031 Pimbury, R.: rm 520: oxycodone/APAP 2 tabs pulled from 5 East; 10 mg ordered
+#15 1048 Oderin Orwenby: withdrew oxycodone 5 mg 1 tab (6N cab) for room 627, dose 5 mg
+#16 1101 A. Kenderdine: withdrew ativan one vial (6 North cab) for rm606
+#17 1105 Chelwyn, C.: 5 East - oxycodone-APAP 5/325 x2 out for room 500, for 10 mg dose
+#18 1108 A. Nunwick: pharmacy restock: ICU HYDROmorphone 2mg x9
+#19 1118 Orwenby, O.: 1 unopened oxy back in pocket, from the pt 627 oxyCODONE
+#20 1130 C. Chelwyn: 5 East: wd Sublimaze one vial room 510 (dose 2 mL)
+#21 1140 Caddowen Chelwyn: took 1 carpuject HYDROmorphone 2mg from 5E for rm 500. held, pt refused (late entry, happened at 0911)
+#22 1141 Orwenby, O.: withdrew LORazepam x1 (6N cab) for pt 627, for a 1ml dose
+#23 1141 M. Ivarsen: correction #15 - quantity 2 (not 1)
+#24 1142 Chelwyn, C.: 1 unopened hydromorphone back in pocket, from entry 21
+#25 1146 R. Pimbury: pulled MSO4 4mg/1mL one carpuject from 5 East for rm 505, giving 0.75 mL. 1mg wasted, witness Caddowen RN (late entry, happened at 0955)
+#26 1207 C. Chelwyn: removed two tabs oxycodone IR 5mg 5E for room 520 - gave 5 mg
+#27 1214 Caddowen Chelwyn: line #26: one oxy into the return bin, sealed
+#28 1216 Chelwyn, C.: 6N printer jammed, label paper replaced
+#29 1228 Kenderdine, A.: removed 2 carpujects MSO4 4 mg 6N for room 627 - 6 mg ordered
+#30 1231 Drennick, Q.: #6 number pulled should read 1 (not 2)
+#31 1244 C. Chelwyn: 5E: wd oxyCODONE 5mg tab two tabs rm525 (for a 5 mg dose)
+#32 1257 Caddowen Chelwyn: RTS x1 oxy from my 1244 pull
+#33 1303 Arvelle Kenderdine: waste from #29: half the carpuject (2 mg), Yselle witnessed
+#34 1305 Ambrel Nunwick: transferring three lorazepam 2mg vial from 6 North over to ICU
+#35 1350 Halvene Elsworthy: *late* 1138 - ICU - MSO4 qty 1 out for bed 3, for 0.25 mL dose; wasted 3mg, Quorra RPh witnessed
+#36 1353 A. Nunwick: recalled lot: 1 hydromorphone out of ICU back to pharmacy
+#37 1411 Elsworthy, H.: received 3 LORazepam 2mg vial from 6N (#34), loaded in ICU
+#38 1413 Y. Felsham: removed qty 1 morphine ICU for bed 19 - giving 1ml
+#39 1424 Y. Felsham: withdrew lorazepam 2mg one vial (ICU cab) for bed 17, 2 mg (1 mL) ordered
+#40 1431 A. Kenderdine: transferring four HM from 6N over to ICU
+#41 1434 Drennick, Q.: 6N restock HYDROmorphone 2 mg/mL +13
+#42 1459 Oderin Orwenby: LATE ENTRY for 13:29: withdrew hydromorph one carpujet (6N cab) for room 635, for 2mg dose
+#43 1505 Kenderdine, A.: withdrew midazolam qty 1 (6N cab) for room 605, dose 2mg
+#44 1505 Arvelle Kenderdine: pulled LORazepam 2mg vial x 1 from 6N for rm606, dose 2mg
+#45 1524 Elsworthy, H.: rec'd transfer entry 40: 4 hydromorphone 2 mg/1 mL into ICU
+#46 1540 R. Pimbury: pulled oxyCODONE 2 tabs from 5E for rm 525, for 7.5 mg dose. half tab wasted, w/ C Chelwyn
+#47 1542 Orwenby, O.: rm619: oxycodone x1 pulled from 6N
+#48 1552 H. Elsworthy: ICU: wd Sublimaze x 1 bed 6 (for 100mcg dose)
+#49 1552 Nunwick, A.: loaded 6 oxycodone/APAP 5/325mg into 5 East
+#50 1553 Pimbury, R.: removed x1 MSO4 4mg/1mL 5E for room 505
+#51 1606 Caddowen Chelwyn: fire drill on the floor, cabinets locked during drill
+#52 1615 Pimbury, R.: took x 1 HM 2mg from 5E for room 517. pt refused
+#53 1631 Pimbury, R.: 5E: wd oxy 5mg tab two tabs rm510 (10mg ordered)
+#54 1649 Felsham, Y.: bed 10: midazolam 2mg/2mL one vial pulled from ICU; for a .5mg dose
+#55 1650 Rhosyn Pimbury: return to stock one carpuject hydromorph (the rm 517 HYDROmorphone)
+#56 1650 A. Kenderdine: transfer 3 versed 6N to ICU
+#57 1700 Yselle Felsham: waste from entry 54: 1.5mg (1.5mL), wit. Yselle RN
+#58 1729 Yselle Felsham: re #57: witness charted Felsham in error, actual Q Drennick
+#59 1733 Arvelle Kenderdine: took 1 vial lorazepam from 6N for pt 611. giving 0.5 mg
+#60 1746 C. Chelwyn: room 504: oxyCODONE 5 mg 2 tabs pulled from 5E; 7.5 mg ordered
+#61 1810 A. Kenderdine: #59 waste - 0.75ml, witnessed by Yselle
+#62 1811 Chelwyn, C.: remainder of entry 60 wasted (2.5 mg, half tab), wit. Mabriel Ivarsen
+#63 1815 H. Elsworthy: RPh paged about the tube station on 5E, working again
+#64 1819 Felsham, Y.: rec'd transfer #56: 3 midaz 1mg/mL into ICU

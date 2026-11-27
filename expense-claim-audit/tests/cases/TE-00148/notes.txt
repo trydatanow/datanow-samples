@@ -1,0 +1,13 @@
+Expense notes - Evander Ruskell - trip to Port Aldine
+
+C5627: air ticket
+C5634: lunch, alcohol CAD 4.23, tip was 5.98 CAD
+C5644: taxi
+C5630: hotel, 3 nights, movie 17.27 CAD and minibar CAD 49.25 are personal
+C5635: lunch with Quorvane, 3 of us, incl. wine CAD 26.30
+L1: train to the client site, 6/24, 46.30 CAD (receipt lost)
+L2: taxi to the airport, Jun 24, CAD 60.95
+L3: cab to the office, CAD 65.87, the 21st
+L4: parking at the airport while away, $92.68, Wednesday
+L5: ride to the office, Tue, 11.16 CAD
+L6: 6/24: Quorvane lunch: me + two of theirs, 26.30 CAD of it was wine, CAD 120.06

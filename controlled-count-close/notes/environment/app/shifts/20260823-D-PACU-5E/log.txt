@@ -1,0 +1,35 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 5E
+Day shift 2026-08-23 0700 to 1900
+
+#1 0704 Delvina Gastrell: start of shift, cabinets checked online
+#2 0706 Quorra Tolhurst: 5E cabinet screen cleaned, touch calibration ok
+#3 0714 D. Gastrell: charge RN reviewed open items on PACU with pharmacy
+#4 0717 Kelmara Wendlow: 5E dilaudid 2 mg x3 pulled, sent to main pharmacy - expired
+#5 0857 Q. Tolhurst: PACU: wd midazolam 2mg/2mL 1 vial bay 10 (dose 2mg)
+#6 0924 K. Wendlow: loaded 7 morphine into 5E
+#7 0931 Kelmara Wendlow: cabinet keys handed to relief RN for break, back at the cart
+#8 0940 Q. Tolhurst: removed x1 fentanyl 100mcg PACU for bay 9 - giving 50 mcg, wasted 50mcg, witness D. Gastrell
+#9 0953 Wenna Varcoe: pulled oxycodone/APAP x1 from 5E for rm 512
+#10 1215 D. Gastrell: loaded 4 dilaudid 2 mg into PACU
+#11 1224 Wenna Varcoe: biomed called, PACU drawer 3 sticking, still usable
+#12 1302 K. Wendlow: PACU versed 2mg/2mL x2 pulled, sent to main pharmacy - lot recall
+#13 1329 Q. Tolhurst: pulled fent 100mcg x1 from PACU for bay 7, giving 75mcg
+#14 1333 Davena Orchardson: pulled fentanyl 2 vials from 5E for rm 521, dose 150mcg
+#15 1339 Davena Orchardson: removed x1 dilaudid 2 mg 5E for room 516 - giving 0.5 mL, wasted 0.5 mL, witness Tolhurst
+#16 1343 Quorra Tolhurst: waste from #13: 25mcg, witness to follow
+#17 1354 Lavisse Quarmby: pulled hydromorphone x2 from PACU for bay 14, giving 0.125 mL. wasted 1.75mg, w/ Gastrell
+#18 1420 D. Orchardson: wasted 50 mcg fentanyl from #14, witness Gastrell
+#19 1542 Wenna Varcoe: removed x1 morph 4mg 5E for rm 520 - dose 2 mg. waste 0.5 mL witness Gastrell
+#20 1549 Davena Orchardson: removed x2 perc 5E for room 516 - dose 10 mg
+#21 1607 Delvina Gastrell: witnessed waste for #16 (Tolhurst), cosigning
+#22 1615 D. Orchardson: wasted 5 mg percocet from #20, w/ Gastrell
+#23 1622 D. Orchardson: removed x1 morph 4mg 5E for rm 506 - dose 0.5 mL
+#24 1638 D. Gastrell: PACU cabinet rebooted after network blip, back up 2 min later
+#25 1652 D. Orchardson: wasted 2mg morph from #23, w/ Varcoe
+#26 1727 Davena Orchardson: transfer 2 morph 4mg 5E to PACU
+#27 1730 Lavisse Quarmby: pulled morph 4mg x1 from PACU for bay 6, dose 2mg. half the carpuject (2 mg) wasted, w/ Gastrell
+#28 1739 Delvina Gastrell: amend #17: qty 1
+#29 1802 Quorra Tolhurst: pulled versed 2 mg/2 mL 1 vial from PACU for bay 5, dose 2 mL
+#30 1813 Quorra Tolhurst: removed x1 versed 2 mg/2 mL PACU for bay 7 - 0.5mg ordered
+#31 1813 Delvina Gastrell: #20 dose should read 5 mg (not 10 mg)
+#32 1855 Quorra Tolhurst: wasted 1.5 mg versed from #30, witness Varcoe

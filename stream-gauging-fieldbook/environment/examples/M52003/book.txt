@@ -1,0 +1,41 @@
+DISCHARGE MEASUREMENT NOTES   HS-251  Mistle R nr Penwick
+Date 2026-06-07   Party: J. Aubry / S. Quillan
+Method: bridge, sounding reel; stations from IP on left bank; units metres
+Meter s/n 30118
+GH 0.603 m at 09:49
+REW @ 75.7 depth 0
+Sta 73.5: d=0.90; 0.2 27r 68.3s; 0.8 16r 49.4s
+Sta 70.9: d=1.37; 0.2 32r 48.4s; .8 23r 42.8s
+Sta 67.4: d=1.78; .2 53r 55.1s; 0.8 36r 46.5s
+Sta 66.1: d=1.89; 0.2 67r 62.1s; 0.8 44r 44.0s
+Redo 66.1:
+Sta 66.1: d=1.89; .2 61r 59.0s; 0.8 32r 40.9s
+Sta 64.5: d=2.00; .2 81r 64.6s; .6 70r 67.1s; .8 56r 67.2s (coef 0.97)
+Sta 62.2: d=2.13; .2 72r 52.3s; .8 43r 44.9s
+Sta 60.9: d=2.20; .2 61r 46.3s; .8 61r 56.6s
+Sta 58.4: d=2.29; .2 84r 56.3s; .8 64r 62.7s (ang coef 0.91)
+Sta 55.6: d=2.40; .2 81r 48.1s; 0.8 54r 43.2s
+Sta 50.7: d=2.60; 0.2 98r 55.9s; .8 71r 55.0s
+Sta 49.4: d=2.66; .2 91r 48.2s; 0.8 87r 69.9s (coef 0.97)
+Sta 47.4: d=2.76; .2 97r 53.6s; .8 70r 52.0s
+PIER face 46.7 d 2.80 | face 45.6 d 2.86
+Sta 42.7: d=3.02; 0.2 111r 59.5s; 0.6 84r 50.3s; .8 80r 56.2s
+Sta 39.4: d=3.21; 0.2 134r 69.3s; .8 84r 61.6s (angle 5 deg)
+Sta 37.5: d=3.30; .2 131r 62.0s; .6 101r 54.7s; 0.8 79r 53.0s
+GH 0.618 m at 10:52
+Sta 35.1: d=3.39; .2 141r 68.6s; .8 72r 51.9s
+~~Sta 35.1: d=3.39; .2 137r 68.6s; .8 81r 51.9s~~
+GH 0.619 m at 10:56
+Meter changed to s/n 21447
+Sta 33.2: d=3.44; .2 93r 45.0s; 0.8 69r 45.3s
+Sta 31.5: d=3.47; .2 111r 54.2s; 0.8 64r 47.0s
+Sta 27.9: d=3.43; .2 98r 51.5s; 0.6 101r 62.4s; 0.8 75r 55.7s
+Sta 25.1: d=3.31; 0.2 95r 56.3s; 0.8 89r 66.2s
+Sta 22.7: d=3.15; 0.2 113r 64.7s; 0.6 68r 46.8s; 0.8 58r 48.6s
+Sta 21.1: d=2.99; .2 98r 61.7s; 0.6 71r 48.0s; .8 69r 58.6s
+Sta 17.7: d=2.60; 0.2 67r 48.8s; .8 50r 55.2s
+Sta 14.9: d=2.19; .2 73r 67.8s; 0.8 41r 50.4s
+Sta 11.4: d=1.59; 0.2 48r 61.7s; 0.8 40r 67.6s
+Sta 8.9: d=1.08; 0.2 30r 53.8s; .8 21r 56.9s
+LEW 5.8, d 0.00
+GH 0.629 m at 11:35

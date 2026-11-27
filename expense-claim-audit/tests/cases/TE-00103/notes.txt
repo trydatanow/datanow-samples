@@ -1,0 +1,17 @@
+Expense notes - Saoirse Olesko - trip to Takaseno
+
+C6191: air ticket
+C6206: dinner, just me
+C6208: lunch split 2 ways (E. Lessiter), alcohol 3790 yen
+C6213: dinner
+C6229: train
+C6222: ride-hail to client
+C6199: hotel, 5 nights
+C6218: lunch split 3 ways (E. Haverel and E. Quellan), Evander paid the tip
+L1: Friday: rideshare, 8,820 yen, receipt missing
+L2: paid cash 3/12: rail ticket, 2,370 JPY
+L3: paid cash Tuesday: breakfast for 4 incl. me, Ostrey Partners, 13,310 JPY, lost the receipt
+L4: Sat: train to the client site, 5,880 yen
+L5: 2490 yen train to the client site on 14 Mar, no receipt
+L6: correction to C6206: 1 guest, not 0 guests
+L7: correction to line 4: amount ¥4900, not total 5,880 yen

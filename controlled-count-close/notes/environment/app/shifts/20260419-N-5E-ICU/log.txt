@@ -1,0 +1,37 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / ICU
+Night shift 2026-04-19 1900 to 2026-04-20 0700
+
+#1 1904 Rhosyn Umberly: start of shift, cabinets checked online
+#2 1910 Cadris Norbrook: 5E: wd HYDROmorphone 2mg/mL 1 carpuject room 513 (dose 1 mg). waste 0.5 mL no witness available, will get cosign
+#3 1913 F. Marbeck: removed 1 tab oxy 5mg 5E for rm 539 - 5 mg ordered
+#4 1919 Delvina Elsworthy: pulled fentanyl 100mcg 1 vial from ICU for bed 2, giving 50mcg. wasted 50mcg, witness Brightmore
+#5 1930 Faruel Marbeck: 5E: wd oxy x1 room 539 (dose 5 mg)
+#6 1938 Wenna Brightmore: witnessed waste for #2 (Norbrook), cosigning
+#7 1959 Rhosyn Umberly: #5 entered in error (dup of #3), disregard
+#8 2124 Farrion Felsham: RPh paged about the tube station on ICU, working again
+#9 2226 C. Norbrook: removed x1 oxy 5 mg 5E for rm 503 - pt refused
+#10 2245 C. Norbrook: ICU cabinet screen cleaned, touch calibration ok
+#11 2254 C. Norbrook: transfer 2 fentanyl 100mcg 5E to ICU
+#12 2258 D. Elsworthy: removed 1 vial fentanyl 100 mcg/2 mL ICU for bed 1 - dose 100 mcg
+#13 2311 C. Norbrook: RB x1 oxycodone, my 2226 oxy
+#14 2328 W. Brightmore: removed 1 carpuject morphine 5E for rm 529 - dose 4mg
+#15 2328 F. Marbeck: 5E: wd percocet 5-325 2 tabs rm 522 (giving 10 mg)
+#16 2337 Cadris Norbrook: pulled HYDROmorphone 2mg x1 from 5E for room 533, dose 0.25 mL
+#17 0031 I. Mossop: ICU: wd lorazepam 2 mg/mL 1 vial bed 15 (giving 0.5 mg). waste 1.5 mg w/ Elsworthy RN
+#18 0039 Delvina Elsworthy: rec'd transfer #11: 2 fentanyl into ICU
+#19 0040 Farrion Felsham: charge RN reviewed open items on 5E with pharmacy
+#20 0140 Farrion Felsham: 5E fentanyl 100 mcg/2 mL x2 pulled, sent to main pharmacy - par change
+#21 0156 Wenna Brightmore: 5E: wd morph 4 mg x1 room 513 (giving 0.75 mL), wasted half the carpuject (2 mg), witness Felsham
+#22 0259 Ivarra Mossop: pulled lorazepam 1 vial from ICU for bed 1, dose 2 mg
+#23 0305 Farrion Felsham: ICU restock midazolam +6
+#24 0320 W. Brightmore: amend #21: waste amount 0.25 mL
+#25 0320 I. Mossop: removed x2 morph ICU for bed 15 - 1.5 mL ordered. 0.5 mL wasted, w/ Umberly
+#26 0357 I. Mossop: late entry, actual time 0205. removed x1 lorazepam ICU for bed 1
+#27 0400 Wenna Brightmore: 5E: wd morphine 4mg 1 carpuject rm 522 (dose 2mg), half the carpuject (2 mg) wasted, w/ Norbrook RN
+#28 0403 I. Mossop: removed x1 versed ICU for bed 16 - 1 mg ordered. waste half the vial (1 mg) witness R. Umberly
+#29 0414 Farrion Felsham: removed 1 oxycodone 5mg from 5E for return to pharmacy (exp end of month)
+#30 0443 C. Norbrook: removed 1 vial fent 5E for rm 502
+#31 0455 R. Umberly: resolved discrepancy #21 morph after review with nurse, no count change
+#32 0527 D. Elsworthy: cabinet keys handed to relief RN for break, back at the cart
+#33 0554 F. Felsham: loaded 6 oxycodone 5mg into 5E
+#34 0608 F. Felsham: loaded 13 HYDROmorphone 2mg into ICU

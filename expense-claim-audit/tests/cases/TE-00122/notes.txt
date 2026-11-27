@@ -1,0 +1,12 @@
+Expense notes - Zenobia Odrisk - trip to Port Venmoor
+
+C2499: airfare
+C2511: dinner for 3 incl. me, Teldrin Systems
+C2520: client breakfast with Marisette (Teldrin Systems), incl. USD 12.16 tip
+C2527: client dinner with Evander R. (Stonefold)
+C2532: rideshare
+C2508: hotel 2 nts
+C2528: lunch alone
+L1: train, USD 29.03, Fri
+L2: 29.10 USD taxi to the airport on Sun
+L3: correction to C2511: 4 of us incl. me, not 3 of us incl. me

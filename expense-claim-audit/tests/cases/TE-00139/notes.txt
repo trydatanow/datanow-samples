@@ -1,0 +1,12 @@
+Expense notes - Niamh Tavenor - trip to Pellbridge
+
+C4631: flight Corriston-Pellbridge
+C4640: breakfast on my own
+C4641: lunch for 4 incl. me, Wrenmark, tip GBP 12.00, receipt missing
+C4649: parking at the airport while away
+C4657: cab to the office
+C4665: personal, deduct from my pay
+L1: GBP 18.52 ride to the office on May 4
+L2: airport parking, 4 May, USD 26.83
+L3: drove to the airport 4 May, 76 miles counting the drive home
+L4: re line 3: 66 mi (I wrote 76 mi)

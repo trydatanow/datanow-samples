@@ -1,0 +1,15 @@
+Expense notes - Teobrand Castane - trip to Takaseno
+
+C2663: air ticket
+C2679: lunch w/ 4 from Ostrey Partners, tip was ¥4710, no receipt
+C2707: train
+C2685: lunch alone (receipt lost)
+C2704: ride app back from dinner
+C2672: two nights at the hotel
+C2693: dinner, just me
+C2697: lunch w/ M. Abrenne, I paid all, my 1/2 only, alcohol JPY 1410
+C2703: parking at the airport while away
+C2712: train
+L1: JPY 13540 client dinner with K. Odrisk (Brindlewick) on 9/8
+L2: train, Thursday, 2,760 JPY
+L3: correction to L1: date Wed, not date Tue

@@ -1,0 +1,41 @@
+DISCHARGE MEASUREMENT NOTES   HS-412  Wrennet Fork abv Kettering Falls
+Date 2026-06-12   Party: J. Aubry / S. Quillan
+Method: bridge, sounding reel; stations from IP on left bank; units feet
+Meter s/n 30118
+gage ht 10.49 ft @ 07:55
+REW @ 181.5 depth 0
+Sta 172.5: d=3.20; .2 22r 50.0s; .8 20r 68.3s
+Sta 164.0: d=4.35; 0.2 42r 65.4s; .8 23r 50.9s
+GH 10.49 ft at 8:07 am
+Sta 159.0: d=4.80; 0.2 28r 40.3s; 80% 31r 58.4s
+Sta 155.5: d=5.05; 0.2 59r 68.6s; eight-tenths 37r 58.1s
+Sta 151.5: d=5.30; 2/10 35r 41.5s; 80% 38r 61.9s
+Sta 148.5: d=5.95; 20% 43r 47.3s; 0.6 53r 64.3s; .8 44r 68.9s
+gage ht 10.48 ft @ 08:17
+Sta 144.5: d=5.65; 0.2 58r 59.4s; eight-tenths 30r 40.4s
+Sta 141.0: d=5.75; .2 52r 51.5s; 0.8 31r 43.8s
+swapped meter here -> #21447
+Sta 127.0: d=6.40; 2/10 55r 49.5s; 0.8 53r 61.1s
+Sta 123.5: d=6.60; 2/10 56r 49.6s; 0.8 49r 57.3s
+hit pier: first face 119.0 (6.85 deep), far face 114.5 (7.15 deep)
+Sta 111.0: d=7.40; .2 71r 48.5s; eight-tenths 50r 44.0s
+Redo 111.0:
+Sta 111.0: d=7.40; 20% 59r 45.4s; .8 39r 40.9s
+Sta 105.0: d=7.80; 20% 60r 44.3s; 8/10 51r 57.2s
+Sta 102.0: d=7.95; 0.2 78r 56.6s; 80% 54r 60.9s
+Sta 92.0: d=8.40; two-tenths 91r 68.2s; 6/10 63r 55.8s; .8 56r 55.3s
+~~Sta 86.0: d=8.50; two-tenths 78r 55.1s; .8 35r 43.2s~~
+Sta 86.0: d=8.50; 0.2 75r 55.1s; .8 40r 43.2s
+Sta 82.0: d=8.50; 20% 77r 60.7s; 0.6 57r 52.4s; eight-tenths 57r 67.7s (ang coef 0.91)
+Sta 71.5: d=8.05; 20% 49r 42.6s; 8/10 39r 48.3s
+Sta 64.5: d=7.40; two-tenths 42r 41.6s; 8/10 37r 49.2s
+Sta 60.0: d=6.85; .2 79r 73.0s; .8 34r 49.1s
+Redo 60.0:
+Sta 60.0: d=6.85; two-tenths 69r 69.9s; 8/10 29r 46.0s
+Sta 57.5: d=6.45; 20% 38r 41.8s; 0.8 37r 56.4s
+Sta 49.5: d=5.40; 0.2 46r 67.1s; 0.8 22r 41.7s
+Sta 40.5: d=3.25; 0.2 23r 50.6s; six-tenths 21r 54.6s; eight-tenths 16r 51.7s
+LEW 31.0 depth 0.30 (wall)
+148.5 depth should have been 5.45
+NB depth @ 49.5 misread, s/b 5.15
+9:15 am gage reads 10.47 ft

@@ -1,0 +1,16 @@
+Expense notes - Gwenna Tavenor - trip to Minohara
+
+C1298: airfare
+C1311: breakfast for 5 incl. me, Teldrin Systems
+C1340: train, forgot receipt
+C1318: breakfst w/ M. Quellan from Tessaly
+C1322: dinner w/ Marisette from Ostrey Partners
+C1304: two nights at the hotel + minibar 5280 yen + room service JPY 1,500 (both personal)
+C1326: dinner, split evenly with E. Ulvane
+C1333: lunch, just me, ¥450 of it was wine, receipt missing
+C1342: ride-hail to client
+L1: 8660 yen ride to the office on the 5th
+L2: parking at the airport while away, $80.93, 6 Apr
+L3: JPY 2,620 lunch alone on 4/4
+L4: drove to the airport the 4th, 85 miles counting the drive home
+L5: fix C1318: 0 guests

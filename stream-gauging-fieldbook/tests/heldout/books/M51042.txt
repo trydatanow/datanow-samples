@@ -1,0 +1,71 @@
+DISCHARGE MEASUREMENT NOTES   HS-412  Wrennet Fork abv Kettering Falls
+Date 2026-07-22   Party: R. Tresham / T. Lind
+Method: wading, tag line; stations from IP on left bank; units metres
+Meter s/n OTT-58214
+9:14 am gage reads 0.983 m
+Left edge of water at 0.7, zero depth
+Vert at 1.6, depth 0.18
+    0.6  24 rev  50.2 sec
+Vert at 3.8, depth 0.41
+    60%  75 rev  63.7 sec
+Vert at 4.3, depth 0.45
+    60%  61 rev  46.0 sec
+Vert at 5.3, depth 0.52
+    60%  86 rev  53.4 sec
+Vert at 6.2, depth 0.57
+    six-tenths  71 rev  43.4 sec
+    coef 0.99
+Vert at 7.5, depth 0.63
+    6/10  127 rev  69.1 sec
+Vert at 8.3, depth 0.65
+    6/10  131 rev  62.2 sec
+GH 0.985 m at 09:46
+(disregard) Sta 9.5: d=0.66; 6/10 97r 51.0s (cf .94)
+Vert at 9.5, depth 0.66
+    six-tenths  106 rev  51.0 sec
+    cf .94
+Vert at 10.0, depth 0.66
+    0.6  101 rev  49.8 sec
+[crossed out] Sta 10.0: d=0.66; .6 97r 49.8s
+Vert at 10.8, depth 0.65
+    60%  124 rev  57.3 sec
+Vert at 11.8, depth 0.63
+    .6  143 rev  63.7 sec
+Vert at 13.6, depth 0.58
+    0.6  110 rev  48.6 sec
+Vert at 14.4, depth 0.55
+    six-tenths  134 rev  61.3 sec
+Vert at 15.5, depth 0.52
+    0.6  99 rev  46.8 sec
+GH 0.988 m at 10:12
+Vert at 16.0, depth 0.50
+    six-tenths  93 rev  50.9 sec
+Vert at 16.7, depth 0.49
+    six-tenths  97 rev  55.2 sec
+gage ht 0.989 m @ 10:22
+Vert at 17.8, depth 0.46
+    six-tenths  108 rev  61.4 sec
+Vert at 18.9, depth 0.44
+    0.6  104 rev  62.5 sec
+    10 deg off normal
+Vert at 20.4, depth 0.40
+    60%  56 rev  40.8 sec
+Sta 20.4: d=0.40; 60% 60r 40.8s   <- scratch this, weed on cups
+Vert at 21.9, depth 0.36
+    60%  73 rev  62.7 sec
+Vert at 23.2, depth 0.28
+    6/10  50 rev  62.1 sec
+    10 deg off normal
+Vert at 24.1, depth 0.20
+    60%  27 rev  48.7 sec
+REW 25.1 (sloping bank, dry)
+Redo 11.8:
+Vert at 11.8, depth 0.63
+    0.6  128 rev  60.6 sec
+13.6 again:
+Vert at 13.6, depth 0.58
+    60%  101 rev  45.5 sec
+Redo 21.9:
+Vert at 21.9, depth 0.36
+    0.6  65 rev  59.6 sec
+Gauge 0.991 m 10:48

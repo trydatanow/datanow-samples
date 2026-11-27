@@ -1,0 +1,42 @@
+Q-meas HS-251 -- Mistle R nr Penwick
+Date 2026-07-22   Party: R. Tresham / T. Lind
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter OTT-58214 (spin test ok)
+Sta     Depth  Obs  Revs Sec
+gage ht 3.338 m @ 7:23 am
+LEW 4.3 (sloping bank, dry)
+5.3     0.29   0.6   53   58.7  
+5.8     0.38   6/10  79   61.8    8° to normal
+6.8     0.55   .6    126  71.2  
+went back to 6.8 (meter fouled first time):
+6.8     0.55   six-tenths 118  68.1  
+swapped meter here -> #21447
+7.8     0.66   6/10  53   66.3  
+8.3     0.72   .6    59   64.2  
+8.3     0.72   0.6   67   64.2     <- scratch this, weed on cups
+8.9     0.77   two-tenths 71   66.6    8/10  47   61.3  
+10.4    0.85   two-tenths 61   48.6    8/10  65   67.7  
+11.4    0.91   2/10  61   47.6    0.6   69   55.8    0.8   40   40.9  
+12.5    0.85   2/10  72   54.1    .8    61   59.5  
+13.6    0.80   20%   70   49.3    8/10  65   69.8  
+15.1    0.73   6/10  70   54.6    cos .91
+15.1 again:
+15.1    0.73   60%   60   51.5    cos .91
+15.5    0.71   60%   51   44.8  
+15.5 again:
+15.5    0.71   60%   45   41.7  
+16.3    0.67   .6    71   60.5  
+17.6    0.62   6/10  53   49.2  
+18.3    0.60   .6    46   49.4  
+18.9    0.58   .6    50   56.5  
+GH 3.355 m at 08:22
+19.4    0.56   0.6   56   60.8  
+20.7    0.50   0.6   37   49.9    angle 5 deg
+21.5    0.45   0.6   26   40.2  
+21.9    0.47   six-tenths 27   45.3    ang coef 0.91
+22.7    0.32   6/10  25   65.4     <- scratch this, weed on cups
+22.7    0.32   6/10  24   65.4  
+water's edge right bank 23.9, nil depth
+11.4 depth should have been 0.86
+Correction: depth at 21.9 = 0.42
+GH 3.362 m at 8:45 am

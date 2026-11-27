@@ -1,0 +1,41 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-04-25   Party: D. Merrowby / L. Vellacott
+Method: bridge, sounding reel; stations from IP on left bank; units feet
+Using meter #30118
+GH 10.53 ft at 08:55
+Right edge of water at 248.5, zero depth
+236.5 / 1.85 / 51 in 69.4 @ 0.6 / ang coef 0.94
+229.0 / 2.40 / 56 in 54.4 @ six-tenths / ang 12°
+222.0 / 2.75 / 61 in 42.3 @ .2, 66 in 62.6 @ eight-tenths
+209.5 / 3.20 / 91 in 48.4 @ 0.2, 117 in 69.6 @ six-tenths, 72 in 52.1 @ 80%
+195.5 / 3.50 / 110 in 49.7 @ 2/10, 64 in 40.2 @ 0.8 / 8° to normal
+189.0 / 3.65 / 105 in 49.7 @ two-tenths, 85 in 48.7 @ 8/10
+183.0 / 3.75 / 122 in 54.6 @ 20%, 113 in 65.2 @ 0.8
+174.5 / 3.90 / 104 in 40.3 @ 2/10, 114 in 61.8 @ 0.8
+169.5 / 4.00 / 117 in 46.2 @ 2/10, 131 in 65.4 @ 0.8
+169.5 / 4.00 / 109 in 46.2 @ 0.2, 125 in 65.4 @ 80%   <- scratch this, weed on cups
+163.5 / 4.10 / 184 in 69.4 @ two-tenths, 103 in 50.7 @ .8
+150.5 / 4.40 / 137 in 51.5 @ two-tenths, 89 in 43.3 @ .8
+139.0 / 4.70 / 175 in 64.9 @ 2/10, 107 in 42.5 @ six-tenths, 135 in 63.5 @ eight-tenths
+[crossed out] 138.5 / 4.70 / 171 in 64.9 @ 0.2, 99 in 42.5 @ 60%, 141 in 63.5 @ eight-tenths
+PIER face 134.0 d 4.85 | face 128.0 d 5.00
+119.0 / 5.20 / 155 in 49.8 @ 2/10, 117 in 53.3 @ .8 / cf .97
+119.0 / 5.20 / 163 in 49.8 @ .2, 109 in 53.3 @ eight-tenths / cf .97   <- scratch this, weed on cups
+105.5 / 5.45 / 187 in 62.9 @ 0.2, 175 in 66.7 @ 60%, 136 in 60.4 @ 80% / cos .94
+Meter changed to s/n 21447
+101.5 / 5.45 / 165 in 58.4 @ 0.2, 134 in 62.8 @ eight-tenths / ang coef 0.91
+96.5 / 5.45 / 129 in 44.8 @ 2/10, 135 in 66.1 @ .8
+96.5 again:
+96.5 / 5.45 / 119 in 41.7 @ 20%, 127 in 63.0 @ 0.8
+92.5 / 5.45 / 206 in 69.7 @ 2/10, 97 in 45.9 @ 8/10
+GH 10.52 ft at 10:04
+86.0 / 5.40 / 119 in 45.1 @ 20%, 138 in 66.3 @ 8/10 / cos .99
+81.0 / 5.30 / 135 in 52.3 @ .2, 112 in 59.9 @ .8
+57.0 / 4.35 / 105 in 48.2 @ two-tenths, 94 in 65.5 @ eight-tenths
+45.0 / 3.55 / 88 in 50.1 @ 0.2, 81 in 64.8 @ 80%
+~~44.5 / 3.55 / 90 in 50.1 @ 20%, 79 in 64.8 @ 0.8~~
+33.0 / 2.65 / 82 in 66.2 @ two-tenths, 62 in 53.8 @ 60%, 57 in 66.0 @ .8
+27.0 / 2.10 / 39 in 46.6 @ 0.6
+21.5 / 1.50 / 33 in 50.2 @ six-tenths
+LEW 12.5, d 0.00
+10:31 gage reads 10.52 ft

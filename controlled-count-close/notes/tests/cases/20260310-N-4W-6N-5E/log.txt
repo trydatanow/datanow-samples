@@ -1,0 +1,72 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / 6N / 5E
+Night shift 2026-03-10 1900 to 2026-03-11 0700
+
+#1 1902 O. Dorrell: CS log opened for shift
+#2 1905 Bramscott, K.: 6N: wd versed 2mg vial x1 pt 611 (for 2mg dose)
+#3 1912 Rhosyn Kenderdine: 5 East refill - 7 oxycodone IR 5mg loaded to pocket
+#4 1916 Ivarsen, D.: 5 East: wd morphine 4mg x2 rm 526 (for a 6 mg dose); wasted rest (0.5 mL), wit. B Mossop RN
+#5 1918 Marbeck, B.: sent 2 perc 5/325mg to 4W from 5 East cab (transfer)
+#6 1919 Xandrel Nunwick: pt 621: versed 1 vial pulled from 6N; giving 1mg (1mL); waste 1 mg (1 mL) w/ Bramscott
+#7 1923 Zanetto, C.: pulled Roxicodone IR 5mg x2 from 4W for rm402, for a 10mg dose, waste: 2.5 mg (half tab), O. Dorrell witnessed
+#8 1936 Caddowen Zanetto: received 2 oxy/APAP 5/325 from 5E (entry 5), loaded in 4W
+#9 1949 Xandrel Nunwick: *late* 1912 - removed 2 vials Versed 2mg/2mL 6N for room 611 - giving 1ml
+#10 1953 X. Nunwick: withdrew morph qty 1 (6N cab) for room 621, for 0.5ml dose, waste half the carpuject (2 mg) Oderin Dorrell witnessed
+#11 2000 M. Quarmby: 4 West cabinet rebooted after network blip, back up 2 min later
+#12 2003 K. Bramscott: withdrew Versed x1 (6N cab) for rm 628, for 0.5 mg/0.5 mL dose
+#13 2013 Nunwick, X.: waste from #9: half the vial (1 mg), Brisande Mossop witnessed
+#14 2019 Kelmara Bramscott: 6 North: wd ativan 2mg vial 1 vial room 634
+#15 2033 O. Dorrell: #9 quantity should read 1 (not 2)
+#16 2042 Kelmara Bramscott: waste from the rm 628 midazolam: 1.5 mg, Brisande Mossop RN witnessed
+#17 2044 Kenderdine, R.: pharmacy notified that 6N is low on par, will check at next run
+#18 2055 D. Ivarsen: pt 504: morph one carpuject pulled from 5E; 0.75 mL ordered; 1mg (0.25mL) waste in rx destroyer, witnessed by Marbeck
+#19 2117 Bramscott, K.: unit huddle, nothing for the log
+#20 2122 Oderin Dorrell: removed 2 fentaNYL 100 mcg/2 mL from 5E for return to pharmacy (recalled lot)
+#21 2149 Dariel Ivarsen: took 2 tabs Roxicodone from 5 East for pt 535. for a 10mg dose
+#22 2152 Bramscott, K.: pulled hydromorphone 1 carpuject from 6N for room 632, dose 1.5mg
+#23 2220 B. Marbeck: 5E - dilaudid 2 mg/1 mL 1 carpuject out for rm526, 1ml ordered
+#24 2222 Bramscott, K.: waste from my 2152 pull: 0.5 mg, witness Brisande
+#25 2242 D. Ivarsen: removed one tab oxy IR 5E for pt 509 - for 5 mg dose
+#26 2322 Zanetto, C.: #7 dose given should read 7.5 mg (not 10 mg)
+#27 2345 Dariel Ivarsen: withdrew morph 1 carpuject (5 East cab) for rm504, pt refused
+#28 0001 Ivarsen, D.: 1 unopened morphine back in pocket, from the 2345 pull
+#29 0005 B. Marbeck: removed one vial fentaNYL 100mcg/2mL 5E for pt 506 - gave 50mcg
+#30 0021 Dariel Ivarsen: transfer 2 Roxicodone 5E to 6N
+#31 0029 B. Marbeck: rm 512: oxy two tabs pulled from 5 East; giving 5 mg
+#32 0033 B. Marbeck: wasted 50 mcg from the pt 506 fent, w/ Dorrell
+#33 0050 Belisande Marbeck: dropped 1 unopened oxycodone in return bin - the room 512 Roxicodone
+#34 0051 Mossop, B.: removed x1 oxy IR 4W for rm 406
+#35 0056 Zanetto, C.: 4W: wd Ativan x1 pt 435 (dose 1mg, 0.5mL), remaining half the vial (1 mg) wasted, witness O. Dorrell
+#36 0058 Mabriel Quarmby: refilled oxy in 6 North, 10 added
+#37 0109 Kelmara Bramscott: pulled midaz 2mg vial qty 1 from 6 North for rm611
+#38 0111 Belisande Marbeck: withdrew oxyCODONE 5 mg one tab (5E cab) for rm506, for 2.5mg dose
+#39 0113 Oderin Dorrell: 4W refill - 9 oxycodone loaded to pocket
+#40 0121 Mossop, B.: withdrew morphine 4 mg 1 carpuject (4W cab) for room 410, held, pt refused
+#41 0122 Zanetto, C.: 5E printer jammed, label paper replaced
+#42 0125 B. Mossop: late entry, actual time 22:56. removed two tabs oxy 5mg tab 4 West for pt 424 - giving 7.5 mg, wasted rest (2.5 mg, half tab), witnessed by Rhosyn Kenderdine
+#43 0127 Belisande Marbeck: wasting half tab left from #38. witnessed by Rhosyn Kenderdine
+#44 0142 Bramscott, K.: pulled HYDROmorphone 2 mg qty 1 from 6N for rm 632, for a 0.5 mg dose; 1.5 mg/0.75 mL waste in rx destroyer, no second RN free, cosign later
+#45 0155 B. Marbeck: took 1 vial fentaNYL from 5E for pt 526. dose 75 mcg (1.5 mL)
+#46 0157 Belisande Marbeck: removed one tab oxyCODONE IR 5mg 5E for pt 506 - 2.5mg ordered
+#47 0203 M. Quarmby: late cosign - I witnessed the waste at #44
+#48 0203 M. Quarmby: 4W morph 4mg x2 pulled, sent to main pharmacy - par change
+#49 0205 Mossop, B.: dropped 1 unopened morphine in return bin - the rm 410 morphine
+#50 0215 Belisande Marbeck: remainder of line #45 wasted (25mcg), w/ Marbeck
+#51 0257 Kenderdine, R.: #46 oxycodone waste discrepancy reviewed with RN, resolved
+#52 0307 X. Nunwick: room 632: Versed 2mg vial qty 1 pulled from 6N
+#53 0327 Belisande Marbeck: #50 waste witness should read Oderin (not B. Marbeck)
+#54 0406 M. Quarmby: loaded 4 midaz 1mg/mL into 6N
+#55 0418 Brisande Mossop: 4W: wd ativan x 1 pt 415 (dose 1mg)
+#56 0437 Brisande Mossop: 4W: wd hydromorphone 2 mg/1 mL one carpujet pt 424 (dose 1 mg)
+#57 0502 M. Quarmby: 5E restock fent 100 mcg/2 mL +9
+#58 0505 Mossop, B.: wasted half the vial (1 mg) LORazepam from my 0418 pull, wit. Dorrell
+#59 0507 Xandrel Nunwick: room 611: HYDROmorphone 2mg/mL 1 carpuject pulled from 6N; 0.125ml ordered. wasted rest (1.75mg, 0.875mL), witnessed by B. Mossop
+#60 0516 B. Mossop: #56 waste - half the carpuject (1 mg), w/ Kelmara Bramscott
+#61 0519 Zanetto, C.: Late entry (0442): 4W: wd lorazepam 2 mg/mL x1 pt 406 (giving 1mg)
+#62 0543 C. Zanetto: waste from line #61: 0.5 mL, w/ Mossop
+#63 0547 C. Zanetto: pulled oxyCODONE 1 tab from 4W for rm428, dose 5mg
+#64 0558 M. Quarmby: transfer 2 oxy/APAP 5-325 5E to 4 West
+#65 0601 Xandrel Nunwick: Late entry (0541): pulled morphine 4mg x2 from 6 North for room 620, for a 6mg (1.5mL) dose
+#66 0608 B. Mossop: Late entry (0400): 4W: wd oxycodone-APAP two tabs pt 406 (gave 10 mg)
+#67 0623 Marbeck, B.: fire drill on the floor, cabinets locked during drill
+#68 0631 Nunwick, X.: line #65 waste - 1mg, witness Brisande
+#69 0646 Brisande Mossop: recieved 2 percocet from 5E (entry 64), loaded in 4W

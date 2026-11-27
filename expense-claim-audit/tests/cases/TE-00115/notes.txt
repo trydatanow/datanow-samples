@@ -1,0 +1,14 @@
+Expense notes - Evander Abrenne - trip to Durnholt
+
+C2561: flights, return trip
+C2576: breakfast w/ 4 from Tessaly, tip USD 20.94 (receipt lost)
+C2584: Quorvane dinner: me + three of theirs, bar 43.63 USD not claimed, tip was USD 69.76
+C2593: lunch on my own, USD 9.58 of it was wine, tip $6.66
+C2605: taxi
+C2624: taxi back to hotel
+C2598: lunch, just me, $7.48 of it was wine, incl. $3.72 tip
+C2617: taxi
+C2570: lodging, 3 night stay
+C2608: rideshare
+L1: USD 16.65 taxi back to hotel on May 20
+L2: the Mossgrove charge should say tip 5.55 USD, not tip 6.66 USD

@@ -1,0 +1,12 @@
+Expense notes - Marisette Castane - trip to Port Aldine
+
+C3447: air ticket, seat upgrade USD 193.50 personal
+C3449: breakfast, split evenly with M. Odrisk, M. Nuvell and M. Tavenor, CAD 10.85 tip on the bill, receipt missing
+C3456: lunch, split w/ K. Odrisk, my share 1/2
+C3462: rideshare
+C3468: ride to the office
+C3475: ride-hail to client, receipt missing
+L1: $72.37 ride to the airport on the 22nd
+L2: drove to the airport the 22nd, 89 mi counting the drive home
+L3: fix C3447: upgrade 129 USD
+L4: re C3456: my share 1/3 (I wrote my share 1/2)

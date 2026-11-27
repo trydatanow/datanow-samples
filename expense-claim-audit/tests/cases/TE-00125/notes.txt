@@ -1,0 +1,15 @@
+Expense notes - Niamh Olesko - trip to Vaudrelle
+
+C2732: airfare
+C2745: lunch on my own, beer €14,53 (not claiming), incl. 14.12€ tip
+C2774: train to the client site
+C2750: breakfast
+C2755: client dinner (Brindlewick), 4 guests + me
+C2757: lunch alone, tip 4.03€ (receipt lost)
+C2782: personal purchase
+C2737: lodging, 2 night stay + minibar 48.08 EUR + room service €48.22 (both personal)
+C2761: client breakfast with M. Quellan (Stonefold), incl. €16.58 tip
+C2766: dinnner, split w/ B. Jarnot, M. Lessiter and M. Fenlow, my share 1/4, Bettany paid the tip
+C2779: taxi to the airport
+L1: paid cash the 14th: cab to the office, 17.24€, no receipt
+L2: 17.24€ taxi back to hotel on 5/14, receipt missing

@@ -1,0 +1,73 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 4W / 5E
+Night shift 2026-04-23 1900 to 2026-04-24 0700
+
+#1 1904 Caddowen Brockless: shift opened, CS keys received
+#2 1928 Brockless, C.: loaded 11 oxy into 5 East
+#3 1930 V. Norbrook: withdrew midaz x1 (PACU cab) for bay 12, 0.5ml ordered
+#4 1939 Norbrook, V.: waste from the bay 12 midaz: 1.5ml, witnessed by A Kenderdine
+#5 2003 Zanetto, Q.: 5 East - Roxicodone 2 tabs out for rm505, dose 5mg
+#6 2008 G. Grenhalt: removed x2 percocet 5/325 5E for rm 514 - 5mg ordered
+#7 2014 Treharne, Z.: removed one carpuject morph PACU for bay 4 - giving 1 mg/0.25 mL, 5 mg wasted, witnessed by A. Kenderdine
+#8 2028 Zorabel Treharne: took qty 1 morphine from PACU for bay 5. dose 1 mg/0.25 mL, 3 mg/0.75 mL waste in rx destroyer, A Kenderdine witnessed
+#9 2034 Galenne Grenhalt: wasting 5mg left from line #6. witness Brockless
+#10 2040 Rhosyn Tregallow: refilled Sublimaze in 5 East, 15 added
+#11 2044 Quorra Zanetto: RTS x1 oxycodone from #5
+#12 2102 Quorra Zanetto: removed two tabs oxycodone 5mg tab 5 East for rm505 - dose 5 mg
+#13 2103 Kelmara Carridge: pulled Ativan 2mg/mL qty 2 from 4W for room 436, dose 2mg (1mL)
+#14 2118 Q. Zanetto: return to stock one tab oxy (the 2102 pull)
+#15 2122 Carridge, K.: withdrew LORazepam 2mg vial qty 1 (4W cab) for rm 410, dose 2 mg
+#16 2137 L. Quarmby: rm 514: Dilaudid one carpuject pulled from 5E; dose 0.5 mg
+#17 2141 L. Quarmby: pulled Percocet x1 from 5E for pt 516, giving 5mg
+#18 2146 Z. Treharne: bay 9: Sublimaze 100 mcg/2 mL qty 1 pulled from PACU; for 50 mcg (1 mL) dose
+#19 2146 Caddowen Brockless: re #13: quantity charted 2 in error, actual 1
+#20 2154 K. Carridge: #7 morph discrepancy closed by charge nurse
+#21 2209 L. Quarmby: wasting 1.5mg left from my 2137 HYDROmorphone. w/ Z Treharne
+#22 2215 Carridge, K.: removed 1 tab oxy IR 5mg 4W for room 436
+#23 2227 Z. Treharne: waste from the bay 9 Sublimaze: half the vial (50 mcg), witness Ambrel Kenderdine
+#24 2244 Quarmby, L.: took one carpuject Dilaudid 2 mg/mL from 5 East for rm514. gave 0.5 mg/0.25 mL
+#25 2304 Z. Treharne: pharmcy notified that 5E is low on par, will check at next run
+#26 2305 Lavisse Quarmby: waste from line #24: 1.5mg, witnessed by Treharne
+#27 2313 R. Tregallow: transfer 1 Dilaudid 2mg/mL 4W to 5E
+#28 2317 Norbrook, V.: bay 12: fent 1 vial pulled from PACU; 100 mcg ordered
+#29 2322 G. Grenhalt: removed 2 tabs Roxicodone 5 East for rm528 - for a 5 mg dose
+#30 2325 Valden Norbrook: PACU - morph x 1 out for bay 7, giving 1ml
+#31 2332 K. Carridge: pt 436: lorazepam qty 1 pulled from 4W; 2 mg (1 mL) ordered
+#32 2334 L. Quarmby: took x2 morph from 5E for pt 528. gave 1.5ml, 1 mL waste in rx destroyer, wit. Lavisse
+#33 2347 Carridge, K.: 4W: wd oxycodone 5mg 1 tab pt 422 (giving 5mg)
+#34 2353 A. Kenderdine: 4W: wd dilaudid x1 room 428 (giving 0.75 mL)
+#35 2354 Quarmby, L.: #32 witness should read Brockless (not L Quarmby)
+#36 2356 Ambrel Kenderdine: entry 34 waste - 0.5 mg, Carridge witnessed
+#37 2359 Z. Treharne: PACU: wd fentanyl 100 mcg/2 mL x1 bay 4 (pt refused)
+#38 0002 G. Grenhalt: remainder of my 2322 pull wasted (5 mg), Z. Treharne witnesed
+#39 0009 Quorra Zanetto: 5E recieved 1 Dilaudid from 4W, transfer entry 27
+#40 0039 Treharne, Z.: RB x1 Sublimaze, entry 37
+#41 0044 Grenhalt, G.: 4W: wd percocet 5/325mg two tabs room 422 (10 mg ordered)
+#42 0110 A. Kenderdine: removed 2 carpujects MSO4 4 mg 4W for rm 423 - gave 1.5ml, 2mg wasted, witness Treharne
+#43 0111 Ambrel Kenderdine: 4W - oxyCODONE 5mg tab two tabs out for rm 438, 5mg ordered
+#44 0118 K. Carridge: #32 morphine discrepancy closed by charge nurse
+#45 0140 A. Kenderdine: put 1 oxyCODONE back in the pocket unopened - line #43
+#46 0144 Carridge, K.: 4 West - morph 1 carpuject out for rm 423, for 1 mL dose
+#47 0156 Quorra Zanetto: Late entry (0036): room 528: Sublimaze qty 1 pulled from 5 East; for 50 mcg dose
+#48 0241 R. Tregallow: pharmacy restock: 4W hydromorphone x9
+#49 0244 Kelmara Carridge: removed x2 Roxicodone 5 mg 4W for room 422 - for a 5 mg dose
+#50 0246 Zanetto, Q.: wasted 75mcg fentaNYL from #47, w/ Brockless
+#51 0248 K. Carridge: return bin: oxycodone x1 from line #49
+#52 0316 Kelmara Carridge: unit huddle, nothing for the log
+#53 0320 R. Tregallow: loaded 7 midaz 2mg vial into PACU
+#54 0341 Zorabel Treharne: bay 12: hydromorphone one carpuject pulled from PACU; for a 0.5 mL dose
+#55 0357 Treharne, Z.: the bay 12 HM waste - 1mg, no witness availble, will get cosign
+#56 0409 Kenderdine, A.: witnessed waste for #55 (Z Treharne), cosigning
+#57 0425 Quorra Zanetto: pulled fent qty 1 from 5E for pt 539, giving 2ml
+#58 0429 Zanetto, Q.: amend #50: waste 1 mL
+#59 0442 Lavisse Quarmby: 4 West printer jammed, label paper replaced
+#60 0505 Treharne, Z.: late entry, actual time 0259. removed two vials midaz 2mg vial PACU for bay 4 - for 1ml dose
+#61 0508 Q. Zanetto: took x2 perc 5/325 from 5E for rm517. for a 5 mg dose
+#62 0512 Quorra Zanetto: waste from line #61: 5 mg, witnessed by Quarmby RN
+#63 0526 Treharne, Z.: line #60: wasted 1mg, no second RN free, cosign later
+#64 0531 Quorra Zanetto: 5 East - HYDROmorphone x1 out for rm517, for a 2 mg dose
+#65 0615 Zanetto, Q.: 5E: wd dilaudid one carpuject rm539 (gave .25mg), wasted 1.75 mg, C Brockless witnessed
+#66 0617 Kelmara Carridge: took one tab oxy/APAP 5-325 from 4W for rm410. pt refused dose
+#67 0624 Carridge, K.: 1 percocet to return bin (from the room 410 Percocet)
+#68 0634 V. Norbrook: witnessed waste for #63 (Z Treharne), cosigning
+#69 0637 Treharne, Z.: took x1 HYDROmorphone from PACU for bay 5. gave 1 mg
+#70 0657 Z. Treharne: #69 waste - half the carpuject (1 mg), Caddowen Brockless witnessed

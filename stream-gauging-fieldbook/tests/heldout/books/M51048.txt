@@ -1,0 +1,33 @@
+DISCHARGE MEASUREMENT NOTES   HS-251  Mistle R nr Penwick
+Date 2026-06-23   Party: J. Aubry / S. Quillan
+Method: wading, tag line; stations from IP on left bank; units metres
+Meter s/n OTT-58214
+Gauge 0.821 m 10:47
+REW @ 9.4 depth 0
+Sta 9.2: d=0.11; 60% 44r 53.8s
+~~Sta 8.9: d=0.17; 60% 60r 47.7s~~
+Sta 8.9: d=0.17; 0.6 51r 47.7s
+Sta 8.6: d=0.21; 60% 66r 46.5s
+Sta 8.2: d=0.24; .6 122r 66.4s
+Sta 7.9: d=0.25; .6 145r 69.9s
+Sta 7.5: d=0.27; .6 148r 64.9s (ang 10°)
+Sta 7.1: d=0.29; six-tenths 164r 65.8s
+Sta 6.8: d=0.31; 60% 135r 52.6s
+Sta 6.5: d=0.33; 6/10 150r 54.0s
+Sta 6.1: d=0.36; 0.6 177r 59.3s
+Sta 5.7: d=0.38; 60% 154r 59.1s (angle coeff .91)
+Sta 5.7: d=0.38; six-tenths 153r 59.1s (cf .91)   <- scratch this, weed on cups
+Sta 5.3: d=0.38; 60% 143r 55.7s (10 deg off normal)
+Sta 4.9: d=0.37; 60% 151r 58.9s
+Sta 4.6: d=0.34; 60% 134r 60.2s
+Sta 4.3: d=0.29; 0.6 130r 67.9s
+Sta 4.0: d=0.25; 60% 80r 50.2s
+Sta 3.6: d=0.16; .6 82r 72.0s
+LEW @ 3.2 depth 0
+Redo 9.2:
+Sta 9.2: d=0.11; .6 32r 50.7s
+4.9 again:
+Sta 4.9: d=0.37; 6/10 142r 55.8s
+went back to 3.6 (meter fouled first time):
+Sta 3.6: d=0.16; 6/10 73r 68.9s
+gage ht 0.841 m @ 12:02 pm

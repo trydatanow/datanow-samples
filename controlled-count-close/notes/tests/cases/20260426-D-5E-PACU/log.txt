@@ -1,0 +1,45 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU
+Day shift 2026-04-26 0700 to 1900
+
+#1 0700 Nunwick, R.: start of shift, cabinets checked online
+#2 0744 Y. Wimbourne: 5 East - oxy 5mg tab 1 tab out for rm500, for 2.5mg dose; remaining 1/2 tab wasted, wit. Rhosyn
+#3 0754 C. Underhay: withdrew midaz 2mg/2mL qty 1 (PACU cab) for bay 8, dose 2mg (2mL). 1.5 mg wasted, w/ Yselle
+#4 0841 Umberly, K.: PACU restock versed +9
+#5 0908 Zorabel Norbrook: LATE ENTRY for 0726: bay 9: dilaudid 1 carpuject pulled from PACU; for 1 mg/0.5 mL dose. wasted 0.75 mL, no second RN free, cosign later
+#6 0917 R. Nunwick: #3 dose should read 0.5ml (not 2ml)
+#7 1000 Underhay, C.: withdrew morphine 4 mg carpuject x 1 (PACU cab) for bay 6, 4mg (1mL) ordered
+#8 1007 D. Fallbrook: 5E - perc one tab out for rm 509, gave 5 mg
+#9 1021 Rhosyn Nunwick: 5E restock oxycodone/APAP 5/325mg +15
+#10 1022 Zorabel Norbrook: re #5: amount wasted charted 1.5 mg/0.75 mL in error, actual half the carpuject (1 mg)
+#11 1023 Rhosyn Nunwick: PACU refill - 15 morphine 4mg loaded to pocket
+#12 1040 R. Nunwick: loaded 14 oxycodone-APAP into 5E
+#13 1104 Y. Wimbourne: 5 East: wd hydromorph 2 mg/mL one carpuject rm510 (for 1 mg/0.5 mL dose)
+#14 1138 Yselle Wimbourne: late entry, actual time 0957. 5 East: wd oxyCODONE IR 5mg three tabs pt 531 (gave 5 mg)
+#15 1142 Yselle Wimbourne: remainder of the room 510 HM wasted (0.5ml), witnessed by Faruel Tolhurst RN
+#16 1156 Kelmara Umberly: sent 2 MSO4 4 mg carpuject to 5 East from PACU cab (transfer)
+#17 1212 C. Underhay: took x1 HYDROmorphone 2 mg/mL from PACU for bay 6. giving 0.5mg (0.25mL) (late entry, happened at 1049)
+#18 1214 Yselle Wimbourne: 1 unopened Roxicodone back in pocket, from #14
+#19 1220 Y. Wimbourne: cosign #5 waste
+#20 1231 Z. Norbrook: PACU - morphine x2 out for bay 14, dose 6mg
+#21 1233 Nunwick, R.: PACU versed x3 pulled, sent to main pharmacy - expired
+#22 1237 Y. Wimbourne: #14 number pulled was charted as 3 in error, correct number pulled is 2
+#23 1244 Cadris Underhay: waste from entry 17: 0.75ml, wit. Zorabel
+#24 1259 Z. Norbrook: removed x 1 fent 100 mcg/2 mL PACU for bay 4 - gave 25 mcg
+#25 1309 Zorabel Norbrook: the 1231 pull waste - 2mg (0.5mL), no witness available, will get cosign
+#26 1312 Faruel Tolhurst: 5E - oxycodone-APAP one tab out for rm538, for 5 mg dose
+#27 1331 Norbrook, Z.: remainder of #24 wasted (1.5 mL), witness Wimbourne RN
+#28 1334 Tolhurst, F.: removed x 2 morphine 5E for rm 538 - giving 6 mg/1.5 mL
+#29 1352 Umberly, K.: 5E printer jammed, label paper replaced
+#30 1355 Y. Wimbourne: received 2 morph 4mg/mL from PACU (entry 16), loaded in 5E
+#31 1410 Tolhurst, F.: #28 waste - 2mg, witnessed by Cadris
+#32 1504 Rhosyn Nunwick: witnessed waste for #25 (Z Norbrook), cosigning
+#33 1529 C. Underhay: PACU: wd HM qty 1 bay 8 (giving 0.5 mg/0.25 mL); 1.5 mg/0.75 mL wasted, witnessed by Yselle Wimbourne RN
+#34 1545 Wimbourne, Y.: fire drill on the floor, cabinets locked during drill
+#35 1551 Norbrook, Z.: PACU - Sublimaze 1 vial out for bay 6
+#36 1701 Tolhurst, F.: withdrew morphine 4 mg 1 carpuject (5E cab) for rm500, gave 3mg (0.75mL)
+#37 1728 F. Tolhurst: waste from #36: 1 mg, cosign pending
+#38 1737 Kelmara Umberly: 5E: HM 2 mg/mL x3 out to PACU (transfer)
+#39 1737 F. Tolhurst: RPh paged about the tube station on 5E, working again
+#40 1753 R. Nunwick: witnessed waste for #37 (Faruel Tolhurst), cosigning
+#41 1828 Kelmara Umberly: over par: 3 oxy IR 5mg tab out of 5 East back to pharmacy
+#42 1832 Wimbourne, Y.: withdrew fentaNYL 100 mcg/2 mL one vial (5 East cab) for rm 509, dose 1ml; 50mcg wasted, w/ F. Tolhurst

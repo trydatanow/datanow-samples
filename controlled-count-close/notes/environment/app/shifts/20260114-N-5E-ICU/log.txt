@@ -1,0 +1,39 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / ICU
+Night shift 2026-01-14 1900 to 2026-01-15 0700
+
+#1 1904 B. Bramscott: shift opened, CS keys received
+#2 1912 Rhosyn Umberly: pulled fentanyl 100mcg 1 vial from 5E for rm 513, giving 75 mcg
+#3 1925 F. Wendlow: unit huddle, nothing for the log
+#4 1954 R. Umberly: waste from #2: 25mcg, w/ F. Wendlow
+#5 2029 Rhosyn Umberly: pulled HYDROmorphone 1 carpuject from 5E for rm 520, giving 0.5mg, waste 1.5 mg w/ Bramscott
+#6 2042 Arvelle Stanforth: transfer 2 fent 100 mcg/2 mL 5E to ICU
+#7 2131 B. Bramscott: 5E printer jammed, label paper replaced
+#8 2156 R. Hollenby: late entry, actual time 2050. pulled morphine 1 carpuject from ICU for bed 19, dose 4mg
+#9 2204 Rhosyn Umberly: pulled dilaudid 2mg/mL x1 from 5E for room 518, giving 1mg
+#10 2211 Rhosyn Umberly: wasted 1mg HYDROmorphone from #9, witness M. Varcoe
+#11 2213 Brisande Bramscott: ICU restock morph 4mg +5
+#12 2225 Rovena Hollenby: ICU: wd fent 1 vial bed 6 (dose 50mcg), 50 mcg wasted, witness Gastrell
+#13 2241 Ambrel Gastrell: received 2 fent 100mcg from 5E (#6), loaded in ICU
+#14 2337 Ambrel Gastrell: fire drill on the floor, cabinets locked during drill
+#15 0125 Ambrel Gastrell: removed 1 vial fent ICU for bed 16 - 50 mcg ordered, wasted 50 mcg, w/ Wendlow
+#16 0155 M. Varcoe: ICU morph x3 pulled, sent to main pharmacy - par change
+#17 0212 A. Gastrell: RPh paged about the tube station on ICU, working again
+#18 0221 A. Stanforth: 5E: wd fent 100 mcg/2 mL x2 rm 530 (dose 150mcg)
+#19 0225 Arvelle Stanforth: wasted 50mcg fentanyl from #18, witness Hollenby RN
+#20 0226 A. Gastrell: ICU: wd midazolam x1 bed 11 (giving 1 mL). half the vial (1 mg) wasted, w/ F. Wendlow
+#21 0231 R. Umberly: pulled morphine 4 mg 1 carpuject from 5E for rm 519, dose 0.5 mL
+#22 0248 R. Umberly: waste from my 02:31 morphine: 2 mg, witness Umberly
+#23 0251 R. Hollenby: ICU: wd HYDROmorphone x1 bed 9 (0.125 mL ordered)
+#24 0312 Rovena Hollenby: wasted 1.75 mg HYDROmorphone from #23, w/ Umberly RN
+#25 0330 R. Umberly: amend #22: witness Stanforth
+#26 0350 Brisande Bramscott: loaded 5 lorazepam 2mg into ICU
+#27 0354 Ambrel Gastrell: pulled fent 100mcg 1 vial from ICU for bed 9, 50 mcg ordered
+#28 0401 R. Hollenby: pulled ativan 2 mg/mL 1 vial from ICU for bed 16, 0.25 mL ordered, waste 1.5mg witness B. Bramscott
+#29 0415 A. Gastrell: waste from #27: 100 mcg, witness B. Bramscott RPh
+#30 0425 M. Varcoe: loaded 12 oxy 5mg into 5E
+#31 0425 Ambrel Gastrell: #29 amount wasted should read half the vial (50 mcg) (not 100 mcg)
+#32 0441 Arvelle Stanforth: pulled percocet 5-325 x1 from 5E for rm 519, 5 mg ordered
+#33 0525 Mabriel Varcoe: transfer 2 morph 4 mg 5E to ICU
+#34 0533 M. Varcoe: removed 3 hydromorphone from 5E for return to pharmacy (lot recall)
+#35 0617 Arvelle Stanforth: 5E: wd percocet 5-325 x2 room 518
+#36 0641 F. Wendlow: transfer discrepancy #33 resolved with both units, no count change

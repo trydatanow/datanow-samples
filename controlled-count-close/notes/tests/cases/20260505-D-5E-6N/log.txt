@@ -1,0 +1,46 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / 6N
+Day shift 2026-05-05 0700 to 1900
+
+#1 0703 Arvelle Ambrecht: shift opened, CS keys received
+#2 0718 Orchardson, C.: pt 531: oxycodone/APAP x1 pulled from 5E; dose 5 mg
+#3 0741 Belisande Jestock: withdrew oxycodone IR 5mg 2 tabs (5 East cab) for rm530, pt refused
+#4 0812 Brightmore, F.: removed qty 1 Ativan 2mg vial 6N for pt 639 - 0.5ml ordered, 0.5 mL wasted, Belisande witnessed
+#5 0818 Belisande Jestock: return to stock two tabs oxycodone (my 07:41 oxy IR)
+#6 0852 Belisande Jestock: 5E: wd dilaudid one carpuject pt 530 (for 0.125ml dose); wasted 1.75 mg, cosign pending
+#7 0853 B. Jestock: withdrew morph qty 1 (5E cab) for rm536, gave 1 mg
+#8 0911 Cadris Grenhalt: 6N restock lorazepam 2mg +14
+#9 0921 B. Jestock: sent 2 oxy 5mg to 6N from 5E cab (transfer)
+#10 0924 B. Jestock: remainder of the rm 536 morphine wasted (3mg, 0.75mL), witness B Jestock
+#11 1000 Grenhalt, C.: transferring one oxy IR 5mg from 6 North over to 5 East
+#12 1005 O. Gorrick: withdrew midazolam 1mg/mL one vial (6N cab) for room 635, gave 0.5mg. waste 1.5 mg/1.5 mL cosign pending
+#13 1016 O. Gorrick: #6 dilaudid discrepancy closed by charge nurse
+#14 1019 O. Gorrick: cabinet keys handed to relief RN for break, back at the cart
+#15 1028 Oderin Gorrick: transfer #9 in: oxy 5 mg x2 to 6N pocket
+#16 1034 Jestock, B.: pt 530: percocet 5/325mg x2 pulled from 5E; for a 10mg dose
+#17 1123 Faruel Brightmore: sent 1 hydromorphone 2 mg to 5 East from 6N cab (transfer)
+#18 1143 Belisande Jestock: transfer entry 17 in: hydromorph 2 mg x1 to 5E pocket
+#19 1150 Belisande Jestock: removed x2 oxy/APAP 5-325 5E for rm536 - 5mg ordered
+#20 1153 Caddowen Orchardson: transfer #11 in: oxy 5 mg x1 to 5 East pocket
+#21 1159 Cadris Grenhalt: removed 2 fentaNYL 100 mcg/2 mL from 5E for return to pharmacy (recalled lot)
+#22 1211 Belisande Jestock: the pt 536 Percocet waste - 5mg, Arvelle Ambrecht witnessed
+#23 1237 O. Gorrick: removed qty 1 LORazepam 6 North for rm 639 - 0.5ml ordered; wasted rest (half the vial, 1 mg), wit. Arvelle RPh
+#24 1320 C. Grenhalt: 5E refill - 12 oxy/APAP 5/325mg loaded to pocket
+#25 1324 Brightmore, F.: withdrew MSO4 1 carpuject (6N cab) for room 619, giving 2 mg. 0.5ml waste in rx destroyer, Ambrecht witnessed
+#26 1339 B. Jestock: rm513: fentanyl 100mcg x 1 pulled from 5 East; for a 75 mcg (1.5 mL) dose, wasted rest (0.5 mL), w/ C. Orchardson
+#27 1410 Orchardson, C.: pulled fentaNYL 50 mcg/mL 2 vials from 5 East for room 530, gave 3ml
+#28 1424 C. Orchardson: wasted 50 mcg fentaNYL from #27, witnessed by A. Ambrecht RPh
+#29 1514 Gorrick, O.: took 2 tabs oxy IR 5 mg from 6 North for rm635. for 10mg dose
+#30 1515 Cadris Grenhalt: loaded 12 HYDROmorphone into 5E
+#31 1605 Cadris Grenhalt: pharmacy restock: 6 North HM x15
+#32 1645 Oderin Gorrick: took 2 tabs oxycodone from 6N for room 639. for 5mg dose
+#33 1649 Belisande Jestock: rm 531: oxycodone-APAP 5/325 1 tab pulled from 5 East; for 5mg dose
+#34 1654 Orchardson, C.: *late* 15:07 - withdrew HM 2 mg 1 carpuject (5E cab) for rm531, for 0.25ml dose
+#35 1658 Belisande Jestock: biomed called, 6 North drawer 3 sticking, still usable
+#36 1714 Oderin Gorrick: RB x1 Roxicodone, line #32
+#37 1726 F. Brightmore: 6 North: wd morph 4 mg carpuject x 1 rm 619 (for 4 mg, 1 mL dose)
+#38 1731 C. Orchardson: wasted 1.5mg Dilaudid from #34, no second RN free, cosign later
+#39 1751 J. Orwenby: returned 2 dilaudid to pharmacy from 6N, exp end of month
+#40 1803 Orchardson, C.: removed 1 carpuject morphine 4mg/mL 5E for rm509 - for a 2 mg/0.5 mL dose
+#41 1815 Oderin Gorrick: 6N - oxy 5 mg 1 tab out for rm629, for a 5 mg dose
+#42 1821 Caddowen Orchardson: wasted 2mg from my 1803 morph, Cadris CPhT witnessed
+#43 1833 Orchardson, C.: 6N cabinet rebooted after network blip, back up 2 min later

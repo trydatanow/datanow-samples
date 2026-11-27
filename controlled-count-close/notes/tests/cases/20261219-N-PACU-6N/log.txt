@@ -1,0 +1,40 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 6N
+Night shift 2026-12-19 1900 to 2026-12-20 0700
+
+#1 1903 U. Marbeck: start of shift, cabinets checked online
+#2 2003 Saffrel Brightmore: removed 1 carpuject dilaudid 6N for room 638 - 0.5mg ordered, wasted 1.5 mg, witness to follow
+#3 2004 S. Brightmore: pulled HYDROmorphone x1 from 6N for rm 605, dose 0.5 mg. wasted 1.5 mg, w/ U. Marbeck RPh
+#4 2009 Lavisse Jestock: RPh paged about the tube station on PACU, working again
+#5 2021 Elvarra Elsworthy: pulled hydromorphone 2mg/mL x1 from 6N for room 628, dose 1.5mg
+#6 2045 Lavisse Jestock: PACU: wd morphine 4 mg 1 carpuject bay 6 (giving 4 mg)
+#7 2056 Lavisse Jestock: PACU: wd HYDROmorphone 2mg/mL 1 carpuject bay 4 (1.5 mg ordered), wasted 0.5 mg, witness L. Jestock
+#8 2105 E. Elsworthy: waste from my 2021 pull: 0.25 mL, w/ Jestock
+#9 2130 E. Elsworthy: pulled oxy 2 tabs from 6N for room 609, 7.5 mg ordered. wasted half tab, witness S. Brightmore
+#10 2206 L. Jestock: #7 witness should read V. Underhay (not Jestock)
+#11 2242 Saffrel Brightmore: pulled dilaudid 1 carpuject from 6N for room 626, 0.5mg ordered. wasted 1.5mg, w/ L. Jestock
+#12 2312 Saffrel Brightmore: cosign #2 waste
+#13 2335 Lavisse Jestock: removed 1 vial versed PACU for bay 2 - 1 mL ordered
+#14 2349 Lavisse Jestock: wasted 1 mL midazolam from #13, w/ U. Marbeck
+#15 0008 Kelmara Dorrell: transfer 3 morph 6N to PACU
+#16 0014 Kelmara Dorrell: PACU cabinet screen cleaned, touch calibration ok
+#17 0026 Lavisse Jestock: removed x1 midazolam 2 mg/2 mL PACU for bay 6 - 1 mg ordered. 1 mg wasted, w/ Underhay
+#18 0028 E. Elsworthy: transfer 3 dilaudid 6N to PACU
+#19 0122 V. Underhay: rec'd transfer #15: 3 morph into PACU
+#20 0134 V. Underhay: received 3 dilaudid 2 mg from 6N (#18), loaded in PACU
+#21 0326 Lavisse Jestock: PACU: wd hydromorphone 2mg x1 bay 5 (1 mL ordered)
+#22 0333 Ulvenne Marbeck: loaded 5 hydromorphone 2mg/mL into 6N
+#23 0334 Lavisse Jestock: PACU: wd midazolam x1 bay 9 (giving 1 mg), waste 1 mg w/ Norbrook LPN
+#24 0342 L. Jestock: amend #23: witness Underhay
+#25 0357 V. Underhay: charge RN reviewed open items on 6N with pharmacy
+#26 0425 U. Marbeck: 6N ativan x3 pulled, sent to main pharmacy - expired
+#27 0426 Kelmara Dorrell: PACU restock versed 2mg/2mL +13
+#28 0440 Elvarra Elsworthy: 6N: wd hydromorphone 2mg/mL 1 carpuject room 604 (giving 1 mL)
+#29 0455 Elvarra Elsworthy: pulled oxycodone 5 mg 2 tabs from 6N for rm 604, 5 mg ordered
+#30 0456 S. Brightmore: 6N: wd oxycodone 5 mg x2 rm 638 (5 mg ordered)
+#31 0503 Saffrel Brightmore: removed 2 tabs oxycodone 6N for room 638 - giving 5 mg
+#32 0520 U. Marbeck: #31 entered in error (dup of #30), disregard
+#33 0524 Valden Underhay: cabinet keys handed to relief RN for break, back at the cart
+#34 0529 S. Brightmore: waste from #30: 5 mg, witness Jestock RN
+#35 0537 Ulvenne Marbeck: #29 oxy waste discrepancy reviewed with RN, resolved
+#36 0540 V. Underhay: pulled morph x1 from PACU for bay 14, dose 0.5 mL
+#37 0601 Valden Underhay: wasted 2 mg morphine from #36, witness Jestock

@@ -1,0 +1,12 @@
+Expense notes - Elske Ruskell - trip to Port Venmoor
+
+C5953: airfare
+C5986: personal - please deduct
+C5964: breakfast, split w/ C. Tolland and T. Sevrin, my share 1/3, incl. $12.81 tip
+C5961: hotel, 2 nights, movie 40.72 USD and minibar 31.02 USD are personal
+C5973: dinner, incl. $16.95 tip
+C5974: client lunch (Wrenmark), 2 guests + me
+C5979: train
+L1: 5 Feb: taxi, $50.73
+L2: 2/4: dinner w/ Evander R. from Teldrin Systems, $77.72
+L3: correction to C5974: 1 guest, not 2 guests

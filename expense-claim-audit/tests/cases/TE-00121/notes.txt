@@ -1,0 +1,9 @@
+Expense notes - Evander Orsley - trip to Mireval
+
+C5557: flight Corriston-Mireval, 49 USD of it is a personal upgrade
+C5561: Quorvane breakfast: me + three of theirs, incl. EUR 6.65 tip
+C5564: lnch, split evenly with S. Lessiter, alcohol 5.80 EUR, Saoirse paid the tip
+C5571: taxi to the airport
+L1: taxi to the airport, the 26th, 11.02 EUR
+L2: the 26th: train to the airport, USD 26.79
+L3: fix L2: total $33.49

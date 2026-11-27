@@ -1,0 +1,86 @@
+Q-meas HS-412 -- Wrennet Fork abv Kettering Falls
+Date 2026-09-17   Party: J. Aubry / S. Quillan
+Method: wading, tag line; stations from IP on left bank; units feet
+Using meter #OTT-58214
+12:26 gage reads 4.38 ft
+LEW 14.5 (sloping bank, dry)
+Vert at 18.0, depth 0.70
+    0.6  71 rev  68.1 sec
+Vert at 20.0, depth 0.90
+    0.6  68 rev  51.7 sec
+    cos .91
+Vert at 24.0, depth 1.30
+    60%  90 rev  45.9 sec
+    cos .96
+Vert at 25.5, depth 1.45
+    .6  112 rev  48.2 sec
+~~Sta 28.0: d=1.70; .6 164r 61.3s~~
+Vert at 28.0, depth 1.70
+    60%  165 rev  61.3 sec
+(disregard) Sta 31.0: d=1.90; six-tenths 170r 61.4s
+Vert at 31.0, depth 1.90
+    60%  170 rev  61.4 sec
+Vert at 34.5, depth 2.10
+    6/10  219 rev  65.5 sec
+Vert at 37.0, depth 2.30
+    6/10  155 rev  41.7 sec
+Vert at 39.5, depth 2.40
+    .6  260 rev  66.2 sec
+Vert at 42.5, depth 2.55
+    2/10  214 rev  50.6 sec
+    8/10  154 rev  47.5 sec
+Vert at 45.0, depth 2.60
+    2/10  319 rev  64.1 sec
+    0.8  155 rev  47.8 sec
+Vert at 49.5, depth 2.70
+    two-tenths  295 rev  57.2 sec
+    .6  252 rev  57.6 sec
+    80%  231 rev  63.0 sec
+    cf .97
+Vert at 54.0, depth 2.75
+    0.2  377 rev  69.4 sec
+    80%  255 rev  67.2 sec
+Vert at 57.5, depth 2.70
+    .2  286 rev  57.5 sec
+    0.8  222 rev  56.3 sec
+~~Sta 61.0: d=2.70; 2/10 333r 61.2s; .8 283r 69.6s~~
+Vert at 61.0, depth 2.70
+    2/10  339 rev  61.2 sec
+    0.8  289 rev  69.6 sec
+Vert at 67.5, depth 2.55
+    0.2  331 rev  60.0 sec
+    .8  239 rev  57.7 sec
+VOID Sta 67.5: d=2.55; two-tenths 340r 60.0s; 80% 236r 57.7s
+Vert at 71.0, depth 2.70
+    0.6  278 rev  59.3 sec
+Vert at 76.5, depth 2.30
+    6/10  175 rev  40.1 sec
+    angle 15 deg
+Vert at 78.0, depth 2.25
+    0.6  305 rev  65.9 sec
+Vert at 83.5, depth 2.10
+    60%  275 rev  61.8 sec
+Sta 84.0: d=2.10; .6 282r 61.8s   <- scratch this, weed on cups
+gage ht 4.41 ft @ 13:38
+Vert at 90.5, depth 1.95
+    .6  212 rev  56.7 sec
+Vert at 94.0, depth 1.90
+    six-tenths  221 rev  59.8 sec
+(disregard) Sta 94.5: d=1.90; 6/10 212r 59.8s
+Vert at 103.5, depth 1.70
+    .6  209 rev  67.4 sec
+Vert at 107.0, depth 1.60
+    6/10  174 rev  59.4 sec
+Vert at 113.5, depth 1.60
+    6/10  134 rev  63.6 sec
+    angle coeff .94
+Vert at 116.5, depth 1.15
+    60%  109 rev  56.1 sec
+Vert at 120.0, depth 0.90
+    0.6  81 rev  66.0 sec
+Vert at 122.0, depth 0.70
+    6/10  54 rev  57.4 sec
+REW 125.5, d 0.00
+71.0 depth should have been 2.45
+113.5 depth should have been 1.35
+GH 4.42 ft at 14:10

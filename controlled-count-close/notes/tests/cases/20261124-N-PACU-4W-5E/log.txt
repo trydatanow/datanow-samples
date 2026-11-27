@@ -1,0 +1,80 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 4W / 5E
+Night shift 2026-11-24 1900 to 2026-11-25 0700
+
+#1 1903 I. Bramscott: start of shift, cabinets checked online
+#2 1911 Cadris Varcoe: RPh paged about the tube station on 5E, working again
+#3 1926 Bevin Hollenby: refilled lorazepam 2mg/mL in 4W, 14 added
+#4 1929 Zellwood, M.: withdrew dilaudid one carpuject (5E cab) for pt 515
+#5 1950 Bramscott, I.: 4 West cabinet screen cleaned, touch calibration ok
+#6 1956 Wenna Wendlow: charge RN reviewed open items on 5 East with pharmacy
+#7 2005 E. Marbeck: rm424: morphine 4mg/1mL x 1 pulled from 4 West; for a 2mg dose
+#8 2008 F. Orwenby: room 513: morphine 4 mg x2 pulled from 5 East; giving 0.5 mL
+#9 2011 F. Orwenby: withdrew morph qty 1 (5E cab) for pt 532
+#10 2021 Marbeck, E.: wasting 0.5 mL left from #7. w/ Bevin Hollenby
+#11 2021 Faruel Orwenby: #8: wasted half the carpuject (2 mg), w/ Cadris
+#12 2028 Corrander, U.: pharmacy restock: 5E hydromorph x9
+#13 2051 Mabriel Zellwood: pt 513: dilaudid 2 mg x 1 pulled from 5 East; 1.5 mg ordered; 0.5mg (0.25mL) waste in rx destroyer, witnessed by Cadris Varcoe
+#14 2052 M. Zellwood: removed one tab oxyCODONE IR 5mg 5E for pt 513 - for a 5 mg dose
+#15 2053 W. Wendlow: late entry, actual time 1911. 4W - lorazepam 2mg vial qty 1 out for room 403, giving 1mg (0.5mL). wasted half the vial (1 mg), witness E. Marbeck
+#16 2100 B. Hollenby: refilled oxycodone in 5E, 6 added
+#17 2103 Kelmara Brockless: withdrew morphine 4mg/1mL x 2 (PACU cab) for bay 13, 6 mg/1.5 mL ordered; waste 4mg (1mL) wit. Esmery Marbeck
+#18 2116 M. Zellwood: cabinet keys handed to relief RN for break, back at the cart
+#19 2117 Isandre Bramscott: #17 waste amount was charted as 1 mL in error, correct waste amount is 0.5ml
+#20 2125 W. Wendlow: 4 West: wd hydromorph 2 mg 1 carpuject rm 414 (for 0.25ml dose), 1.5 mg waste in rx destroyer, witness Cadris RN
+#21 2127 Faruel Orwenby: correction #8 - number pulled x1 (not x2)
+#22 2141 Wendlow, W.: 4 West - lorazepam 2 mg/mL one vial out for pt 414, pt refused (late entry, happened at 2117)
+#23 2203 Wendlow, W.: return bin: Ativan x1 from #22
+#24 2208 E. Marbeck: pulled hydromorphone 2mg one carpuject from 4W for rm 433, for 0.75 mL dose
+#25 2243 Esmery Marbeck: 4W: wd Dilaudid 2 mg/mL x 1 rm 413 (giving 0.75 mL); wasted rest (0.5mg, 0.25mL), witnessed by Isandre
+#26 2250 E. Marbeck: rm 414: morphine x 1 pulled from 4W; for a 2mg (0.5mL) dose
+#27 2254 Marbeck, E.: wasted 0.5 mg/0.25 mL HM from entry 24, B Hollenby witnessed
+#28 2321 Kelmara Brockless: PACU - HM 2mg/mL x1 out for bay 1, gave 1 mg
+#29 2331 Marbeck, E.: waste from my 2250 pull: 4 mg (1 mL), witnessed by B. Hollenby
+#30 2338 Orwenby, F.: room 511: fentanyl 100 mcg vial 2 vials pulled from 5 East; for 150 mcg dose
+#31 2344 Orwenby, F.: wasting 1ml left from #30. witnessed by Cadris Varcoe RN
+#32 0006 C. Varcoe: took 1 vial midaz from PACU for bay 10. gave 1 mg (1 mL). waste 1ml wit. A. Treharne
+#33 0009 Wendlow, W.: removed x 1 Ativan 2mg 4W for rm 410 - for a 0.5 mL dose. 1mg (0.5mL) waste in rx destroyer, witness C. Varcoe
+#34 0042 K. Brockless: PACU: wd MSO4 1 carpuject bay 5 (for 4 mg dose)
+#35 0044 Esmery Marbeck: transferring three MSO4 from 4W over to 5 East
+#36 0123 U. Corrander: sent 1 fentaNYL to PACU from 5 East cab (transfer)
+#37 0126 Mabriel Zellwood: took x 2 fentaNYL from 5 East for pt 515. dose 3 mL
+#38 0131 F. Orwenby: #29 morphine: talked to pharmacy, resolved on our end
+#39 0142 Corrander, U.: PACU restock midaz +10
+#40 0154 Mabriel Zellwood: biomed called, 4 West drawer 3 sticking, still usable
+#41 0156 M. Zellwood: the pt 515 fentanyl waste - half the vial (50 mcg), w/ Cadris RN
+#42 0202 W. Wendlow: *late* 0141 - took one tab oxyCODONE from 4 West for pt 433. giving 5 mg
+#43 0220 M. Zellwood: transfer entry 35 in: morphine 4mg x3 to 5E pocket
+#44 0225 Orwenby, F.: pt 533: hydromorphone 2 mg qty 1 pulled from 5E; 0.5 mL ordered (late entry, happened at 0048)
+#45 0247 Varcoe, C.: rec'd transfer #36: 1 fent into PACU
+#46 0258 F. Orwenby: wasting 1.75 mg from #44. witness to follow
+#47 0319 Wenna Wendlow: removed 3 tabs oxy/APAP 5/325 4W for rm 403 - dose 5 mg
+#48 0319 Mabriel Zellwood: 5E: HM x3 out to 4W (transfer)
+#49 0326 Cadris Varcoe: took one vial versed from PACU for bay 1.
+#50 0326 F. Orwenby: late entry, actual time 01:46. pulled fent 100mcg/2mL x1 from 5 East for room 511, 0.5 mL ordered
+#51 0331 Bevin Hollenby: correction to #47: quantity should be 2, not 3
+#52 0334 Orwenby, F.: waste from #50: 100mcg, wit. Mabriel Zellwood
+#53 0337 C. Varcoe: took qty 1 HM from PACU for bay 13. dose 0.5ml
+#54 0342 I. Bramscott: 5 East cabinet rebooted after network blip, back up 2 min later
+#55 0346 W. Wendlow: my 0319 pull: one oxy/APAP into the return bin, sealed
+#56 0349 F. Orwenby: pulled oxyCODONE 2 tabs from 5E for room 515, dose 5mg
+#57 0356 Orwenby, F.: withdrew oxy/APAP 5-325 1 tab (5 East cab) for room 511, 5 mg ordered
+#58 0406 Varcoe, C.: line #53 waste - 0.5 mL, witness Esmery RN
+#59 0415 Faruel Orwenby: 1 unopened oxy back in pocket, from line #56
+#60 0435 Mabriel Zellwood: Late entry (0308): pt 525: morph x1 pulled from 5 East; for a 4mg dose
+#61 0459 B. Hollenby: #44 dose given was charted as 1 mg in error, correct dose given is 0.25 mg/0.125 mL
+#62 0503 Wenna Wendlow: 4W: wd morphine 4mg/1mL qty 1 rm 414 (gave 3mg)
+#63 0508 W. Wendlow: rec'd transfer #48: 3 hydromorph 2 mg into 4W
+#64 0512 Isandre Bramscott: #52 waste was charted as 2 mL in error, correct waste is 75mcg
+#65 0517 Wenna Wendlow: remainder of #62 wasted (1 mg), witness Wenna
+#66 0525 Bevin Hollenby: pharmacy restock: PACU hydromorph x8
+#67 0525 Mabriel Zellwood: took x 1 HM from 5E for rm534. giving 0.5mg
+#68 0528 Brockless, K.: took qty 2 MSO4 4mg/mL from PACU for bay 4. for 6 mg/1.5 mL dose
+#69 0542 Bevin Hollenby: amend #67: dose 2mg (1mL)
+#70 0546 Wendlow, W.: removed x2 oxy/APAP 4W for room 414 - for 10 mg dose
+#71 0547 K. Brockless: the bay 4 morph waste - 0.5 mL, w/ I. Bramscott
+#72 0552 Corrander, U.: pharmacy restock: 4W lorazepam 2mg/mL x4
+#73 0553 Marbeck, E.: removed x2 lorazepam 4 West for rm413 - for a 1mg (0.5mL) dose; wasted 1 mg, w/ Bevin Hollenby
+#74 0558 M. Zellwood: 5E - Dilaudid qty 1 out for rm525, for a 0.25mg (0.125mL) dose; wasted rest (0.875ml), witnessed by Hollenby
+#75 0609 K. Brockless: PACU: wd morphine 4 mg carpuject one carpuject bay 5 (gave 2 mg/0.5 mL); wasted half the carpuject (2 mg), Cadris RN witnessed
+#76 0611 B. Hollenby: witnessed waste for #46 (Orwenby), cosigning
+#77 0617 Marbeck, E.: pharmacy notified that 4W is low on par, will check at next run

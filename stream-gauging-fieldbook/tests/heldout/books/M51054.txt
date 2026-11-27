@@ -1,0 +1,38 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-09-10   Party: R. Tresham / T. Lind
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter OTT-58214 (spin test ok)
+Gauge 3.045 m 9:39 am
+REW 21.9 (sloping bank, dry)
+Sta 19.9: d=0.27; six-tenths 107r 46.1s
+Sta 19.3: d=0.30; six-tenths 140r 47.0s
+Sta 18.3: d=0.33; .6 207r 63.7s
+Sta 17.8: d=0.35; .6 218r 59.3s
+Sta 17.8: d=0.35; 6/10 214r 59.3s   <- scratch this, weed on cups
+Sta 17.3: d=0.36; 6/10 187r 46.9s
+Sta 16.8: d=0.37; 6/10 230r 54.6s (ang coef 0.99)
+all readings in feet from here (tag swapped)
+Sta 50.5: d=1.30; .6 250r 59.1s
+gage ht 9.97 ft @ 10:11
+Sta 47.5: d=1.40; six-tenths 301r 64.0s
+Sta 46.0: d=1.45; 0.6 231r 49.6s (ang coef 0.96)
+Sta 44.0: d=1.55; .6 191r 41.0s (coef 0.91)
+from here on meter SW-772
+Sta 42.0: d=1.60; .6 247r 60.2s
+Sta 41.0: d=1.65; 0.6 174r 41.9s (cf .99)
+Sta 40.5: d=1.65; 60% 181r 41.9s (angle coeff .99)   <- scratch this, weed on cups
+Sta 39.0: d=1.65; 0.6 180r 46.1s
+Sta 32.5: d=1.75; 6/10 276r 69.7s
+Sta 31.0: d=1.75; 0.6 163r 41.4s
+10:40 gage reads 9.96 ft
+~~Sta 28.5: d=1.70; 60% 224r 55.5s~~
+Sta 28.5: d=1.70; six-tenths 218r 55.5s
+Sta 27.0: d=1.60; 6/10 224r 61.1s
+[crossed out] Sta 27.0: d=1.60; 0.6 227r 61.1s
+Sta 24.0: d=1.50; 6/10 203r 63.5s
+Sta 22.0: d=1.30; six-tenths 121r 44.5s
+Sta 20.5: d=1.15; 0.6 143r 61.6s
+Sta 18.0: d=0.95; 60% 116r 55.1s
+Sta 14.0: d=0.50; 6/10 45r 42.8s
+water's edge left bank 12.0, nil depth
+gage ht 9.94 ft @ 11:08 am

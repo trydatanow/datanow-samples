@@ -1,0 +1,17 @@
+Expense notes - Gwenna Odrisk - trip to Vaudrelle
+
+C5674: airfare incl. 64.50 USD upgrade (mine)
+C5684: breakfast alone, reciept missing
+C5692: lunch alone, €13,82 tip on the bill
+C5676: one night at the hotel
+C5697: took D. Fenlow from Lumaris to breakfast, EUR 6.62 tip on the bill
+C5706: dinner with Quorvane, 4 of us, incl. wine EUR 67.34, tip was €71,18
+C5713: airport parking (receipt lost)
+C5715: cab to the office, no receipt
+L1: paid cash Apr 16: dinner w/ E. Tavenor and E. Lessiter, my 1/3 only, Evander paid the tip, €126.24
+L2: lunch split two ways, incl. wine 12.02 EUR, tip was EUR 8.67, €58.24, Fri
+L3: mileage Thu: 50 mi, home to airport, return drive included
+L4: re C5674: upgrade USD 129.00 (I wrote upgrade $64.50)
+L5: fix C5692: tip 9.21 EUR
+L6: Thu: dinner w/ E. Tavenor and E. Lessiter, my 1/3 only, Evander paid the tip, 126.24 EUR
+L7: ignore L6 (same as L1)

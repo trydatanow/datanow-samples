@@ -1,0 +1,50 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / 4W
+Night shift 2026-02-07 1900 to 2026-02-08 0700
+
+#1 1901 Esmery Elsworthy: CS log opened for shift
+#2 1906 A. Gorrick: 4W printer jammed, label paper replaced
+#3 1923 Halvene Bramscott: withdrew oxycodone 5mg x1 (4 West cab) for rm415, for 10mg dose
+#4 1949 Halvene Bramscott: 4 West: wd morphine one carpuject room 420 (dose 3mg)
+#5 2006 R. Fallbrook: fire drill on the floor, cabinets locked during drill
+#6 2026 Halvene Bramscott: waste from entry 4: 1mg, w/ R Fallbrook
+#7 2029 E. Elsworthy: 4 West restock LORazepam 2mg +11
+#8 2030 A. Gorrick: 6N - midaz 2mg vial one vial out for rm623, dose 2 mg (2 mL)
+#9 2115 Bramscott, H.: RPh paged about the tube station on 4 West, working again
+#10 2207 Halvene Bramscott: amend #3: number pulled 2
+#11 2223 Halvene Bramscott: LATE ENTRY for 1954: removed two tabs oxy/APAP 5/325 4W for pt 420 - gave 5 mg
+#12 2233 Bramscott, H.: 1 percocet to return bin (from #11)
+#13 2304 Halvene Bramscott: withdrew morph 4mg/mL x1 (4W cab) for room 428, dose 4 mg (1 mL)
+#14 2334 Elsworthy, E.: outdated: 1 dilaudid 2mg carpuject out of 4W back to pharmacy
+#15 2349 Rhosyn Fallbrook: rm625: Ativan x1 pulled from 6N; 1mg ordered
+#16 2357 Ulverby, Z.: removed 3 Ativan 2 mg/mL from 6 North for return to pharmacy (par change)
+#17 0002 Fallbrook, R.: wasting half the vial (1 mg) left from entry 15. witnessed by A Gorrick
+#18 0057 Bramscott, H.: 4W - morph 4mg/1mL x 1 out for rm 415, for a 2 mg/0.5 mL dose; 0.5ml waste in rx destroyer, witness Elsworthy
+#19 0101 Bramscott, H.: withdrew MSO4 2 carpujects (4 West cab) for rm415, dose 6mg, 0.5ml waste in rx destroyer, witness E Elsworthy
+#20 0109 Zorabel Ulverby: pharmacy restock: 6N lorazepam x9
+#21 0120 Fallbrook, R.: removed x1 LORazepam 6 North for pt 608 - dose 1 mL
+#22 0218 E. Elsworthy: refilled oxycodone 5mg in 4W, 5 added
+#23 0301 Bramscott, H.: 4W cabinet screen cleaned, touch calibration ok
+#24 0305 R. Fallbrook: 6 North: wd midaz 1mg/mL one vial rm 639 (2 mL ordered), 1 mg (1 mL) wasted, E. Elsworthy witnessed
+#25 0310 Ulverby, Z.: 4W: dilaudid 2 mg/1 mL x2 out to 6 North (transfer)
+#26 0348 Ulverby, Z.: pharmacy restock: 6 North versed 2 mg/2 mL x7
+#27 0401 Rhosyn Fallbrook: 6N: wd dilaudid one carpuject rm625 (for a .5mg dose) (late entry, happened at 0136)
+#28 0407 Bramscott, H.: 4W - oxy/APAP x2 out for room 420
+#29 0423 R. Fallbrook: charge RN reviewed open items on 6N with pharmacy
+#30 0427 Rhosyn Fallbrook: room 623: morph 4 mg qty 1 pulled from 6N; dose 3mg; remaining 0.25 mL wasted, witness C. Orwenby
+#31 0428 L. Orchardson: withdrew Percocet 5/325mg x1 (4 West cab) for rm412, giving 5 mg
+#32 0429 Rhosyn Fallbrook: #27 waste - 2 mg, witnessed by Esmery Elsworthy
+#33 0442 Orchardson, L.: removed one tab oxy IR 5mg 4W for pt 429 - gave 2.5mg
+#34 0448 Halvene Bramscott: 4W: wd hydromorphone x1 pt 415 (giving 0.5mg, 0.25mL), wasted 0.75 mL, cosign pending (late entry, happened at 0414)
+#35 0450 Fallbrook, R.: took one carpuject dilaudid from 6N for pt 614. dose 2 mg (1 mL)
+#36 0450 Lavisse Orchardson: #33 waste - 3.75 mg, Fallbrook witnessed
+#37 0506 Fallbrook, R.: 6N received 2 HM 2mg from 4 West, transfer entry 25
+#38 0509 H. Bramscott: pulled oxy 5mg tab 2 tabs from 4W for room 420, 10mg ordered
+#39 0511 Arvelle Gorrick: cabinet keys handed to relief RN for break, back at the cart
+#40 0519 H. Bramscott: pulled MSO4 4mg/1mL x 1 from 4 West for room 412, for a 2mg (0.5mL) dose. 0.5 mL waste in rx destroyer, witness Fallbrook RN
+#41 0521 Fallbrook, R.: witnessing waste #34 for Bramscott
+#42 0524 H. Bramscott: pulled oxy IR 5mg two tabs from 4 West for pt 420, 5 mg ordered
+#43 0548 H. Bramscott: RB x1 oxy IR, my 05:24 pull
+#44 0559 Gorrick, A.: 6 North: wd oxyCODONE 5mg tab 2 tabs rm639 (gave 10 mg)
+#45 0613 Rhosyn Fallbrook: biomed called, 4W drawer 3 sticking, still usable
+#46 0625 E. Elsworthy: #36 amount wasted was charted as 3.75 mg in error, correct amount wasted is 1/2 tab
+#47 0634 R. Fallbrook: re #24: dose charted 2mg (2mL) in error, actual 1ml

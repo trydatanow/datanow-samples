@@ -1,0 +1,18 @@
+Expense notes - Marisette Jarnot - trip to Pellbridge
+
+C5786: flights, return trip, seat upgrade $49.00 personal
+C5808: ride app back from dinner
+C5795: breakfast w/ E. Fenlow, E. Pradine and S. Tavenor, I paid all, my 1/4 only
+C5803: client lunch with Saoirse (Wrenmark)
+C5816: cab to the office
+C5788: lodging, 2 night stay, minibar £9.76 personal
+C5806: breakfast w/ K. Odrisk from Lumaris, tip was GBP 2.01
+C5820: rideshare
+C5828: airport parking
+C5832: personal, deduct from my pay
+L1: paid cash the 26th: airport train, GBP 7.10
+L2: taxi to the airport, GBP 39.43, 9/26
+L3: 26 Sep: airport parking, 89.90 USD
+L4: £19.72 cab to the office on 9/26
+L5: re L1: total GBP 8.87 (I wrote amount £7.10)
+L6: re line 4: total 39.43 GBP (I wrote amount 19.72 GBP)

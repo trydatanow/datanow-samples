@@ -1,0 +1,18 @@
+Expense notes - Saoirse Haverel - trip to Minohara
+
+C2111: flight Corriston-Minohara
+C2116: dinner w/ J. Tavenor from Ostrey Partners
+C2122: client lnch (Wrenmark), 4 guests + me
+C2149: cab to the office
+C2129: dinner alone, bar 3580 yen not claimed
+C2136: lunch w/ K. Odrisk from Tessaly, alcohol 420 yen
+C2152: train
+C2112: lodging, 2 night stay
+C2139: lunch with Varnley, 4 of us, beer 2,136 yen (not claiming)
+C2146: taxi
+C2155: ride-hail to client
+C2158: personal purchase
+L1: ride to the office, May 12, 8,270 yen
+L2: paid cash May 11: cab to the office, 6430 yen, lost the receipt
+L3: fix C2136: 0 guests
+L4: fix C2139: beer 1,780 yen

@@ -1,0 +1,48 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / ICU
+Day shift 2026-03-08 0700 to 1900
+
+#1 0702 Pimbury, E.: shift opened, CS keys received
+#2 0747 Carridge, Q.: ICU restock Sublimaze +10
+#3 0830 R. Nunwick: withdrew fentanyl x 1 (ICU cab) for bed 9, 1 mL ordered, waste half the vial (50 mcg) w/ Stanforth
+#4 0851 Treharne, L.: late entry, actual time 07:15. pulled MSO4 2 carpujects from PACU for bay 3, for 1.5 mL dose; waste 0.5 mL Nunwick witnessed
+#5 0900 Lorrin Treharne: RPh paged about the tube station on ICU, working again
+#6 0907 Rhosyn Nunwick: pulled Dilaudid qty 1 from ICU for bed 11, giving 1 mL
+#7 0918 Rhosyn Nunwick: ICU: wd midaz x1 bed 10 (gave 1mg, 1mL), 0.5mg (0.5mL) wasted after dose, w/ Rhosyn Nunwick
+#8 0922 Norbrook, L.: pharmacy restock: PACU Versed x15
+#9 0928 W. Ivarsen: pulled midaz 2mg/2mL 1 vial from PACU for bay 8, giving 1mg (1mL)
+#10 0937 Pimbury, E.: correction #7 - amount wasted 1mg (not 0.5 mg)
+#11 0949 W. Ivarsen: #9 waste - 2ml, no second RN free, cosign later
+#12 0955 Pimbury, E.: PACU cabinet screen cleaned, touch calibration ok
+#13 1002 W. Ivarsen: late entry, actual time 0810. bay 14: HM 2mg/mL qty 1 pulled from PACU; giving 0.25mg. wasted 1.75mg (0.875mL), witnesed by E. Pimbury
+#14 1047 Pimbury, E.: #11 waste amount should read 1.5mg (1.5mL) (not 2mg)
+#15 1048 Wenna Ivarsen: took x1 dilaudid from PACU for bay 6. 2mg (1mL) ordered
+#16 1051 Stanforth, U.: ICU: wd dilaudid 2 carpujects bed 11 (0.25 mL ordered), wasted 1.5 mg/0.75 mL, witness to follow
+#17 1111 Treharne, L.: PACU: wd morphine 4mg/1mL one carpuject bay 2
+#18 1115 Rhosyn Nunwick: cosign #11 waste
+#19 1153 R. Nunwick: ICU - Dilaudid 2mg one carpuject out for bed 15, for a 1mg (0.5mL) dose
+#20 1159 Rhosyn Nunwick: wasted half the carpuject (1 mg) from the bed 15 Dilaudid, Wenna Ivarsen witnessed
+#21 1212 W. Ivarsen: amend #9: dose given 0.5 mg/0.5 mL
+#22 1244 Lorrin Treharne: withdrew hydromorphone 2mg carpujet x1 (PACU cab) for bay 2, giving 0.5 mL
+#23 1251 U. Stanforth: ICU: wd fentanyl 50 mcg/mL x 1 bed 9 (75 mcg, 1.5 mL ordered)
+#24 1257 R. Nunwick: late entry, actual time 10:19. ICU - LORazepam 2mg one vial out for bed 19, for 0.5 mg/0.25 mL dose; wasted 1.5mg, U Stanforth witnessed
+#25 1314 Lavisse Norbrook: co-sign for Stanforth's waste at #16
+#26 1323 Lorrin Treharne: bay 6: fentaNYL 100mcg/2mL qty 1 pulled from PACU
+#27 1332 U. Stanforth: waste from #23: 0.5ml, w/ Lavisse Norbrook
+#28 1334 Lorrin Treharne: waste from entry 22: 2 mg, w/ Rhosyn
+#29 1349 Lorrin Treharne: PACU: wd HYDROmorphone 2mg 1 carpuject bay 8 (for a .25mg dose)
+#30 1410 L. Norbrook: charge RN reviewed open items on PACU with pharmacy
+#31 1432 Treharne, L.: #28 amount wasted should read 1mg (not 2 mg)
+#32 1439 Pimbury, E.: #16 quantity should read x1 (not x2)
+#33 1449 E. Pimbury: pharmacy restock: ICU Versed 1mg/mL x13
+#34 1504 Elvarra Pimbury: correction to #29: dose given should be 1 mL, not 0.125ml
+#35 1519 Stanforth, U.: withdrew hydromorph 2mg/mL x 1 (ICU cab) for bed 11, dose 0.25mg
+#36 1616 Lorrin Treharne: removed 2 carpujets morph PACU for bay 6 - dose 6 mg; wasted rest (2 mg/0.5 mL), wit. Nunwick
+#37 1629 Ursel Stanforth: ICU: wd dilaudid 2mg/mL x1 bed 9 (giving 2 mg, 1 mL)
+#38 1721 Stanforth, U.: pulled midazolam 2 mg/2 mL qty 1 from ICU for bed 11
+#39 1721 L. Treharne: transferring three Sublimaze 100mcg from PACU over to ICU
+#40 1732 R. Nunwick: received 3 fent from PACU (entry 39), loaded in ICU
+#41 1756 R. Nunwick: ICU - ativan 2 mg/mL x1 out for bed 11, giving 1 mg
+#42 1800 Nunwick, R.: remainder of #41 wasted (1mg), w/ Ursel Stanforth RN
+#43 1826 Ursel Stanforth: ICU - Dilaudid 2mg carpuject 1 carpuject out for bed 3, for .25mg dose, wasted rest (0.875ml), witnessed by Norbrook RPh
+#44 1831 Carridge, Q.: cabinet keys handed to relief RN for break, back at the cart
+#45 1840 Ursel Stanforth: re #35: dose charted .25mg in error, actual 2mg

@@ -1,0 +1,74 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets ICU / PACU / 5E
+Night shift 2026-02-28 1900 to 2026-03-01 0700
+
+#1 1900 Zanetto, M.: CS log opened for shift
+#2 1908 Dariel Corrander: charge RN reviewed open items on 5E with pharmacy
+#3 1943 Kirtlow, Q.: took qty 1 lorazepam 2 mg/mL from ICU for bed 13. 1 mL ordered
+#4 2000 J. Ivarsen: removed two tabs percocet 5 East for rm 533 - dose 10mg
+#5 2005 W. Mossop: pharmacy restock: PACU morphine 4mg x11
+#6 2025 Jestock, B.: pulled morphine x 1 from PACU for bay 10, giving 1 mg/0.25 mL
+#7 2029 M. Kenderdine: removed 1 tab percocet 5/325 5E for room 514 - for a 5mg dose
+#8 2040 Ivarsen, J.: withdrew morph x1 (5E cab) for room 532, 2mg ordered
+#9 2058 Q. Kirtlow: removed one vial midaz 2mg/2mL ICU for bed 17 - gave 1mg. waste 1ml witness to follow
+#10 2059 D. Corrander: withdrew Versed one vial (PACU cab) for bay 2, for 1mg (1mL) dose
+#11 2107 Ivarsen, J.: pulled morphine 4mg/1mL x1 from 5 East for pt 532, giving 0.5ml; waste half the carpuject (2 mg) witnessed by Drennick (late entry, happened at 2000)
+#12 2114 Belisande Jestock: my 2025 pull waste - 0.75 mL, w/ Q. Kirtlow
+#13 2114 D. Corrander: remainder of the 2059 pull wasted (half the vial, 1 mg), w/ M Zanetto
+#14 2117 Ivarsen, J.: waste from entry 8: 2 mg/0.5 mL, need cosign
+#15 2124 Wenna Mossop: pharmacy restock: ICU fentaNYL 100 mcg vial x9
+#16 2147 Belisande Jestock: PACU: wd fentanyl x 1 bay 14 (gave 1ml)
+#17 2151 Rovena Orchardson: *late* 2116 - ICU: wd Sublimaze qty 1 bed 1 (giving 50 mcg, 1 mL)
+#18 2158 R. Orchardson: waste from #17: half the vial (50 mcg), Q Kirtlow witnessed
+#19 2213 Q. Kirtlow: *late* 20:11 - removed qty 1 HYDROmorphone 2mg carpuject ICU for bed 17 - for 2 mg (1 mL) dose
+#20 2218 B. Jestock: waste from entry 16: 50 mcg, witnessed by Q. Kirtlow
+#21 2243 Jessaly Ivarsen: cabinet keys handed to relief RN for break, back at the cart
+#22 2248 Ivarsen, J.: rm 532: fentanyl 100mcg/2mL qty 1 pulled from 5E; gave 75 mcg (1.5 mL). remaining 25 mcg (0.5 mL) wasted, no witness available, will get cosign
+#23 2251 Orchardson, R.: pulled LORazepam 2mg x1 from ICU for bed 20
+#24 2251 Jessaly Ivarsen: 5E: wd Dilaudid 1 carpuject pt 509 (for 1mg dose)
+#25 2305 Ivarsen, J.: wasting 0.5ml left from the rm509 hydromorphone. witness to follow
+#26 2332 W. Mossop: refilled Dilaudid 2 mg in ICU, 7 added
+#27 2342 Kenderdine, M.: witnessing waste #14 for Jessaly Ivarsen
+#28 0000 Quorra Kirtlow: pulled MSO4 x 1 from ICU for bed 5, gave 4 mg
+#29 0028 A. Drennick: took one vial Sublimaze from 5E for rm 509. 50 mcg ordered
+#30 0045 W. Mossop: transfer 4 hydromorphone 2 mg/mL ICU to 5E
+#31 0051 Drennick, A.: waste from #29: 50mcg, witness Q. Kirtlow
+#32 0114 Rovena Orchardson: removed one vial LORazepam 2mg ICU for bed 20 - for a 1mg (0.5mL) dose
+#33 0114 D. Corrander: took one carpuject MSO4 4 mg carpuject from PACU for bay 10. for a 1mg (0.25mL) dose
+#34 0115 Orchardson, R.: withdrew midazolam 2mg/2mL qty 1 (ICU cab) for bed 20, giving 1 mg (1 mL) (late entry, happened at 23:11)
+#35 0119 Orchardson, R.: remainder of #34 wasted (1 mg), w/ Quorra Kirtlow
+#36 0135 B. Jestock: PACU: wd morphine 4mg/mL qty 1 bay 4 (giving 1mg, 0.25mL). waste 3 mg w/ M Zanetto
+#37 0140 D. Corrander: pulled Sublimaze qty 1 from PACU for bay 10, for 50 mcg (1 mL) dose, remaining half the vial (50 mcg) wasted, B. Jestock RN witnessed
+#38 0158 R. Orchardson: waste from my 0114 pull: 1 mg, wit. B Jestock
+#39 0200 Mabriel Zanetto: 5E restock oxy IR 5mg +11
+#40 0201 Quorra Kirtlow: bed 13: Sublimaze 100mcg 1 vial pulled from ICU; for a 75mcg dose
+#41 0203 A. Drennick: rec'd transfer #30: 4 HM into 5E
+#42 0229 Q. Kirtlow: wasted 25mcg fentanyl from my 0201 pull, wit. M Zanetto
+#43 0229 Zanetto, M.: #33 dose given should read 1ml (not 1mg)
+#44 0244 Jessaly Ivarsen: biomed called, PACU drawer 3 sticking, still usable
+#45 0247 Mossop, W.: lot recall: 3 morphine out of PACU back to pharmacy
+#46 0317 Jestock, B.: PACU - MSO4 4mg/1mL qty 1 out for bay 14, 2 mg ordered
+#47 0325 Wenna Mossop: refilled midazolam 2mg vial in PACU, 12 added
+#48 0327 Jestock, B.: withdrew morphine one carpuject (PACU cab) for bay 14, 1 mg/0.25 mL ordered; waste 0.75ml witnessed by M. Zanetto
+#49 0342 Belisande Jestock: waste from my 0317 pull: 0.25 mL, wit. Zanetto
+#50 0346 D. Corrander: PACU - versed one vial out for bay 4, giving 2 mg (2 mL)
+#51 0410 Belisande Jestock: correction #46 - dose 3 mg/0.75 mL (not 0.5 mL)
+#52 0414 Ivarsen, J.: 5E cabinet rebooted after network blip, back up 2 min later
+#53 0431 Quorra Kirtlow: Late entry (0225): took one vial LORazepam 2 mg/mL from ICU for bed 5. giving 1mg
+#54 0446 R. Orchardson: withdrew dilaudid 2 mg qty 2 (ICU cab) for bed 13, held, pt refused
+#55 0500 Kirtlow, Q.: waste from line #53: 0.5ml, Zanetto witnessed
+#56 0507 R. Orchardson: pulled fent x2 from ICU for bed 13, for a 3ml dose
+#57 0514 Orchardson, R.: #56 waste - 1 mL, witnessed by Zanetto RPh
+#58 0516 Ambrel Drennick: removed 1 carpuject dilaudid 5E for room 502 - giving 1mg (0.5mL)
+#59 0526 Rovena Orchardson: return bin: hydromorph x1 from the 0446 pull
+#60 0529 Q. Kirtlow: bed 13: hydromorph 2 mg/1 mL x 1 pulled from ICU; held, pt refused
+#61 0532 Jestock, B.: pulled hydromorphone qty 1 from PACU for bay 14, for a 0.25mg (0.125mL) dose
+#62 0545 D. Corrander: bay 2: midazolam 2mg/2mL qty 1 pulled from PACU; 2mg (2mL) ordered
+#63 0549 Q. Kirtlow: put 1 Dilaudid back in the pocket unopened - line #60
+#64 0551 R. Orchardson: withdrew fentaNYL 100 mcg/2 mL one vial (ICU cab) for bed 12, gave 25 mcg (0.5 mL)
+#65 0553 A. Drennick: pharmacy notified that PACU is low on par, will check at next run
+#66 0605 A. Drennick: the rm502 hydromorphone waste - 0.5ml, cosign pending
+#67 0607 R. Orchardson: entry 64 waste - 75 mcg, Q Kirtlow witnessed
+#68 0611 Q. Kirtlow: unit huddle, nothing for the log
+#69 0612 Belisande Jestock: remainder of my 0532 hydromorph wasted (0.875ml), Dariel witnessed
+#70 0616 Orchardson, R.: re #54: qty charted x2 in error, actual x1
+#71 0633 Q. Kirtlow: cosign #66 waste

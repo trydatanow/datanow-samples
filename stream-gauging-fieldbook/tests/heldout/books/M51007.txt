@@ -1,0 +1,69 @@
+Q-meas HS-309 -- Upper Halvery R at Ferrisford
+Date 2026-06-09   Party: M. Pevensley
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter OTT-58214 (spin test ok)
+GH 3.022 m at 07:13
+LEW @ 4.6 depth 0
+Vert at 5.3, depth 0.21
+    6/10  84 rev  51.9 sec
+Vert at 6.3, depth 0.40
+    60%  140 rev  53.1 sec
+gage ht 3.024 m @ 7:22 am
+Vert at 7.1, depth 0.45
+    6/10  194 rev  58.5 sec
+Vert at 8.3, depth 0.59
+    60%  232 rev  51.4 sec
+(disregard) Sta 8.3: d=0.59; 6/10 239r 51.4s
+Vert at 9.4, depth 0.68
+    six-tenths  241 rev  43.7 sec
+Vert at 10.2, depth 0.73
+    .6  239 rev  40.4 sec
+    angle 8 deg
+Vert at 11.2, depth 0.76
+    2/10  274 rev  42.4 sec
+    0.6  360 rev  57.4 sec
+    80%  299 rev  56.7 sec
+Sta 12.1: d=0.78; .2 429r 63.9s; 0.8 335r 59.3s   <- scratch this, weed on cups
+Vert at 12.1, depth 0.78
+    .2  433 rev  63.9 sec
+    .8  328 rev  59.3 sec
+Vert at 12.7, depth 0.77
+    .2  325 rev  43.8 sec
+    .8  376 rev  66.5 sec
+Vert at 13.6, depth 0.76
+    two-tenths  318 rev  44.6 sec
+    six-tenths  433 rev  65.4 sec
+    0.8  350 rev  61.1 sec
+Vert at 15.1, depth 0.71
+    60%  393 rev  62.5 sec
+Vert at 16.9, depth 0.64
+    6/10  270 rev  41.7 sec
+~~Sta 17.5: d=0.61; 0.6 387r 61.4s (10° to normal)~~
+Vert at 17.5, depth 0.61
+    six-tenths  381 rev  61.4 sec
+    10 deg off normal
+Vert at 18.2, depth 0.59
+    .6  294 rev  48.2 sec
+Vert at 19.4, depth 0.60
+    six-tenths  284 rev  49.4 sec
+Meter changed to s/n SW-772
+Vert at 20.3, depth 0.53
+    60%  183 rev  42.1 sec
+    20 deg off normal
+(disregard) Sta 20.3: d=0.53; 60% 191r 42.1s (20 deg off normal)
+Vert at 20.8, depth 0.41
+    6/10  255 rev  63.8 sec
+Vert at 21.7, depth 0.49
+    6/10  178 rev  46.8 sec
+    cf .98
+Vert at 23.2, depth 0.43
+    .6  128 rev  41.6 sec
+    15° to normal
+~~Sta 23.3: d=0.43; six-tenths 126r 41.6s (15 deg off normal)~~
+Vert at 25.0, depth 0.28
+    .6  75 rev  40.6 sec
+water's edge right bank 26.2, nil depth
+NB depth @ 6.3 misread, s/b 0.35
+NB depth @ 19.4 misread, s/b 0.55
+20.8 depth should have been 0.51
+GH 3.036 m at 08:22

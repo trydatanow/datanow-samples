@@ -1,0 +1,38 @@
+Q-meas HS-204 -- Corvin Ck at Haddow Br
+Date 2026-09-09   Party: M. Pevensley
+Method: wading, tag line; stations from IP on left bank; units metres
+current meter 4410 (spin test ok)
+09:41 gage reads 1.746 m
+right abutment face 38.0, d 0.04
+36.9 / 0.24 / 25 in 57.2 @ six-tenths
+gage ht 1.743 m @ 09:52
+34.3 / 0.43 / 66 in 68.4 @ 60%
+31.9 / 0.52 / 89 in 65.8 @ .6
+30.6 / 0.55 / 77 in 53.2 @ six-tenths
+29.1 / 0.58 / 78 in 51.8 @ 60% / angle 25 deg
+29.0 / 0.58 / 83 in 51.8 @ 0.6 / 25 deg off normal   <- scratch this, weed on cups
+27.1 / 0.63 / 89 in 49.0 @ 0.6
+26.2 / 0.65 / 90 in 47.3 @ 6/10 / cos .94
+24.5 / 0.69 / 89 in 47.1 @ 0.6
+22.3 / 0.75 / 95 in 42.9 @ .2, 67 in 44.6 @ 8/10
+(disregard) 22.3 / 0.75 / 98 in 42.9 @ two-tenths, 66 in 44.6 @ 0.8
+all readings in feet from here (tag swapped)
+70.0 / 2.55 / 154 in 66.5 @ 0.2, 147 in 69.9 @ .6, 88 in 52.2 @ .8 / angle coeff .99
+~~70.0 / 2.55 / 147 in 66.5 @ 20%, 141 in 69.9 @ .6, 83 in 52.2 @ 0.8 / cos .99~~
+Gauge 5.69 ft 10:24 am
+62.5 / 2.75 / 96 in 40.2 @ .2, 111 in 65.1 @ 8/10 / angle coeff .91
+56.5 / 2.80 / 89 in 41.9 @ two-tenths, 65 in 42.4 @ 80% / 15° to normal
+53.0 / 2.80 / 125 in 57.1 @ 20%, 107 in 66.5 @ 80%
+[crossed out] 52.5 / 2.80 / 132 in 57.1 @ 0.2, 113 in 66.5 @ 0.8
+48.5 / 2.70 / 84 in 44.0 @ two-tenths, 108 in 59.8 @ 6/10, 100 in 65.9 @ 8/10
+43.5 / 2.55 / 110 in 60.6 @ two-tenths, 70 in 50.7 @ 0.8 / angle 12 deg
+38.5 / 2.30 / 73 in 48.8 @ 0.6 / angle coeff .96
+VOID 32.5 / 1.85 / 54 in 55.4 @ six-tenths
+32.5 / 1.85 / 61 in 55.4 @ .6
+29.0 / 1.55 / 48 in 50.2 @ six-tenths / coef 0.94
+Gauge 5.67 ft 10:53
+26.0 / 1.30 / 46 in 55.5 @ 60%
+GH 5.67 ft at 10:55 am
+23.0 / 0.95 / 30 in 50.3 @ 60%
+LEW 17.5, d 0.00
+gage ht 5.66 ft @ 11:05 am

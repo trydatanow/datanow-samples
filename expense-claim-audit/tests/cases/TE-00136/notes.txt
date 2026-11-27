@@ -1,0 +1,21 @@
+Expense notes - Bettany Kovane - trip to Takaseno
+
+C1552: air ticket, seat upgrade USD 154.80 personal
+C1566: breakfast split four ways
+C1568: client dinner (Ostrey Partners), 3 guests + me
+C1576: lunch alone, beer ¥770 (not claiming), tip was 220 JPY
+C1558: lodging, 2 night stay + minibar ¥2,820 (personal)
+C1585: solo lunch
+C1592: airport parking, no receipt
+L1: JPY 42,720 dinner, split evenly with T. Castane, E. Ruskell and Z. Ivesdon, Teobrand paid the tip on Mon
+L2: paid cash Tuesday: ride-hail to client, JPY 5560
+L3: paid cash Sunday: dinner w/ 4 from Brindlewick, ¥33,770, forgot receipt
+L4: paid cash Sun: taxi airport to hotel, 8570 JPY, no receipt
+L5: ride to the airport, the 19th, USD 68.82, forgot receipt
+L6: lunch, just me, 10870 JPY, Tuesday
+L7: C1552 should say upgrade 129 USD, not upgrade 154.80 USD
+L8: fix C1576: tip 440 JPY
+L9: re L1: date the 21st (I wrote date Monday)
+L10: correction to line 3: 3 guests, not 4 guests
+L11: solo lunch, JPY 10870, 21 Jul
+L12: please remove line 11, entered twice

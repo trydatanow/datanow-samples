@@ -1,0 +1,17 @@
+Expense notes - Teobrand Dravant - trip to Vaudrelle
+
+C6386: flight Corriston-Vaudrelle, seat upgrade 59 USD personal
+C6398: lunch, tip 15.50 EUR
+C6403: breakfast w/ 3 from Teldrin Systems
+C6411: lunch, split w/ B. Nuvell, my share 1/2, alcohol 11.60 EUR, forgot receipt
+C6395: hotel, 3 nights + minibar 47.66 EUR + room service €15.62 (both personal)
+C6420: cab to the office (receipt lost)
+L1: EUR 113.28 lnch with Brindlewick, 4 of us on Nov 28
+L2: 48.54 EUR taxi back to hotel on the 27th
+L3: USD 97.87 parking at the airport while away on Sunday
+L4: 36.98€ rail ticket on Nov 26, no receipt
+L5: 26 Nov: ride app back from dinner, 19.30 EUR, forgot receipt
+L6: own car to the airport on Thursday, 36miles both ways
+L7: correction to L1: date Sun, not date Saturday
+L8: ride app back from dinner, 19.30€, 11/26, forgot receipt
+L9: please remove line 8, entered twice

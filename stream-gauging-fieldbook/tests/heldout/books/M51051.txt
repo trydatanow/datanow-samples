@@ -1,0 +1,96 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-08-28   Party: R. Tresham / T. Lind
+Method: wading, tag line; stations from IP on left bank; units feet
+Meter s/n 21447
+Gauge 1.93 ft 07:28
+LEW @ 2.5 depth 0
+Vert at 5.0, depth 1.00
+    6/10  10 rev  42.8 sec
+Vert at 6.0, depth 1.25
+    0.6  15 rev  46.5 sec
+Vert at 7.0, depth 1.45
+    0.6  18 rev  51.8 sec
+Vert at 8.5, depth 1.75
+    .6  24 rev  59.1 sec
+    ang 8°
+Vert at 9.5, depth 1.95
+    0.6  23 rev  48.3 sec
+Vert at 13.5, depth 2.35
+    .2  36 rev  47.4 sec
+    .8  28 rev  54.6 sec
+Vert at 16.0, depth 3.10
+    .2  40 rev  50.5 sec
+    eight-tenths  41 rev  68.3 sec
+Vert at 17.5, depth 3.05
+    .2  46 rev  57.1 sec
+    8/10  30 rev  45.3 sec
+Vert at 19.5, depth 3.15
+    .2  38 rev  42.8 sec
+    80%  48 rev  68.1 sec
+Vert at 21.0, depth 3.25
+    two-tenths  49 rev  54.3 sec
+    eight-tenths  36 rev  52.1 sec
+Sta 21.5: d=3.25; two-tenths 48r 54.3s; eight-tenths 27r 52.1s   <- scratch this, weed on cups
+Vert at 23.0, depth 3.30
+    two-tenths  47 rev  47.6 sec
+    .8  30 rev  44.0 sec
+    8 deg off normal
+Vert at 25.0, depth 3.30
+    0.2  57 rev  61.0 sec
+    eight-tenths  39 rev  51.4 sec
+Vert at 27.0, depth 3.25
+    0.2  66 rev  62.3 sec
+    .8  34 rev  44.7 sec
+Vert at 28.5, depth 3.15
+    0.2  66 rev  62.9 sec
+    0.8  34 rev  46.6 sec
+Sta 29.0: d=3.15; 0.2 70r 62.9s; 8/10 29r 46.6s   <- scratch this, weed on cups
+Vert at 30.0, depth 3.10
+    20%  68 rev  65.4 sec
+    eight-tenths  41 rev  57.1 sec
+Vert at 34.0, depth 2.85
+    .2  50 rev  50.8 sec
+    .8  37 rev  52.6 sec
+Vert at 36.0, depth 2.75
+    2/10  42 rev  41.0 sec
+    0.8  43 rev  57.8 sec
+Vert at 39.0, depth 2.55
+    two-tenths  61 rev  62.3 sec
+    .8  35 rev  50.5 sec
+Sta 39.5: d=2.55; two-tenths 56r 62.3s; .8 44r 50.5s   <- scratch this, weed on cups
+Vert at 41.5, depth 2.40
+    6/10  41 rev  46.0 sec
+    angle 12 deg
+VOID Sta 45.0: d=2.30; six-tenths 48r 53.2s
+Vert at 45.0, depth 2.05
+    six-tenths  39 rev  53.2 sec
+Vert at 47.5, depth 2.15
+    six-tenths  27 rev  40.7 sec
+Vert at 48.5, depth 2.10
+    .6  38 rev  60.8 sec
+    angle coeff .99
+Gauge 2.02 ft 8:44 am
+Vert at 52.0, depth 1.90
+    6/10  23 rev  40.5 sec
+    25 deg off normal
+Vert at 54.0, depth 1.80
+    6/10  31 rev  60.9 sec
+Vert at 55.5, depth 1.65
+    .6  17 rev  40.5 sec
+Vert at 57.5, depth 1.40
+    60%  15 rev  40.7 sec
+Vert at 59.5, depth 1.05
+    60%  25 rev  46.7 sec
+Sta 59.5: d=1.05; .6 14r 43.6s   <- scratch this, weed on cups
+water's edge right bank 62.0, nil depth
+13.5 depth should have been 2.60
+16.0 depth should have been 2.85
+Redo 41.5:
+Vert at 41.5, depth 2.40
+    6/10  36 rev  42.9 sec
+    12° to normal
+Correction: depth at 45.0 = 2.30
+went back to 59.5 (meter fouled first time):
+Vert at 59.5, depth 1.05
+    .6  10 rev  43.6 sec
+gage ht 2.05 ft @ 09:05

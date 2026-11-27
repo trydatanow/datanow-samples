@@ -1,0 +1,19 @@
+Expense notes - Corisande Jarnot - trip to Tamberlin
+
+C6039: personal, deduct from my pay
+C5999: solo dinner
+C6008: dinner, split w/ M. Jarnot and E. Tolland, my share 1/3, beer $27.99 (not claiming), Marisette paid the tip
+C6017: lunch, split w/ K. Zorrin and M. Quarlow, my share 1/3, tip 10.78 USD
+C6031: taxi back to hotel
+C6022: client breakfast with Saoirse (Tessaly)
+C6025: dinner w/ 3 from Quorvane, $25.86 tip on the bill
+C6036: ride app back from dinner
+C5995: lodging, 4 night stay + minibar USD 25.28 + room service $21.61 (both personal)
+C6029: took D. Fenlow from Wrenmark to breakfast
+L1: cab to the office, 28.37 USD, the 4th
+L2: lunch w/ Saoirse from Teldrin Systems, tip $12.92, 68.41 USD, Feb 1 (receipt lost)
+L3: 2 Feb: ride app back from dinner, $35.43 (receipt lost)
+L4: drove to Tamberlin and back, own car, 573 mi, left 2/1
+L5: re C6017: tip 13.47 USD (I wrote tip 10.78 USD)
+L6: correction to C6022: 0 guests, not 1 guest
+L7: correction to C6025: 4 guests, not 3 guests

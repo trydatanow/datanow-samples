@@ -1,0 +1,8 @@
+code,description,count_unit,strength_per_unit,strength_unit,volume_ml_per_unit,also_written_as
+HYD2,"HYDROmorphone 2 mg/mL, 1 mL carpuject",carpuject,2,mg,1,hydromorphone; HYDROmorphone; Dilaudid; dilaudid; hydromorph; HM
+MOR4,"morphine 4 mg/mL, 1 mL carpuject",carpuject,4,mg,1,morphine; morph; MSO4
+FEN100,"fentaNYL 50 mcg/mL, 2 mL vial",vial,100,mcg,2,fentanyl; fentaNYL; fent; Sublimaze
+MID2,"midazolam 1 mg/mL, 2 mL vial",vial,2,mg,2,midazolam; midaz; Versed; versed
+LOR2,"LORazepam 2 mg/mL, 1 mL vial",vial,2,mg,1,lorazepam; LORazepam; Ativan; ativan
+OXY5,oxyCODONE IR 5 mg tablet,tablet,5,mg,,oxycodone; oxyCODONE; oxy IR; oxy; Roxicodone
+OXA5,oxyCODONE-acetaminophen 5-325 mg tablet,tablet,5,mg,,oxycodone-APAP; oxycodone/APAP; oxy/APAP; Percocet; percocet; perc

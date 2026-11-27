@@ -1,0 +1,16 @@
+Expense notes - Saoirse Lessiter - trip to Pellbridge
+
+C1793: airfare
+C1797: dinner alone, beer 14.96 GBP (not claiming), incl. 5.46 GBP tip
+C1802: solo lunch
+C1809: breakfast alone, tip GBP 2.09
+C1816: dinner, split w/ G. Ruskell, my share 1/2, tip was 10.24 GBP
+C1828: rideshare
+C1829: rideshare
+C1819: lunch w/ M. Jarnot and B. Ivesdon, I paid all, my 1/3 only, beer £4.13 (not claiming)
+C1794: 3 nights
+C1823: lunch, split w/ E. Dravant, my share 1/2, tip was £7.20
+C1836: personal purchase
+L1: Sun: rail ticket, £24.50, receipt missing
+L2: Friday: taxi, £9.33
+L3: correction to line 1: total £30.63, not total 24.50 GBP

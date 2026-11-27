@@ -1,0 +1,75 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / 5E / ICU
+Day shift 2026-06-01 0700 to 1900
+
+#1 0704 Treharne, G.: CS log opened for shift
+#2 0707 C. Quarmby: removed x 1 morph 4mg/mL 6 North for pt 628 - 1 mg ordered; waste 3mg Varcoe CPhT witnessed
+#3 0712 Quarmby, C.: withdrew oxy IR x1 (6 North cab) for rm 609, giving 5 mg
+#4 0756 Bramscott, S.: removed one carpuject MSO4 4mg ICU for bed 14 - gave 4 mg (1 mL)
+#5 0806 Caddowen Quarmby: 6 North - MSO4 x 1 out for room 639, for 2mg dose, 2 mg/0.5 mL wasted, witnessed by Halvene
+#6 0807 S. Bramscott: took 1 carpuject morphine 4mg/mL from ICU for bed 1. gave 0.5ml
+#7 0821 Bramscott, S.: wasting half the carpuject (2 mg) left from line #6. witnessed by K Drennick RN
+#8 0830 Belisande Felsham: 6 North: wd Ativan one vial room 636 (dose 0.5 mL)
+#9 0831 C. Quarmby: #2 waste witness was charted as F. Varcoe in error, correct waste witness is Davena Ivarsen
+#10 0833 Chelwyn, U.: rm 526: fentanyl 100mcg one vial pulled from 5E
+#11 0842 C. Quarmby: fire drill on the floor, cabinets locked during drill
+#12 0931 C. Quarmby: 6 North: wd morph 4 mg x2 rm608 (gave 6mg, 1.5mL)
+#13 0941 Caddowen Quarmby: wasted 0.5ml morphine from the 0931 pull, witnessed by Halvene Kirtlow
+#14 0958 K. Drennick: removed 1 vial midaz 1mg/mL ICU for bed 3 - 2ml ordered
+#15 1008 Felsham, B.: RPh paged about the tube station on 6N, working again
+#16 1022 S. Bramscott: ICU: wd versed 2mg/2mL 1 vial bed 19
+#17 1032 Felsham, B.: 6N - dilaudid one carpuject out for rm 636, for 0.25 mg/0.125 mL dose
+#18 1045 H. Kirtlow: took 2 tabs percocet 5/325mg from 5 East for pt 508. for 5 mg dose
+#19 1105 S. Bramscott: took one vial lorazepam 2 mg/mL from ICU for bed 20. pt refused dose
+#20 1112 Felsham, B.: the room 636 Dilaudid waste - 1.5mg, wit. G Treharne RPh
+#21 1115 Saffrel Bramscott: dropped 1 unopened lorazepam in return bin - #19
+#22 1121 B. Felsham: correction #17 - dose given 0.5mg (0.25mL) (not 0.25mg, 0.125mL)
+#23 1123 Bramscott, S.: ICU cabinet screen cleaned, touch calibration ok
+#24 1126 Kirtlow, H.: return to stock one tab perc (line #18)
+#25 1136 Ursel Chelwyn: withdrew hydromorphone 2 mg one carpuject (5E cab) for rm 520, gave 0.25 mg, 1.75mg waste in rx destroyer, wit. Gavrel RPh
+#26 1208 F. Varcoe: pharmacy restock: 6 North midaz 2mg/2mL x6
+#27 1211 Caddowen Quarmby: removed x 1 morph 4 mg 6 North for pt 636 - gave 0.25 mL. wasted rest (3 mg/0.75 mL), B Felsham witnessed
+#28 1213 U. Chelwyn: 5E: wd MSO4 4mg/1mL x 1 rm 520
+#29 1222 H. Kirtlow: took qty 1 fentanyl 100 mcg vial from 5E for rm520. gave 0.5 mL; remaining 1.5ml wasted, wit. Caddowen
+#30 1239 C. Quarmby: *late* 1200 - 6 North - oxycodone 5mg tab 1 tab out for rm639, gave 5mg
+#31 1244 Caddowen Quarmby: 6 North: wd morphine x 1 rm 636 (giving 4mg)
+#32 1302 Kirtlow, H.: Late entry (1228): took one carpuject morphine from 5 East for room 526. for a 2 mg dose
+#33 1303 Quarmby, C.: wasting 0.25 mL from #31. H. Kirtlow RN witnessed
+#34 1307 Farrion Varcoe: pharmacy restock: 5E Roxicodone x7
+#35 1314 Quarmby, C.: pt 636: morph x 1 pulled from 6N; 4mg ordered
+#36 1317 S. Bramscott: LATE ENTRY for 1201: pulled HM one carpuject from ICU for bed 18, gave 1mg, 0.5 mL waste in rx destroyer, need cosign
+#37 1321 Treharne, G.: void #35 - duplicate of #31
+#38 1327 S. Bramscott: bed 18: Sublimaze 100mcg 1 vial pulled from ICU; gave 50 mcg; 50 mcg wasted, G. Treharne RPh witnessed
+#39 1332 Kirtlow, H.: waste from #32: 0.5 mL, witness Ursel Chelwyn RN
+#40 1349 H. Kirtlow: removed x 1 HYDROmorphone 2mg carpuject 5E for pt 505 - giving 2mg
+#41 1416 Treharne, G.: witnessing waste #36 for S Bramscott
+#42 1422 Belisande Felsham: 6 North - lorazepam 1 vial out for rm 602, gave 1 mg
+#43 1449 Felsham, B.: wasting half the vial (1 mg) left from the room 602 ativan. Kirtlow witnessed
+#44 1453 K. Drennick: pulled fentanyl two vials from ICU for bed 14, gave 150 mcg
+#45 1501 Drennick, K.: waste from #44: 50 mcg (1 mL), S Bramscott witnessed
+#46 1504 Drennick, K.: withdrew Sublimaze 100mcg one vial (ICU cab) for bed 3, giving 50 mcg, half the vial (50 mcg) wasted, witness to follow
+#47 1506 H. Kirtlow: removed x1 Sublimaze 5 East for rm 526 - 1 mL ordered; half the vial (50 mcg) wasted, wit. Ursel Chelwyn
+#48 1540 Belisande Felsham: removed x2 morphine 4 mg 6N for rm636 - dose 6mg (1.5mL); waste half the carpuject (2 mg) witness C. Quarmby
+#49 1554 Chelwyn, U.: 5 East: wd morph 4 mg carpuject 2 carpujects rm508 (giving 6 mg)
+#50 1555 Kelmara Drennick: transferring two ativan 2 mg/mL from ICU over to 6N
+#51 1601 Caddowen Quarmby: correction to #31: dose should be 3mg (0.75mL), not 4 mg (1 mL)
+#52 1602 G. Treharne: witnessed waste for #46 (Kelmara), cosigning
+#53 1614 H. Kirtlow: pulled morph 4mg/mL x 1 from 5E for room 528, pt refused
+#54 1619 H. Kirtlow: removed x 1 fentaNYL 50 mcg/mL 5E for room 528 - for a 0.5ml dose; half the vial (50 mcg) waste in rx destroyer, Davena witnessed
+#55 1625 Kirtlow, H.: RTS x1 morph from the rm528 morph
+#56 1640 Ursel Chelwyn: #49 waste - 0.5ml, cosign pending
+#57 1650 Quarmby, C.: 6N received 2 LORazepam 2mg from ICU, transfer entry 50
+#58 1652 K. Drennick: LATE ENTRY for 1450: withdrew morphine 4 mg one carpuject (ICU cab) for bed 18, 3 mg/0.75 mL ordered
+#59 1705 B. Felsham: transferring one midaz 2mg/2mL from 6N over to ICU
+#60 1708 Belisande Felsham: withdrew Ativan x 1 (6N cab) for rm608
+#61 1714 Davena Ivarsen: amend #54: dose given 50 mcg
+#62 1722 F. Varcoe: loaded 5 ativan 2mg/mL into ICU
+#63 1735 Kelmara Drennick: #58 waste - 1mg, w/ D Ivarsen
+#64 1808 C. Quarmby: took x2 MSO4 4mg/1mL from 6N for room 628. 6 mg ordered; wasted 2mg, witnessed by Halvene Kirtlow
+#65 1815 Halvene Kirtlow: took qty 1 morphine 4mg from 5E for rm520. for a 0.5 mL dose
+#66 1817 H. Kirtlow: wasting 1ml from my 18:15 morphine. witnessed by D Ivarsen RPh
+#67 1821 Bramscott, S.: ICU received 1 midazolam from 6N, transfer #59
+#68 1822 Chelwyn, U.: removed x1 fentanyl 100 mcg/2 mL 5E for rm 514 - giving 50 mcg (1 mL)
+#69 1828 Kelmara Drennick: ICU: wd fentaNYL 50 mcg/mL x 1 bed 2 (gave 100mcg)
+#70 1837 Saffrel Bramscott: bed 18: midazolam x 1 pulled from ICU; gave 1 mg (1 mL); half the vial (1 mg) wasted, no second RN free, cosign later
+#71 1838 H. Kirtlow: #66 waste was charted as 4 mg in error, correct waste is 2mg
+#72 1856 K. Drennick: bed 2: fent 100 mcg vial qty 1 pulled from ICU; giving 100mcg

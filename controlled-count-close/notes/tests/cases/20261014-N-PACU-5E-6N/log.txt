@@ -1,0 +1,73 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets PACU / 5E / 6N
+Night shift 2026-10-14 1900 to 2026-10-15 0700
+
+#1 1904 Carridge, A.: shift opened, CS keys received
+#2 1908 M. Underhay: took x 1 fent 100 mcg vial from PACU for bay 6. for a 0.5ml dose; waste 75 mcg Nolwen Kirtlow witnessed
+#3 1927 O. Dunsevick: withdrew Sublimaze 100 mcg vial 1 vial (PACU cab) for bay 6, for a 1ml dose
+#4 1938 M. Underhay: PACU - fentanyl 100 mcg vial x2 out for bay 9, pt refused dose
+#5 1943 Underhay, M.: returned 2 fent to stock, unopened, from line #4
+#6 1951 Oderin Dunsevick: PACU: wd Versed qty 1 bay 1 (1mg, 1mL ordered), wasted rest (1ml), A. Carridge RPh witnessed
+#7 1952 Nunwick, M.: loaded 9 Ativan 2mg vial into 6N
+#8 2008 Oderin Dunsevick: wasting 1 mL left from entry 3. witnessed by Kirtlow RN
+#9 2021 M. Underhay: PACU: morph 4mg/1mL x4 out to 6N (transfer)
+#10 2028 Oderin Dunsevick: pulled Sublimaze 100 mcg/2 mL qty 1 from PACU for bay 6, for 2ml dose
+#11 2107 O. Dunsevick: wasting half the vial (50 mcg) from #10. N Kirtlow witnesed
+#12 2114 Oderin Dunsevick: 5 East cabinet rebooted after network blip, back up 2 min later
+#13 2116 Stanforth, L.: withdrew lorazepam 2mg vial one vial (6N cab) for room 623, gave 1 mg
+#14 2125 Lavisse Stanforth: wasted 0.5ml from my 2116 ativan, no witness available, will get cosign
+#15 2142 Oderin Dunsevick: pulled versed 2mg vial qty 1 from PACU for bay 8, for 0.5ml dose, remaining 1.5ml wasted, witness M. Underhay RN
+#16 2146 Nunwick, M.: pharmacy restock: PACU morphine 4mg/1mL x12
+#17 2151 L. Stanforth: rec'd transfer entry 9: 4 morph 4mg into 6N
+#18 2225 O. Dunsevick: re #10: dose given charted 100 mcg in error, actual 50 mcg (1 mL)
+#19 2258 E. Gorrick: 5E: wd fent 2 vials room 536 (for 150mcg dose). wasted 1ml, wit. A Carridge
+#20 2302 Oderin Dunsevick: withdrew midazolam 2 mg/2 mL 1 vial (PACU cab) for bay 10, gave 0.5 mL (late entry, happened at 22:41)
+#21 2321 Elvarra Gorrick: late entry, actual time 2222. pulled percocet one tab from 5E for pt 538, dose 5 mg
+#22 2325 Oderin Dunsevick: removed x 1 midaz PACU for bay 10 - dose .5mg
+#23 2328 Morvenna Underhay: late cosign - I witnessed the waste at #14
+#24 2332 Carridge, A.: #22 entered in error (dup of #20), disregard
+#25 2332 Gorrick, E.: pulled hydromorphone 2 carpujects from 5 East for room 520, giving 0.5ml, wasted half the carpuject (1 mg), witnessed by Nolwen Kirtlow
+#26 2353 N. Kirtlow: 5 East - fentaNYL 100mcg qty 1 out for room 523, gave 75 mcg (1.5 mL)
+#27 0016 Nunwick, M.: refilled midazolam 2mg/2mL in 6N, 6 added
+#28 0017 Stanforth, L.: withdrew oxy IR 5mg x2 (6N cab) for pt 617, for a 5mg dose. wasted rest (5 mg), Davena RN witnessed
+#29 0019 D. Grenhalt: 6N - midaz one vial out for pt 600, giving 1 mg (1 mL). half the vial (1 mg) waste in rx destroyer, wit. Lavisse
+#30 0041 N. Kirtlow: waste from #26: 25mcg, w/ Ambrel Carridge
+#31 0043 Mabriel Nunwick: returned 2 perc to pharmacy from 5 East, par change
+#32 0047 Elvarra Gorrick: late entry, actual time 22:32. pulled fent 100 mcg/2 mL one vial from 5 East for rm 510, 0.5 mL ordered
+#33 0111 Stanforth, L.: took x 1 morph 4 mg from 6 North for rm 635. gave 4mg
+#34 0119 Gorrick, E.: wasted 50mcg fentanyl from #32, A. Carridge witnessed
+#35 0121 A. Carridge: #32 dose was charted as 25mcg in error, correct dose is 50 mcg (1 mL)
+#36 0121 Grenhalt, D.: rm 600: ativan 2mg/mL 1 vial pulled from 6 North; for 1mg (0.5mL) dose
+#37 0149 Davena Grenhalt: removed x1 Ativan 6 North for rm617 - dose 2mg (1mL)
+#38 0152 Ambrel Carridge: loaded 13 oxy into 5E
+#39 0159 Stanforth, L.: withdrew HYDROmorphone 2 mg/mL qty 1 (6 North cab) for pt 638, gave 1 mg/0.5 mL
+#40 0201 Elvarra Gorrick: re #25: quantity charted x2 in error, actual x1
+#41 0222 Lavisse Stanforth: waste from entry 39: 1mg (0.5mL), witness A Carridge
+#42 0240 Oderin Dunsevick: withdrew Sublimaze x1 (PACU cab) for bay 14
+#43 0300 Ambrel Carridge: pharmacy notified that PACU is low on par, will check at next run
+#44 0334 M. Underhay: PACU: wd fent 1 vial bay 1 (for 25 mcg dose) (late entry, happened at 02:00)
+#45 0358 O. Dunsevick: took qty 1 fentanyl 50 mcg/mL from PACU for bay 10. 1ml ordered; wasted 50 mcg, Nolwen witnessed
+#46 0404 Gorrick, E.: room 505: fent 100mcg x 1 pulled from 5E; for 25mcg dose; remaining 1.5ml wasted, wit. M Underhay RN
+#47 0405 Carridge, A.: removed 1 HYDROmorphone from 5E for return to pharmacy (recalled lot)
+#48 0407 Oderin Dunsevick: pulled morphine x1 from PACU for bay 3, dose 3 mg
+#49 0417 O. Dunsevick: wasted 1 mg/0.25 mL from the bay 3 morph, w/ Nolwen RN
+#50 0422 Stanforth, L.: pulled midazolam 2mg/2mL x 1 from 6N for rm 635, dose 1mg
+#51 0423 L. Stanforth: took x1 midaz 2 mg/2 mL from 6N for pt 635. for a 1mg dose
+#52 0446 Ambrel Carridge: disregard #51, double charted (same as #50)
+#53 0459 L. Stanforth: wasting half the vial (1 mg) left from #50. no second RN free, cosign later
+#54 0504 N. Kirtlow: LATE ENTRY for 0303: withdrew morph 4 mg carpuject qty 1 (5 East cab) for rm538, dose 4mg
+#55 0509 Elvarra Gorrick: late entry, actual time 0442. pulled hydromorphone one carpuject from 5E for pt 529
+#56 0523 Gorrick, E.: withdrew fentanyl qty 1 (5E cab) for rm 529, for 75 mcg dose
+#57 0531 M. Underhay: took qty 1 versed 2 mg/2 mL from PACU for bay 4. giving 0.5 mg
+#58 0537 E. Gorrick: pulled morphine 4mg/1mL x1 from 5 East for rm 536, dose 2mg, waste half the carpuject (2 mg) witness D. Tregallow LPN
+#59 0538 Morvenna Underhay: wasted 1.5mg (1.5mL) versed from #57, cosign pending
+#60 0541 Dunsevick, O.: unit huddle, nothing for the log
+#61 0546 Elvarra Gorrick: #56 dose given was charted as 75mcg in error, correct dose given is 1 mL
+#62 0601 Gorrick, E.: withdrew HM 2mg one carpujet (5 East cab) for rm510, giving 0.5 mL
+#63 0604 Grenhalt, D.: late cosign - I witnessed the waste at #53
+#64 0607 Kirtlow, N.: took 2 tabs percocet from 5E for pt 516. dose 5mg
+#65 0609 N. Kirtlow: 5 East: wd hydromorphone x 1 pt 538 (gave 1.5mg, 0.75mL)
+#66 0611 Elvarra Gorrick: waste from my 05:23 fent: half the vial (50 mcg), cosign pending
+#67 0627 N. Kirtlow: waste from line #64: 5 mg, cosign pending
+#68 0630 E. Gorrick: remainder of line #62 wasted (half the carpuject, 1 mg), witness Morvenna Underhay
+#69 0642 Nolwen Kirtlow: wasting .5mg left from #65. witnessed by Gorrick RN
+#70 0651 Gorrick, E.: late cosign - I witnessed the waste at #66

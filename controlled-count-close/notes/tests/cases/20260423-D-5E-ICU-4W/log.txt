@@ -1,0 +1,83 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / ICU / 4W
+Day shift 2026-04-23 0700 to 1900
+
+#1 0702 G. Underhay: CS log opened for shift
+#2 0731 J. Tolhurst: withdrew morphine 4mg/mL 1 carpuject (5E cab) for rm537, gave 0.5ml
+#3 0733 Belisande Elsworthy: pharmacy restock: 5 East oxy IR 5 mg x15
+#4 0743 Jessaly Tolhurst: removed qty 1 morphine 5E for room 537 - dose 2mg (0.5mL)
+#5 0746 Tolhurst, J.: took one carpuject HM from 5 East for rm 502. for a 1 mL dose; 0.75ml wasted, witnessed by Galenne Underhay
+#6 0749 Tolhurst, J.: #4 entered in error (dup of #2), disregard
+#7 0751 Cadris Jestock: took 1 tab oxycodone 5 mg from 4W for pt 427. gave 5mg
+#8 0756 W. Lorrimer: withdrew Percocet two tabs (5 East cab) for pt 507
+#9 0805 Dariel Quarmby: bed 7: midazolam 1mg/mL x 1 pulled from ICU; for a 1mg (1mL) dose
+#10 0814 Tolhurst, J.: wasted 2 mg morphine from #2, w/ G Underhay
+#11 0814 L. Marbeck: Late entry (0734): took two tabs oxy IR from 4W for rm411. giving 7.5mg
+#12 0817 D. Quarmby: entry 9 waste - 1mg, witness Elsworthy
+#13 0821 L. Marbeck: room 411: oxyCODONE 5 mg 2 tabs pulled from 4W; giving 7.5mg
+#14 0829 Brisande Hollenby: withdrew morphine x 1 (ICU cab) for bed 16, pt refused dose
+#15 0829 Lorrin Marbeck: waste from #11: 2.5 mg (half tab), w/ Jestock
+#16 0834 Xandrel Dunsevick: pharmacy restock: ICU Ativan 2mg/mL x4
+#17 0849 Jestock, C.: took qty 1 Ativan from 4W for rm413. gave 0.5mg (0.25mL)
+#18 0855 C. Jestock: waste from line #17: 1.5mg, witnessed by Belisande
+#19 0901 Jessaly Tolhurst: removed x1 oxycodone-APAP 5-325 5 East for rm524
+#20 0902 Brisande Hollenby: line #14: one morphine into the return bin, sealed
+#21 0909 Lorrin Marbeck: void #13, charted twice
+#22 0912 Lorrin Marbeck: rm 412: Dilaudid 2 mg/mL x 1 pulled from 4W; for a 0.25 mL dose
+#23 0936 Jestock, C.: withdrew morphine x1 (4 West cab) for rm425, giving 0.25ml, waste 3 mg/0.75 mL witnessed by Belisande Elsworthy
+#24 0939 Lorrin Marbeck: pulled oxycodone 5mg x2 from 4 West for rm 412, gave 10 mg
+#25 0941 W. Lorrimer: sent 4 fentanyl 100mcg/2mL to ICU from 5E cab (transfer)
+#26 0941 Quarmby, D.: ICU: Dilaudid 2 mg/1 mL x4 out to 4 West (transfer)
+#27 0946 Lorrin Marbeck: #22 waste - 0.75ml, witnessed by L Marbeck
+#28 0951 Lorrin Marbeck: pulled oxycodone/APAP 5-325 1 tab from 4 West for room 413, dose 5 mg
+#29 0953 L. Marbeck: #27 witness was charted as L Marbeck in error, correct witness is Cadris
+#30 1100 Brisande Hollenby: received 4 fent 100 mcg/2 mL from 5 East (#25), loaded in ICU
+#31 1104 D. Quarmby: RPh paged about the tube station on 5 East, working again
+#32 1115 B. Elsworthy: re #5: dose charted 2 mg in error, actual 0.25ml
+#33 1115 X. Dunsevick: 5E refill - 6 perc 5/325 loaded to pocket
+#34 1124 Hollenby, B.: withdrew dilaudid 2 mg/1 mL x 1 (ICU cab) for bed 7, dose 0.5ml. waste 1mg w/ Galenne Underhay
+#35 1127 Quarmby, D.: bed 6: lorazepam 2mg one vial pulled from ICU; giving 0.25 mL. waste half the vial (1 mg) w/ B. Elsworthy RPh
+#36 1131 Lorrin Marbeck: 4 West received 4 HM from ICU, transfer #26
+#37 1143 Wenna Lorrimer: withdrew perc x2 (5 East cab) for room 537, pt refused dose
+#38 1217 Lorrimer, W.: RTS x2 oxy/APAP from #37
+#39 1226 Elsworthy, B.: #35 waste amount was charted as half the vial (1 mg) in error, correct waste amount is 0.75ml
+#40 1241 Brisande Hollenby: ICU: wd Versed x1 bed 6 (giving 2mg) (late entry, happened at 11:43)
+#41 1241 Marbeck, L.: 4 West: wd oxy 5 mg two tabs rm 413 (gave 7.5mg)
+#42 1249 Lorrin Marbeck: withdrew percocet 5/325 1 tab (4 West cab) for rm436, for a 5 mg dose
+#43 1253 Marbeck, L.: LATE ENTRY for 1223: rm413: Roxicodone 5mg tab two tabs pulled from 4 West; 7.5mg ordered
+#44 1258 Lorrin Marbeck: entry 43 waste - 2.5 mg (half tab), wit. Belisande Elsworthy
+#45 1259 B. Hollenby: removed x1 versed 2mg vial ICU for bed 6 - 2ml ordered
+#46 1312 D. Quarmby: ICU cabinet screen cleaned, touch calibration ok
+#47 1315 Cadris Jestock: late entry, actual time 12:01. withdrew hydromorph 2mg/mL x 1 (4W cab) for pt 436, giving 0.5 mL. 2 mg wasted after dose, B Elsworthy witnessed
+#48 1315 D. Quarmby: charge RN reviewed open items on ICU with pharmacy
+#49 1327 Tolhurst, J.: rm502: oxy/APAP 5-325 one tab pulled from 5E; 5mg ordered
+#50 1343 C. Jestock: 4W - Dilaudid 2 mg/1 mL 1 carpuject out for room 413, dose 0.5mg. 1.5mg wasted, need cosign
+#51 1356 Xandrel Dunsevick: loaded 10 Dilaudid 2mg/mL into 4W
+#52 1357 Lorrimer, W.: withdrew dilaudid x1 (5E cab) for rm537, gave 2 mg
+#53 1402 G. Underhay: #45 entered in error (dup of #40), disregard
+#54 1402 Jessaly Tolhurst: cabinet keys handed to relief RN for break, back at the cart
+#55 1403 Marbeck, L.: pt 427: oxy IR 5mg tab 1 tab pulled from 4 West; giving 2.5mg; half tab waste in rx destroyer, cosign pending
+#56 1408 Xandrel Dunsevick: 4 West restock Roxicodone 5mg +10
+#57 1410 Underhay, G.: witnessing waste #55 for Lorrin
+#58 1412 Elsworthy, B.: resolved discrepancy #47 hydromorphone after review with nurse, no count change
+#59 1423 W. Lorrimer: rm 537: hydromorph 2mg/mL x1 pulled from 5 East; dose 2mg (1mL)
+#60 1456 J. Tolhurst: LATE ENTRY for 1411: removed x1 Roxicodone 5mg tab 5E for room 536 - giving 5 mg
+#61 1508 W. Lorrimer: #41 discrepancy closed by charge nurse
+#62 1509 Galenne Underhay: cosign #50 waste
+#63 1521 Jessaly Tolhurst: removed x1 oxy 5mg tab 5 East for room 536 - for a 5mg dose
+#64 1603 Belisande Elsworthy: void #59, charted twice
+#65 1610 Quarmby, D.: bed 10: dilaudid x1 pulled from ICU; dose 1 mg/0.5 mL
+#66 1616 Lorrimer, W.: 5E: wd morphine 4 mg qty 1 rm 502 (4 mg, 1 mL ordered); 3 mg wasted, wit. Dariel RN
+#67 1617 Underhay, G.: #63 entered in error (dup of #60), disregard
+#68 1619 Brisande Hollenby: bed 13: fent 100 mcg/2 mL one vial pulled from ICU; dose 50 mcg, waste 1 mL wit. W Lorrimer
+#69 1619 Dunsevick, X.: loaded 10 fentanyl 100mcg/2mL into ICU
+#70 1621 L. Marbeck: 4 West - oxycodone IR 5mg x1 out for room 425, 5mg ordered
+#71 1644 Dariel Quarmby: waste from my 16:10 hydromorph: 1 mg/0.5 mL, w/ Wenna Lorrimer
+#72 1700 J. Tolhurst: 5E - Dilaudid 2mg carpuject x1 out for rm524, for 0.5mg dose, remaining 1.5 mg wasted, witness B Elsworthy
+#73 1747 B. Hollenby: ICU: wd dilaudid 2 mg one carpuject bed 6 (1 mg ordered); wasted 0.5ml, G. Underhay witnessed
+#74 1751 Jessaly Tolhurst: 5E - dilaudid x1 out for room 519, dose 0.25ml
+#75 1753 J. Tolhurst: pulled oxycodone/APAP two tabs from 5 East for pt 509, for a 10 mg dose
+#76 1802 J. Tolhurst: pulled Percocet 5/325mg two tabs from 5 East for pt 509, for 10mg dose
+#77 1806 Dariel Quarmby: ICU - midaz 2mg/2mL x 1 out for bed 13, gave 1mg (1mL); 1 mg wasted, B Elsworthy witnessed
+#78 1826 J. Tolhurst: waste from #74: 1.5 mg, witnessed by Wenna RN
+#79 1833 Galenne Underhay: #76 entered in error (dup of #75), disregard
+#80 1837 Brisande Hollenby: took x 1 fent from ICU for bed 18. giving 0.5ml; waste 1.5 mL witness Galenne Underhay

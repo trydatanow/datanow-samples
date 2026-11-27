@@ -1,0 +1,40 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU
+Day shift 2026-05-28 0700 to 1900
+
+#1 0703 Belisande Zanetto: shift opened, CS keys received
+#2 0756 R. Zellwood: pulled fent 100 mcg/2 mL 2 vials from 5E for rm 521, 150mcg ordered
+#3 0757 Cadris Gastrell: PACU restock morph +14
+#4 0806 Rhosyn Zellwood: 5E: wd morphine 4 mg 1 carpuject rm 539 (4 mg ordered)
+#5 0828 R. Zellwood: 5E: wd morphine 4 mg 1 carpuject room 515 (dose 2mg). wasted 0.5 mL, witness G. Wimbourne
+#6 0829 Rhosyn Zellwood: pulled oxycodone x1 from 5E for rm 539, 5 mg ordered
+#7 0835 R. Zellwood: charge RN reviewed open items on PACU with pharmacy
+#8 0848 B. Zanetto: PACU fent x2 pulled, sent to main pharmacy - lot recall
+#9 0916 Gavrel Wimbourne: pulled hydromorphone 1 carpuject from PACU for bay 6, dose 0.5mg. waste 1.5mg w/ Zellwood
+#10 0927 Zorabel Hollenby: #2: talked to pharmacy, resolved on our end
+#11 0949 Cadris Gastrell: transfer 4 morph 4mg PACU to 5E
+#12 1004 R. Zellwood: removed 1 carpuject morphine 5E for room 505 - dose 2 mg. wasted 2 mg, w/ Z. Hollenby
+#13 1022 Z. Hollenby: cabinet keys handed to relief RN for break, back at the cart
+#14 1033 Rhosyn Zellwood: removed 1 tab perc 5E for rm 500 - giving 10 mg
+#15 1039 Belisande Zanetto: loaded 14 morph 4mg into 5E
+#16 1048 Gavrel Wimbourne: pulled fent 2 vials from PACU for bay 3, dose 150 mcg
+#17 1125 Zorabel Hollenby: rec'd transfer #11: 4 morph 4mg into 5E
+#18 1129 G. Wimbourne: waste from my 1048 pull: 50 mcg, witness F. Dunsevick
+#19 1236 Gavrel Wimbourne: pulled morphine 1 carpuject from PACU for bay 3, 4mg ordered
+#20 1240 Z. Hollenby: pulled morphine 1 carpuject from 5E for rm 500, dose 4mg
+#21 1240 Faruel Dunsevick: PACU: wd morphine 4mg x1 bay 4 (1 mL ordered)
+#22 1309 R. Zellwood: #14 quantity should read x2 (not x1)
+#23 1311 R. Zellwood: removed 2 tabs oxycodone 5E for rm 508
+#24 1327 Cadris Gastrell: sent 4 hydromorphone 2mg to PACU from 5E cab (transfer)
+#25 1416 Gavrel Wimbourne: removed 1 vial fentanyl 100mcg PACU for bay 6 - giving 50mcg
+#26 1424 F. Dunsevick: rec'd transfer #24: 4 HYDROmorphone into PACU
+#27 1431 Gavrel Wimbourne: waste from #25: 50 mcg, witness to follow
+#28 1615 F. Dunsevick: pulled dilaudid x1 from PACU for bay 8, 1mg ordered
+#29 1621 F. Dunsevick: waste from #28: 1 mg, w/ Zellwood
+#30 1636 Cadris Gastrell: biomed called, PACU drawer 3 sticking, still usable
+#31 1637 Cadris Gastrell: removed 2 morph 4mg from PACU for return to pharmacy (expired)
+#32 1654 G. Wimbourne: removed x1 morph PACU for bay 5 - 4mg ordered
+#33 1708 B. Zanetto: #27 fentanyl waste discrepancy reviewed with RN, resolved
+#34 1740 B. Zanetto: loaded 15 fentanyl 100 mcg/2 mL into PACU
+#35 1745 C. Gastrell: witnessed waste for #27 (G. Wimbourne), cosigning
+#36 1820 Zorabel Hollenby: 5E: wd percocet 2 tabs rm 500 (dose 10 mg)
+#37 1841 G. Wimbourne: 5E cabinet rebooted after network blip, back up 2 min later

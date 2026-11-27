@@ -1,0 +1,13 @@
+Expense notes - Evander Jarnot - trip to Minohara
+
+C2468: flights, return trip
+C2493: ride app back from dinner
+C2498: taxi
+C2474: breakfast with Quorvane, 4 of us
+C2477: breakfast split 2 ways (K. Olesko), Kasimir paid the tip
+C2469: hotel, 5 nights; room service 3810 yen was personal
+C2486: rideshare
+L1: ride to the office, Thursday, JPY 4,220
+L2: 9/16: train to the client site, 1540 JPY
+L3: the 17th: rideshare, 4220 yen
+L4: please remove L3, entered twice

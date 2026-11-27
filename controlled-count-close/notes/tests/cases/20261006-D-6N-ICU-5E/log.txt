@@ -1,0 +1,67 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / ICU / 5E
+Day shift 2026-10-06 0700 to 1900
+
+#1 0704 Halvene Dorrell: start of shift, cabinets checked online
+#2 0715 Gorrick, O.: took qty 1 hydromorph 2mg/mL from 5 East for rm 515. dose 1 mg. 1 mg/0.5 mL waste in rx destroyer, w/ Brightmore
+#3 0737 Jessaly Wimbourne: ICU - fent 1 vial out for bed 17, dose 1.5ml; 25 mcg (0.5 mL) waste in rx destroyer, witnessed by S. Ivarsen
+#4 0744 A. Treharne: ICU printer jammed, label paper replaced
+#5 0746 Kelmara Brightmore: 6N - Versed x1 out for pt 623, gave 2 mL
+#6 0755 Jessaly Wimbourne: #3 witness should read Halvene Dorrell (not S Ivarsen)
+#7 0820 Gorrick, O.: took 1 carpuject HYDROmorphone from 5E for pt 515. for 0.75ml dose
+#8 0829 Davena Stanforth: 5 East refill - 14 morphine 4mg loaded to pocket
+#9 0836 O. Gorrick: remainder of the 0820 pull wasted (0.25 mL), wit. K Brightmore
+#10 0856 J. Wimbourne: ICU - ativan one vial out for bed 10, giving 2 mg
+#11 0907 G. Chelwyn: withdrew dilaudid 1 carpuject (6N cab) for rm 625, for 0.75ml dose
+#12 0914 J. Wimbourne: pulled lorazepam 2 mg/mL x 1 from ICU for bed 10, dose 2mg (1mL)
+#13 0928 J. Wimbourne: sent 4 hydromorphone 2mg to 5E from ICU cab (transfer)
+#14 0931 Oderin Gorrick: 5 East: wd HM x 1 rm 534 (for a 2mg, 1mL dose)
+#15 0931 O. Gorrick: fire drill on the floor, cabinets locked during drill
+#16 0936 Wimbourne, J.: ICU: wd Sublimaze x2 bed 1 (dose 150mcg)
+#17 0939 Jessaly Wimbourne: the bed 1 fent waste - half the vial (50 mcg), wit. Arvelle
+#18 0956 Chelwyn, G.: #11 waste - .5mg, no witness available, will get cosign
+#19 0958 Treharne, A.: bed 14: midazolam 1 vial pulled from ICU; 1 mg ordered. waste 0.5ml witness Halvene (late entry, happened at 0838)
+#20 1003 Oderin Gorrick: recieved 4 HYDROmorphone from ICU (entry 13), loaded in 5E
+#21 1043 Dariel Tolhurst: took 1 carpuject hydromorphone from 5 East for rm526. dose 2 mg (1 mL)
+#22 1050 Dariel Tolhurst: withdrew oxy/APAP two tabs (5 East cab) for pt 526, gave 5 mg
+#23 1054 Halvene Dorrell: disregard #12, double charted (same as #10)
+#24 1104 Kelmara Brightmore: took x1 morphine 4mg/1mL from 6 North for rm619. gave 4 mg (1 mL)
+#25 1110 A. Treharne: sent 1 LORazepam 2mg to 6N from ICU cab (transfer)
+#26 1115 Dariel Tolhurst: put 1 oxycodone-APAP back in the pocket unopened - entry 22
+#27 1119 Arvelle Treharne: pulled morphine x 1 from ICU for bed 15, for a 2mg (0.5mL) dose
+#28 1120 Kelmara Brightmore: cosign #18 waste
+#29 1121 Tolhurst, D.: 5E: MSO4 x2 out to 6N (transfer)
+#30 1125 A. Treharne: correction #19 - waste half the vial (1 mg) (not 0.5mg)
+#31 1125 K. Brightmore: received 1 lorazepam from ICU (#25), loaded in 6N
+#32 1130 Stanforth, D.: RPh paged about the tube station on 6 North, working again
+#33 1147 Treharne, A.: wasting half the carpuject (2 mg) left from my 1119 pull. w/ K Brightmore
+#34 1157 Tolhurst, D.: took 1 carpuject Dilaudid 2 mg/mL from 5E for rm526. for a 0.5mg dose, remaining 1.5mg (0.75mL) wasted, no witness available, will get cosign
+#35 1223 K. Brightmore: rec'd transfer #29: 2 morphine into 6N
+#36 1228 Jessaly Wimbourne: withdrew dilaudid x 1 (ICU cab) for bed 10, 2mg ordered
+#37 1301 K. Brightmore: 6N - lorazepam 2mg vial x 1 out for rm 613, giving 0.5 mL. 0.5 mg wasted, witnessed by Dorrell
+#38 1305 Brightmore, K.: removed x1 ativan 6N for pt 624 - 0.5 mg/0.25 mL ordered
+#39 1314 Oderin Gorrick: removed two carpujets Dilaudid 2 mg 5E for room 514 - 1 mL ordered
+#40 1334 Kelmara Brightmore: *late* 1209 - took x 1 Ativan 2mg/mL from 6 North for room 619. giving 0.5 mL
+#41 1337 K. Brightmore: wasted half the vial (1 mg) LORazepam from line #40, witnessed by Jessaly
+#42 1339 Gorrick, O.: re #39: number pulled charted x2 in error, actual x1
+#43 1344 Brightmore, K.: wasted 1.5mg (0.75mL) lorazepam from line #38, wit. G. Chelwyn RN
+#44 1346 H. Dorrell: ICU refill - 6 ativan loaded to pocket
+#45 1346 Oderin Gorrick: 6N cabinet screen cleaned, touch calibration ok
+#46 1353 J. Wimbourne: removed qty 1 MSO4 ICU for bed 15 - for a 0.5 mL dose
+#47 1412 D. Stanforth: 6N refill - 11 Versed loaded to pocket
+#48 1441 Brightmore, K.: 6N: wd midazolam x2 room 613 (held, pt refused)
+#49 1450 A. Treharne: ICU: wd HM x1 bed 10 (dose 0.25 mL), wasted rest (0.75 mL), w/ Halvene RPh
+#50 1516 K. Brightmore: 1 midaz to return bin (from #48)
+#51 1549 Oderin Gorrick: took qty 2 fentaNYL from 5E for pt 534. dose 3 mL; wasted 1 mL, wit. Dariel RN
+#52 1552 Oderin Gorrick: 5E: wd fent 100 mcg/2 mL qty 2 pt 514 (giving 3ml)
+#53 1600 Oderin Gorrick: waste from the room 514 fentaNYL: 50 mcg, witnessed by Halvene
+#54 1607 Davena Stanforth: removed 1 hydromorph 2 mg/1 mL from ICU for return to pharmcy (recalled lot)
+#55 1620 Dorrell, H.: expired: 1 fent out of 5E back to pharmacy
+#56 1633 Brightmore, K.: amend #48: quantity x1
+#57 1659 Tolhurst, D.: LATE ENTRY for 15:37: withdrew fentanyl 100 mcg/2 mL 1 vial (5E cab) for rm514, dose 50 mcg, 50 mcg (1 mL) wasted, H. Dorrell witnessed
+#58 1704 Jessaly Wimbourne: amend #46: dose given 4mg
+#59 1731 Gorrick, O.: pt 534: fentanyl 100 mcg vial 2 vials pulled from 5E; for 1ml dose
+#60 1743 D. Tolhurst: charge RN reviewed open items on 6N with pharmacy
+#61 1812 O. Gorrick: my 1731 pull waste - 50 mcg, witness to follow
+#62 1826 G. Chelwyn: 6N - oxy IR 5mg 2 tabs out for rm 619, for 5 mg dose
+#63 1828 Davena Stanforth: loaded 5 dilaudid into 5 East
+#64 1836 G. Chelwyn: dropped 1 unopened oxy IR in return bin - entry 62

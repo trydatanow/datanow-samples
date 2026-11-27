@@ -1,0 +1,36 @@
+Q-meas HS-251 -- Mistle R nr Penwick
+Date 2026-06-10   Party: J. Aubry / S. Quillan
+Method: bridge, sounding reel; stations from IP on left bank; units metres
+Using meter #21447
+Gauge 1.746 m 10:31
+LEW 11.3 (sloping bank, dry)
+Sta 13.2: d=0.53; six-tenths 17r 54.0s
+Sta 15.0: d=0.82; 20% 26r 51.1s; .8 24r 60.4s
+Sta 16.8: d=1.06; 2/10 28r 41.4s; 8/10 30r 61.8s
+Sta 17.7: d=1.18; 2/10 43r 52.3s; eight-tenths 37r 62.3s
+Sta 19.4: d=1.35; 0.2 49r 52.8s; eight-tenths 38r 61.6s
+Sta 20.3: d=1.43; 0.2 41r 42.1s; 8/10 35r 49.4s
+Sta 20.3: d=1.43; .2 47r 42.1s; .8 33r 49.4s   <- scratch this, weed on cups
+Sta 24.6: d=1.65; two-tenths 78r 69.0s; 8/10 52r 61.0s
+Sta 27.4: d=1.65; 2/10 52r 45.8s; 6/10 61r 60.3s; 80% 39r 42.2s
+Sta 29.1: d=1.61; 2/10 65r 51.8s; eight-tenths 49r 58.1s
+Sta 32.8: d=1.46; 2/10 74r 61.7s; 8/10 52r 59.6s
+VOID Sta 32.9: d=1.46; 2/10 80r 61.7s; .8 55r 59.6s
+Sta 34.4: d=1.39; two-tenths 67r 56.1s; 0.8 47r 56.8s
+Sta 35.7: d=1.33; two-tenths 80r 69.4s; eight-tenths 33r 42.1s
+Meter changed to s/n 30118
+Sta 38.6: d=1.22; 0.2 67r 67.4s; 8/10 49r 59.5s
+Sta 39.6: d=1.19; 20% 45r 46.9s; .8 44r 58.8s
+tag line & rod in feet from here on
+Sta 132.5: d=3.80; 20% 61r 60.2s; .8 40r 54.4s
+(disregard) Sta 132.5: d=3.80; 2/10 62r 60.2s; eight-tenths 48r 54.4s
+Sta 138.0: d=3.65; 0.2 43r 48.2s; 80% 37r 54.7s
+Sta 138.0: d=3.65; 0.2 49r 48.2s; 0.8 37r 54.7s   <- scratch this, weed on cups
+Sta 143.0: d=3.50; 2/10 47r 54.7s; 0.8 32r 50.0s
+~~Sta 143.5: d=3.50; 2/10 52r 54.7s; .8 26r 50.0s~~
+Sta 147.5: d=3.30; two-tenths 35r 42.1s; 80% 26r 46.6s
+Sta 150.0: d=3.20; .2 47r 64.9s; eight-tenths 35r 67.8s
+Sta 158.0: d=2.70; 0.2 34r 62.2s; 80% 18r 45.1s
+Sta 162.5: d=2.25; .6 30r 69.8s (25 deg off normal)
+water's edge right bank 173.0, nil depth
+11:57 gage reads 5.78 ft

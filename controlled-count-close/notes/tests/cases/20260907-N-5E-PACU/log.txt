@@ -1,0 +1,51 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / PACU
+Night shift 2026-09-07 1900 to 2026-09-08 0700
+
+#1 1901 Selbourne, E.: CS log opened for shift
+#2 1941 U. Zanetto: removed 1 carpuject HM PACU for bay 1 - pt refused
+#3 1953 U. Zanetto: 1 unopened dilaudid back in pocket, from #2
+#4 2038 Oderin Ulverby: pt 509: oxycodone/APAP 5-325 one tab pulled from 5E; giving 5 mg
+#5 2055 O. Ulverby: 5E printer jammed, label paper replaced
+#6 2100 Ulverby, O.: 5E: wd oxycodone/APAP x1 room 518 (giving 5mg)
+#7 2136 O. Ulverby: 5 East - fent 100 mcg/2 mL qty 2 out for rm 519, for a 3ml dose. wasted 1ml, w/ Ulvenne
+#8 2144 Corrander, U.: PACU: wd fentanyl one vial bay 8 (gave 75mcg); remaining 25mcg wasted, witnessed by E. Selbourne RPh (late entry, happened at 19:13)
+#9 2148 Zanetto, U.: took two vials Sublimaze 100mcg/2mL from PACU for bay 12. dose 3ml
+#10 2219 Oderin Ulverby: pulled Percocet x1 from 5E for pt 522
+#11 2219 U. Zanetto: the 2148 pull waste - 50 mcg, wit. Selbourne
+#12 2230 Ulverby, O.: pt 509: HYDROmorphone qty 1 pulled from 5 East; pt refused
+#13 2230 O. Ulverby: fire drill on the floor, cabinets locked during drill
+#14 2242 O. Ulverby: 5 East - morphine qty 1 out for pt 522, giving 0.5ml; wasted half the carpuject (2 mg), need cosign
+#15 2251 Ulvenne Corrander: cosign #14 waste
+#16 2255 Ulvenne Corrander: bay 12: Versed 2mg/2mL x 1 pulled from PACU; gave 2 mg (2 mL)
+#17 2256 Oderin Ulverby: 1 HM to return bin (from entry 12)
+#18 2330 Ulvenne Corrander: transfer 3 Sublimaze 100mcg PACU to 5E
+#19 2338 Cadris Marbeck: 5E: hydromorph 2mg carpuject x1 out to PACU (transfer)
+#20 2347 O. Ulverby: removed x 2 morphine 4mg 5E for room 539 - 6 mg/1.5 mL ordered
+#21 2350 C. Marbeck: 5 East refill - 13 fent 50 mcg/mL loaded to pocket
+#22 0004 Cadris Marbeck: pharmacy restock: 5E fentaNYL 100mcg x15
+#23 0011 O. Ulverby: remainder of the pt 539 MSO4 wasted (2 mg), w/ E Selbourne
+#24 0019 Oderin Ulverby: RPh paged about the tube station on PACU, working again
+#25 0027 Lorrin Varcoe: *late* 2306 - pulled oxy/APAP 5-325 x2 from 5E for rm519, gave 5 mg
+#26 0027 U. Zanetto: removed one vial Versed 2mg vial PACU for bay 4 - 2mg ordered
+#27 0040 Lorrin Varcoe: put 1 oxycodone/APAP back in the pocket unopened - #25
+#28 0049 Oderin Ulverby: 5E received 1 fentaNYL 100mcg from PACU, transfer #18 - 3 sent, 1 arrived
+#29 0108 Varcoe, L.: pulled oxy/APAP 5/325 x1 from 5E for pt 502, dose 5mg
+#30 0135 Ulvenne Corrander: rec'd transfer #19: 1 HYDROmorphone into PACU
+#31 0149 Corrander, U.: bay 4: fent one vial pulled from PACU; giving 25mcg. 1.5ml wasted, witnessed by Esmery RPh
+#32 0220 O. Ulverby: 5E: wd oxycodone/APAP 2 tabs pt 522 (for a 10mg dose)
+#33 0244 Ursel Zanetto: bay 8: fentaNYL qty 1 pulled from PACU; giving 50 mcg. wasted rest (50 mcg, 1 mL), witness Galenne Mossop
+#34 0324 Ulvenne Corrander: withdrew morph 4mg/1mL x 2 (PACU cab) for bay 8, dose 6 mg
+#35 0345 U. Corrander: transfer 1 Sublimaze PACU to 5 East
+#36 0425 Lorrin Varcoe: 5E received 2 fent from PACU, transfer #35 - 1 sent, 2 arrived
+#37 0444 C. Marbeck: PACU restock morphine 4mg/1mL +12
+#38 0450 Ursel Zanetto: #34 morph: talked to pharmacy, resolved on our end
+#39 0505 Selbourne, E.: PACU cabinet screen cleaned, touch calibration ok
+#40 0509 Oderin Ulverby: withdrew oxycodone-APAP x1 (5E cab) for rm522, gave 5 mg
+#41 0537 U. Corrander: bay 9: morphine 1 carpujet pulled from PACU; for 4mg (1mL) dose
+#42 0541 L. Varcoe: pulled Dilaudid one carpuject from 5 East for rm 502, dose 0.5mg (0.25mL), wasted rest (1.5mg, 0.75mL), w/ Galenne Mossop
+#43 0541 Zanetto, U.: PACU: wd Dilaudid 2 mg/1 mL x 1 bay 6 (for 2mg dose)
+#44 0543 Ulverby, O.: withdrew HYDROmorphone qty 1 (5E cab) for rm502, for a 0.5mg dose
+#45 0548 Ulvenne Corrander: removed x1 hydromorph 2 mg/mL PACU for bay 1 - for 0.25 mg/0.125 mL dose, 1.75mg (0.875mL) waste in rx destroyer, wit. Esmery
+#46 0605 U. Corrander: took x1 hydromorph 2 mg/mL from PACU for bay 4. 2mg ordered
+#47 0618 Oderin Ulverby: wasting 1 mg from line #44. wit. Galenne RPh
+#48 0638 L. Varcoe: 5E - oxy IR 5mg tab x1 out for rm531

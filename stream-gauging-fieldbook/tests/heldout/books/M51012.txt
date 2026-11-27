@@ -1,0 +1,50 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-06-27   Party: R. Tresham / T. Lind
+Method: bridge, sounding reel; stations from IP on left bank; units feet
+Using meter #30118
+Gauge 7.47 ft 09:21
+right abutment face 132.5, d 0.45
+128.5 / 2.75 / 22 in 40.4 @ two-tenths, 16 in 40.5 @ 0.8
+126.0 / 3.50 / 36 in 53.6 @ 2/10, 25 in 47.7 @ .8
+124.0 / 4.00 / 56 in 68.4 @ 0.2, 25 in 42.7 @ eight-tenths
+115.5 / 5.35 / 47 in 40.2 @ 20%, 56 in 60.6 @ eight-tenths
+114.0 / 5.55 / 85 in 62.3 @ 20%, 61 in 65.2 @ .8
+109.5 / 5.90 / 79 in 56.6 @ 20%, 67 in 60.5 @ 0.8
+109.0 / 5.90 / 79 in 56.6 @ 0.2, 76 in 60.5 @ 0.8   <- scratch this, weed on cups
+107.0 / 6.05 / 91 in 58.4 @ two-tenths, 53 in 45.9 @ eight-tenths
+104.0 / 5.75 / 101 in 63.1 @ two-tenths, 81 in 68.0 @ 80%
+98.5 / 6.65 / 80 in 45.6 @ 20%, 76 in 61.4 @ 8/10
+96.0 / 6.85 / 121 in 63.2 @ 2/10, 76 in 53.2 @ .8
+96.0 again:
+96.0 / 6.85 / 113 in 60.1 @ two-tenths, 65 in 50.1 @ eight-tenths
+from here on meter 21447
+91.0 / 7.30 / 135 in 70.3 @ 20%, 67 in 44.5 @ 80%
+91.0 again:
+91.0 / 7.30 / 122 in 67.2 @ 2/10, 57 in 41.4 @ .8
+86.5 / 7.70 / 129 in 61.8 @ two-tenths, 105 in 60.0 @ 60%, 89 in 60.2 @ 8/10 / angle 5 deg
+85.0 / 7.90 / 86 in 44.8 @ 2/10, 100 in 56.2 @ 6/10, 86 in 54.5 @ 8/10
+GH 7.42 ft at 10:18
+81.5 / 8.25 / 87 in 40.5 @ .2, 73 in 48.4 @ 80%
+80.0 / 8.40 / 130 in 64.1 @ 2/10, 93 in 63.2 @ 8/10
+77.0 / 8.65 / 138 in 64.5 @ 20%, 84 in 54.3 @ eight-tenths
+74.5 / 8.85 / 132 in 68.4 @ 20%, 116 in 63.2 @ .6, 77 in 48.5 @ eight-tenths
+72.5 / 9.00 / 116 in 54.0 @ 2/10, 111 in 61.3 @ 6/10, 71 in 51.9 @ 8/10   <- scratch this, weed on cups
+72.5 / 9.00 / 114 in 54.0 @ 0.2, 112 in 61.3 @ six-tenths, 75 in 51.9 @ 0.8
+69.0 / 9.15 / 133 in 62.1 @ two-tenths, 100 in 63.1 @ .8 / angle coeff .91
+~~69.0 / 9.15 / 128 in 62.1 @ 20%, 99 in 63.1 @ 8/10 / cf .91~~
+67.0 / 9.20 / 124 in 63.8 @ 0.2, 89 in 56.8 @ .8
+62.0 / 9.10 / 123 in 58.9 @ 0.2, 84 in 46.2 @ 6/10, 111 in 72.4 @ 80% / coef 0.94
+62.0 again:
+62.0 / 9.10 / 114 in 55.8 @ 2/10, 79 in 43.1 @ .6, 97 in 69.3 @ 80% / ang coef 0.94
+58.5 / 8.85 / 95 in 55.0 @ 0.2, 69 in 48.3 @ 8/10 / cos .96
+VOID 58.0 / 8.85 / 87 in 55.0 @ 2/10, 73 in 48.3 @ 0.8 / cf .96
+56.0 / 8.55 / 96 in 57.4 @ two-tenths, 75 in 56.0 @ 0.8
+54.5 / 8.35 / 107 in 62.5 @ 2/10, 78 in 65.4 @ 0.8 / cf .99
+50.0 / 7.55 / 78 in 52.2 @ 20%, 70 in 62.3 @ 0.8
+GH 7.39 ft at 11:00
+47.5 / 7.00 / 81 in 55.9 @ 20%, 58 in 56.4 @ 8/10
+35.5 / 3.50 / 28 in 43.4 @ 0.2, 25 in 52.6 @ eight-tenths
+33.5 / 2.80 / 28 in 49.9 @ 20%, 19 in 47.4 @ 0.8
+LEW 29.0 depth 0.45 (wall)
+NB depth @ 104.0 misread, s/b 6.25
+11:15 gage reads 7.38 ft

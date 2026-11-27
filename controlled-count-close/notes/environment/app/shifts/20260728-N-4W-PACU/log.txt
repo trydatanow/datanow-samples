@@ -1,0 +1,45 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / PACU
+Night shift 2026-07-28 1900 to 2026-07-29 0700
+
+#1 1900 N. Corrander: shift opened, CS keys received
+#2 1945 N. Corrander: PACU restock dilaudid +6
+#3 2006 A. Brockless: 4W restock lorazepam +15
+#4 2024 A. Brockless: 4W restock ativan +7
+#5 2039 I. Fallbrook: pulled hydromorphone x1 from PACU for bay 3, 0.5mg ordered, waste 1.5 mg w/ N. Corrander
+#6 2058 S. Nunwick: PACU cabinet rebooted after network blip, back up 2 min later
+#7 2158 Arvelle Brightmore: LATE ENTRY for 2035: 4W: wd oxycodone 5mg 2 tabs room 425 (dose 5 mg)
+#8 2215 Ivarra Fallbrook: PACU: wd fentanyl 1 vial bay 3 (50mcg ordered)
+#9 2218 Ivarra Fallbrook: wasted 50mcg fent from #8, witness to follow
+#10 2224 Arvelle Brightmore: RB x1 oxy, #7
+#11 2303 I. Fallbrook: pulled dilaudid 2 mg x1 from PACU for bay 2, 1 mg ordered, waste 0.5 mL witness I. Fallbrook
+#12 2307 Ivarra Fallbrook: pharmacy notified that PACU is low on par, will check at next run
+#13 2347 I. Fallbrook: unit huddle, nothing for the log
+#14 0007 S. Nunwick: transfer 1 morphine 4W to PACU
+#15 0022 Ivarra Fallbrook: PACU: wd fent x1 bay 12 (dose 50 mcg)
+#16 0044 Tobrin Wendlow: rec'd transfer #14: 1 morphine into PACU
+#17 0050 Arvelle Brightmore: 4W: wd morph 1 carpuject room 417 (dose 0.25 mL). 4 mg wasted, w/ N. Corrander
+#18 0106 I. Fallbrook: waste from #15: half the vial (50 mcg), witness S. Nunwick RN
+#19 0111 A. Brightmore: correction to #17: amount wasted should be 3mg, not 4mg
+#20 0147 A. Brightmore: removed x1 oxy 4W for room 409 - 2.5 mg ordered, half tab wasted, w/ Wendlow RN
+#21 0222 A. Brightmore: 4W: wd oxycodone/APAP 5-325 1 tab rm 400 (dose 5 mg)
+#22 0239 Tobrin Wendlow: removed x1 fent PACU for bay 13 - 25 mcg ordered
+#23 0320 Saffrel Nunwick: PACU printer jammed, label paper replaced
+#24 0322 Tobrin Wendlow: wasted 75 mcg fentanyl from #22, witness Brockless
+#25 0348 A. Brockless: loaded 15 versed 2 mg/2 mL into PACU
+#26 0407 Tobrin Wendlow: #24 witness should read S. Nunwick (not A. Brockless)
+#27 0413 A. Brightmore: pulled HYDROmorphone 2mg x1 from 4W for rm 409, 1.5 mg ordered
+#28 0419 Arvelle Brightmore: 4W: wd HYDROmorphone 2 mg 1 carpuject room 409 (dose 1.5 mg)
+#29 0425 Arvelle Brightmore: 4W: wd morph 4mg x1 rm 409 (dose 3mg)
+#30 0431 Arvelle Brightmore: void #28 - duplicate of #27
+#31 0436 Ivarra Fallbrook: fire drill on the floor, cabinets locked during drill
+#32 0448 A. Brightmore: wasted 1.5 mg HYDROmorphone from #27, witness Corrander RPh
+#33 0448 Arvelle Brightmore: wasted 1 mg from my 0425 morphine, witness Nunwick RN
+#34 0459 Nerith Corrander: void at #30 was done in error, disregard #30; #28 stands
+#35 0500 Saffrel Nunwick: removed 1 vial lorazepam 2 mg/mL 4W for rm 432 - dose 2mg
+#36 0501 Saffrel Nunwick: removed x1 ativan 4W for room 432 - dose 2 mg
+#37 0510 Saffrel Nunwick: late entry, actual time 0431. 4W: wd perc 5-325 x1 rm 400
+#38 0541 T. Wendlow: transfer 4 morphine 4mg PACU to 4W
+#39 0547 Nerith Corrander: resolved discrepancy #32 after review with nurse, no count change
+#40 0548 Tobrin Wendlow: PACU: wd fentanyl 100mcg 1 vial bay 12 (25mcg ordered), wasted 75 mcg, witness Corrander
+#41 0630 N. Corrander: #36 entered in error (dup of #35), disregard
+#42 0659 Tobrin Wendlow: RPh paged about the tube station on 4W, working again

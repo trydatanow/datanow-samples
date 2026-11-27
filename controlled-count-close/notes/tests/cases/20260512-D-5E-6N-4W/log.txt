@@ -1,0 +1,68 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 5E / 6N / 4W
+Day shift 2026-05-12 0700 to 1900
+
+#1 0701 Grenhalt, X.: CS log opened for shift
+#2 0716 O. Ivarsen: pharmacy notified that 5 East is low on par, will check at next run
+#3 0737 I. Edrington: removed one carpuject hydromorphone 6 North for rm 639 - for a 1ml dose
+#4 0755 N. Jestock: pulled Roxicodone 2 tabs from 4W for rm 422, dose 5 mg. wasted rest (5 mg), witness to follow
+#5 0756 I. Edrington: removed x1 Versed 2 mg/2 mL 6 North for pt 639 - for a 0.5ml dose
+#6 0805 Yselle Varcoe: witnessing waste #4 for Nerith
+#7 0823 I. Edrington: my 0756 pull waste - 1.5mg (1.5mL), w/ Oderin
+#8 0831 N. Jestock: unit huddle, nothing for the log
+#9 0836 Y. Varcoe: 5 East printer jammed, label paper replaced
+#10 0842 Ivarra Edrington: 6 North - oxy IR 5mg 2 tabs out for pt 628, for 10mg dose
+#11 0844 H. Treharne: 5 East refill - 5 HYDROmorphone loaded to pocket
+#12 0848 Delvina Elsworthy: pulled morph two carpujects from 5 East for room 515, for 6mg dose
+#13 0848 Treharne, H.: refilled morph in 6N, 12 added
+#14 0853 Edrington, I.: removed 1 vial Ativan 2 mg/mL 6N for rm 634
+#15 0855 Elsworthy, D.: remainder of the 0848 pull wasted (half the carpuject, 2 mg), w/ A Kenderdine
+#16 0911 Y. Varcoe: Late entry (0814): pt 421: oxy IR 5mg tab x2 pulled from 4W; 10mg ordered
+#17 0920 Edrington, I.: withdrew versed 2mg vial one vial (6N cab) for pt 634, 2 mg ordered
+#18 0923 Jestock, N.: removed qty 1 ativan 4W for rm 421 - giving 0.5ml. 0.5ml waste in rx destroyer, U Stanforth witnessed
+#19 0929 Edrington, I.: removed x1 morph 6 North for pt 622 - gave 4mg (1mL)
+#20 1000 D. Elsworthy: 5 East - hydromorphone one carpuject out for rm538
+#21 1000 Jestock, N.: withdrew ativan qty 1 (4 West cab) for rm438, giving 2 mg (1 mL)
+#22 1030 Ulvenne Stanforth: pulled HM 2 mg x1 from 5E for rm515, 1 mL ordered
+#23 1116 Stanforth, U.: rm538: oxyCODONE two tabs pulled from 5E; for 5 mg dose
+#24 1137 Halvene Treharne: fire drill on the floor, cabinets locked during drill
+#25 1151 Stanforth, U.: dropped 1 unopened oxy IR in return bin - #23
+#26 1158 Varcoe, Y.: pulled oxy 5 mg x2 from 4W for pt 421, giving 10mg
+#27 1225 Ambrel Kenderdine: pharmacy restock: 5 East morphine x12
+#28 1259 Ivarra Edrington: took two carpujects morphine from 6N for rm634. gave 6mg (1.5mL)
+#29 1322 D. Elsworthy: removed one tab oxyCODONE 5E for rm500 - giving 5mg
+#30 1337 I. Edrington: wasted half the carpuject (2 mg) MSO4 from entry 28, witness Ulvenne Stanforth
+#31 1347 N. Jestock: 4W: wd oxycodone-APAP two tabs rm408 (for a 5mg dose)
+#32 1405 Edrington, I.: pulled Ativan x 1 from 6 North for rm 628, for 1mg (0.5mL) dose. wasted 1.5 mg, w/ Xandrel RPh
+#33 1408 N. Jestock: my 1347 percocet: one oxycodone/APAP into the return bin, sealed
+#34 1411 Jestock, N.: transfer 2 MSO4 4 mg carpuject 4 West to 5E
+#35 1425 Treharne, H.: transferring two HM 2 mg from 5E over to 4W
+#36 1434 Elsworthy, D.: withdrew fentanyl x 2 (5 East cab) for rm 508, dose 3 mL. wasted 1ml, witnessed by O. Ivarsen
+#37 1435 Stanforth, U.: transfer entry 34 in: morph x2 to 5E pocket
+#38 1446 Nerith Jestock: rec'd transfer entry 35: 2 dilaudid 2 mg/1 mL into 4 West
+#39 1447 N. Jestock: RPh paged about the tube station on 4W, working again
+#40 1458 H. Treharne: loaded 9 HYDROmorphone into 6 North
+#41 1503 O. Ivarsen: LATE ENTRY for 14:27: 6N: wd HM one carpuject pt 634 (for 0.5mg, 0.25mL dose). wasted rest (0.75ml), Kenderdine witnessed
+#42 1507 Stanforth, U.: pulled HM 2mg carpuject qty 1 from 5E for rm508, gave 1.5 mg
+#43 1510 Yselle Varcoe: 4W - ativan 2mg vial qty 1 out for rm426, gave 1mg
+#44 1518 Ulvenne Stanforth: line #42 waste - 0.5 mg, witnessed by Ivarsen RN
+#45 1518 Ivarsen, O.: withdrew lorazepam 2mg vial one vial (6 North cab) for rm628, dose 0.5 mg
+#46 1523 I. Edrington: amend #32: dose 0.25ml
+#47 1524 Oderin Ivarsen: remainder of the pt 628 lorazepam wasted (1.5 mg/0.75 mL), I Edrington witnessed
+#48 1532 Varcoe, Y.: remainder of the rm426 Ativan wasted (1mg, 0.5mL), wit. Halvene CPhT
+#49 1536 D. Elsworthy: took 1 carpuject morphine from 5E for pt 500.
+#50 1550 Jestock, N.: removed two tabs oxycodone/APAP 4W for pt 408 - giving 5 mg
+#51 1601 Halvene Treharne: loaded 13 MSO4 4mg/1mL into 4 West
+#52 1604 N. Jestock: wasting 5 mg left from line #50. Ulvenne Stanforth witnessed
+#53 1623 Edrington, I.: 6N - ativan 2mg vial x1 out for room 631, dose 1mg
+#54 1651 A. Kenderdine: 4W cabinet screen cleaned, touch calibration ok
+#55 1701 U. Stanforth: Late entry (1627): 5E: wd oxyCODONE 5mg tab 2 tabs rm 517
+#56 1702 Oderin Ivarsen: took one vial versed from 6 North for rm622. 2mg (2mL) ordered
+#57 1703 I. Edrington: waste from the pt 631 ativan: half the vial (1 mg), wit. Ulvenne Stanforth RN
+#58 1722 Varcoe, Y.: removed one tab Roxicodone 4 West for pt 438
+#59 1752 Delvina Elsworthy: 5 East - oxy/APAP 5/325 x2 out for rm515
+#60 1801 Y. Varcoe: 4W - oxycodone-APAP 5/325 1 tab out for rm419, giving 5 mg
+#61 1810 I. Edrington: withdrew oxy 5mg tab one tab (6N cab) for room 622, giving 5mg
+#62 1816 U. Stanforth: withdrew oxycodone 5 mg 1 tab (5 East cab) for rm 515, for a 5mg dose
+#63 1829 Stanforth, U.: pt 515: Roxicodone one tab pulled from 5 East; dose 5 mg
+#64 1831 Jestock, N.: took qty 1 morphine 4mg from 4 West for rm 422. gave 1 mg/0.25 mL
+#65 1857 N. Jestock: waste from my 1831 pull: 3 mg/0.75 mL, witnessed by Y. Varcoe

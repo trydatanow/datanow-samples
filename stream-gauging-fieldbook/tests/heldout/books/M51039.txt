@@ -1,0 +1,58 @@
+Q-meas HS-117 -- Larch Run blw Tolley Mill
+Date 2026-07-17   Party: J. Aubry / S. Quillan
+Method: wading, tag line; stations from IP on left bank; units feet
+Meter s/n 4410
+gage ht 9.30 ft @ 11:11 am
+Left edge of water at 11.5, zero depth
+Vert at 16.5, depth 0.55
+    0.6  30 rev  51.7 sec
+Vert at 18.5, depth 0.70
+    0.6  34 rev  42.3 sec
+Vert at 21.0, depth 0.85
+    .6  69 rev  64.9 sec
+Vert at 29.5, depth 1.30
+    6/10  70 rev  45.0 sec
+Vert at 32.5, depth 1.40
+    0.6  91 rev  53.2 sec
+Vert at 36.0, depth 1.50
+    six-tenths  105 rev  55.5 sec
+Vert at 40.0, depth 1.55
+    6/10  79 rev  40.6 sec
+    angle 12 deg
+Vert at 43.0, depth 1.60
+    60%  87 rev  41.6 sec
+Vert at 46.0, depth 1.60
+    .6  112 rev  55.9 sec
+    12° to normal
+Vert at 49.0, depth 1.60
+    .6  90 rev  42.2 sec
+Vert at 52.5, depth 1.55
+    0.6  131 rev  57.6 sec
+Vert at 56.0, depth 1.50
+    60%  107 rev  48.3 sec
+Vert at 64.5, depth 1.35
+    .6  108 rev  50.0 sec
+Vert at 67.5, depth 1.30
+    60%  85 rev  40.9 sec
+Vert at 69.0, depth 1.30
+    0.6  86 rev  40.6 sec
+all readings in metres from here (tag swapped)
+Vert at 21.7, depth 0.38
+    .6  116 rev  56.2 sec
+Vert at 26.1, depth 0.32
+    6/10  99 rev  64.6 sec
+VOID Sta 26.1: d=0.32; six-tenths 107r 64.6s
+Vert at 28.0, depth 0.29
+    60%  72 rev  51.7 sec
+Vert at 29.1, depth 0.26
+    six-tenths  56 rev  51.3 sec
+    angle coeff .96
+Vert at 29.7, depth 0.24
+    six-tenths  57 rev  56.7 sec
+Vert at 30.3, depth 0.22
+    60%  50 rev  57.4 sec
+Vert at 31.0, depth 0.19
+    .6  46 rev  64.1 sec
+    ang coef 0.94
+REW 32.9 depth 0.03 (wall)
+Gauge 2.820 m 12:32 pm

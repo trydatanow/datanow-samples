@@ -1,0 +1,12 @@
+Expense notes - Elske Quarlow - trip to Thornmere
+
+C6999: airfare
+C7007: breakfast split two ways
+C7009: took K. Odrisk from Brindlewick to lunch, tip was GBP 5.66
+C7018: train
+C7022: cab to the office
+C7023: rideshare, lost the receipt
+L1: the 3rd: cab to the office, £20.32
+L2: Sun: rideshare, GBP 10.97, lost the receipt
+L3: the 3rd: airport train, £8.46 (receipt lost)
+L4: taxi, Sun, GBP 12.15

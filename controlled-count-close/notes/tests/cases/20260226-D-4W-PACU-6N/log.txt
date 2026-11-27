@@ -1,0 +1,72 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 4W / PACU / 6N
+Day shift 2026-02-26 0700 to 1900
+
+#1 0702 Varcoe, I.: start of shift, cabinets checked online
+#2 0710 Treharne, J.: 6 North - Versed 2mg vial 1 vial out for room 606, for a 1 mg dose. wasted 1 mg (1 mL), no witness available, will get cosign
+#3 0712 Kenderdine, X.: bay 13: HYDROmorphone qty 1 pulled from PACU
+#4 0801 Pimbury, B.: withdrew LORazepam 1 vial (4 West cab) for pt 405, for a 0.25 mL dose
+#5 0811 E. Wimbourne: pulled morphine x1 from 6N for rm622, 2mg (0.5mL) ordered
+#6 0813 Oderin Ivarsen: room 436: oxycodone 1 tab pulled from 4 West; dose 2.5 mg
+#7 0815 Ivarsen, O.: wasted 1/2 tab oxy IR from #6, need cosign
+#8 0815 O. Ivarsen: 4 West - Roxicodone 1 tab out for rm 436, dose 2.5 mg
+#9 0829 F. Brightmore: removed x 1 midazolam PACU for bay 13 - gave 0.5ml; 1.5 mg/1.5 mL wasted, witness Varcoe
+#10 0830 Brisande Pimbury: waste from the 0801 pull: 1.5mg (0.75mL), witness to follow
+#11 0842 Caddowen Brockless: loaded 13 fentanyl into PACU
+#12 0847 Ivarra Varcoe: disregard #8, double charted (same as #6)
+#13 0847 Brisande Pimbury: 4 West: wd ativan 2mg/mL qty 1 rm429 (1mg, 0.5mL ordered), wasted rest (0.5 mL), w/ O. Ivarsen
+#14 0847 Kenderdine, X.: co-sign for B. Pimbury's waste at #10
+#15 0847 C. Brockless: loaded 4 LORazepam 2mg vial into 4W
+#16 0901 Elvarra Wimbourne: wasting 2 mg/0.5 mL left from the room 622 morphine. Varcoe witnessed
+#17 0907 I. Varcoe: void at #12 was done in error, disregard #12; #8 stands
+#18 0912 Kenderdine, X.: witnessing waste #7 for Oderin Ivarsen
+#19 0918 X. Kenderdine: PACU: wd HM 2 mg two carpujects bay 10 (for a 2 mg dose)
+#20 0937 Faruel Brightmore: withdrew hydromorphone qty 1 (PACU cab) for bay 8, for a 0.25ml dose. waste 0.75ml wit. Ivarra
+#21 0940 X. Kenderdine: took qty 1 midazolam 2mg/2mL from PACU for bay 2. giving 0.5mg (0.5mL)
+#22 0940 Faruel Brightmore: took x 1 Dilaudid 2mg/mL from PACU for bay 2. for a 2mg (1mL) dose
+#23 0951 Elvarra Wimbourne: witnessed waste for #2 (Jessaly), cosigning
+#24 1007 Kenderdine, X.: correction #19 - qty 1 (not 2)
+#25 1014 Xandrel Kenderdine: waste from #21: 1 mg (1 mL), witness I Varcoe
+#26 1019 J. Treharne: room 624: midaz 2 mg/2 mL x 1 pulled from 6N; 1 mg ordered. waste 0.5mg witnessed by I Varcoe RPh
+#27 1040 X. Kenderdine: removed 1 carpuject Dilaudid 2mg PACU for bay 2 - gave 0.5 mL. wasted rest (1 mg), witness B Pimbury
+#28 1040 O. Ivarsen: biomed called, 4W drawer 3 sticking, still usable
+#29 1100 Caddowen Brockless: 6N refill - 4 MSO4 4mg loaded to pocket
+#30 1120 B. Pimbury: withdrew Dilaudid 2mg carpujet x1 (4 West cab) for room 413, dose 1 mg/0.5 mL
+#31 1134 C. Brockless: 4W HM x2 pulled, sent to main pharmacy - par change
+#32 1135 Wimbourne, E.: rm 610: ativan 2mg/mL 1 vial pulled from 6N; for a 0.5 mL dose
+#33 1135 J. Treharne: amend #26: waste amount half the vial (1 mg)
+#34 1138 Pimbury, B.: waste from entry 30: 0.5 mL, witnessed by Xandrel Kenderdine RN
+#35 1149 Varcoe, I.: 4W cabinet rebooted after network blip, back up 2 min later
+#36 1201 Jessaly Treharne: *late* 1004 - pt 620: morphine 4mg/1mL one carpuject pulled from 6 North; for 4 mg (1 mL) dose
+#37 1204 C. Brockless: loaded 6 Roxicodone into 4W
+#38 1216 Oderin Ivarsen: pharmcy notified that 4 West is low on par, will check at next run
+#39 1239 X. Kenderdine: PACU: wd morphine 4mg/1mL qty 2 bay 8 (giving 1.5ml)
+#40 1259 Kenderdine, X.: bay 8: morphine two carpujects pulled from PACU; for 1.5 mL dose
+#41 1303 Brockless, C.: sent 4 morph 4 mg to PACU from 6N cab (transfer)
+#42 1304 Xandrel Kenderdine: PACU - midazolam x 1 out for bay 6, gave 1mg (1mL), wasted rest (1 mL), wit. F. Brightmore RN
+#43 1313 X. Kenderdine: #21 dose given should read 1 mL (not 0.5 mg)
+#44 1334 C. Brockless: 4W: HYDROmorphone x1 out to PACU (transfer)
+#45 1348 O. Ivarsen: LATE ENTRY for 11:32: 4W - morphine 4 mg qty 1 out for rm 433, giving 4mg (1mL)
+#46 1353 Faruel Brightmore: received 3 morph 4 mg carpuject from 6N (#41), loaded in PACU - 4 sent, 3 arrived
+#47 1358 F. Brightmore: PACU - HM qty 1 out for bay 8, gave 0.5mg
+#48 1359 Pimbury, B.: room 416: lorazepam x1 pulled from 4W; for a 2mg (1mL) dose
+#49 1359 Elvarra Wimbourne: 6 North: wd morphine 4 mg carpuject x 1 rm620 (giving 0.75ml), remaining 1mg (0.25mL) wasted, witnessed by Ivarra Varcoe
+#50 1408 Faruel Brightmore: remainder of line #47 wasted (1.5mg), wit. Ivarra
+#51 1416 Elvarra Wimbourne: withdrew Ativan x 1 (6 North cab) for rm 624, for 0.5 mg dose, remaining 1.5mg wasted, witnessed by Ivarra RPh
+#52 1416 Wimbourne, E.: took qty 1 midaz from 6 North for room 624.
+#53 1424 C. Brockless: PACU refill - 4 morphine loaded to pocket
+#54 1445 E. Wimbourne: re #32: dose charted 1mg (0.5mL) in error, actual 1ml
+#55 1459 Xandrel Kenderdine: #40 entered in error (dup of #39), disregard
+#56 1500 Jessaly Treharne: pulled oxycodone 5mg 2 tabs from 6 North for rm 622
+#57 1505 Xandrel Kenderdine: received 1 HM 2mg from 4W (#44), loaded in PACU
+#58 1610 Treharne, J.: pulled morphine 4 mg carpuject x 1 from 6N for rm610, gave 2mg (0.5mL)
+#59 1617 J. Treharne: room 607: morphine 4 mg carpuject qty 2 pulled from 6N; gave 3mg (0.75mL), wasted 1 mg, witness E. Wimbourne
+#60 1627 C. Brockless: removed 1 midaz 2 mg/2 mL from PACU for return to pharmacy (lot recall)
+#61 1628 Elvarra Wimbourne: unit huddle, nothing for the log
+#62 1636 Kenderdine, X.: PACU - morph 4 mg qty 1 out for bay 13, for 1mg (0.25mL) dose
+#63 1655 Jessaly Treharne: entry 58 waste - half the carpuject (2 mg), witnessed by Ivarra
+#64 1720 X. Kenderdine: wasted 3mg (0.75mL) morphine from #62, w/ Faruel RN
+#65 1725 J. Treharne: took qty 1 Versed 2 mg/2 mL from 6 North for rm 623. 2 mg (2 mL) ordered
+#66 1757 Brisande Pimbury: removed x1 LORazepam 4 West for rm 416 - 2mg (1mL) ordered
+#67 1759 Elvarra Wimbourne: rm606: oxycodone x1 pulled from 6 North; giving 2.5 mg, wasted half tab, cosign pending
+#68 1810 B. Pimbury: room 405: hydromorph one carpuject pulled from 4 West; 2 mg ordered
+#69 1844 O. Ivarsen: #59 morph: talked to pharmcy, resolved on our end

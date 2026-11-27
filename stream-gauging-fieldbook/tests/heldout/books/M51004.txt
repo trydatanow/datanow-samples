@@ -1,0 +1,62 @@
+Q-meas HS-412 -- Wrennet Fork abv Kettering Falls
+Date 2026-06-04   Party: M. Pevensley
+Method: wading, tag line; stations from IP on left bank; units metres
+Using meter #OTT-58214
+12:59 gage reads 2.913 m
+water's edge right bank 37.3, nil depth
+Vert at 35.0, depth 0.29
+    six-tenths  75 rev  55.3 sec
+    ang coef 0.94
+Vert at 33.9, depth 0.35
+    60%  122 rev  69.6 sec
+    angle coeff .91
+Vert at 33.1, depth 0.39
+    6/10  100 rev  48.0 sec
+Vert at 31.0, depth 0.44
+    60%  172 rev  61.0 sec
+Vert at 28.3, depth 0.49
+    six-tenths  200 rev  62.5 sec
+    cf .94
+Vert at 27.5, depth 0.51
+    six-tenths  213 rev  59.9 sec
+Vert at 26.4, depth 0.53
+    six-tenths  208 rev  57.5 sec
+Vert at 24.7, depth 0.56
+    six-tenths  145 rev  41.5 sec
+Vert at 22.4, depth 0.62
+    60%  218 rev  59.7 sec
+Vert at 21.8, depth 0.63
+    0.6  201 rev  51.2 sec
+Sta 21.7: d=0.63; 6/10 210r 51.2s   <- scratch this, weed on cups
+Vert at 19.5, depth 0.69
+    60%  184 rev  45.1 sec
+    coef 0.97
+Vert at 18.7, depth 0.70
+    60%  208 rev  52.4 sec
+Vert at 17.8, depth 0.71
+    6/10  172 rev  44.3 sec
+[crossed out] Sta 17.7: d=0.71; 0.6 179r 44.3s
+Vert at 16.7, depth 0.72
+    60%  183 rev  46.5 sec
+Vert at 15.2, depth 0.71
+    60%  145 rev  40.1 sec
+Vert at 13.5, depth 0.67
+    0.6  146 rev  42.1 sec
+Units now feet
+Vert at 37.0, depth 1.90
+    .6  187 rev  66.7 sec
+Vert at 34.0, depth 1.70
+    six-tenths  111 rev  41.5 sec
+[crossed out] Sta 34.0: d=1.70; 6/10 109r 41.5s
+Vert at 30.5, depth 1.50
+    six-tenths  137 rev  58.1 sec
+Vert at 28.0, depth 1.30
+    0.6  130 rev  65.7 sec
+Vert at 26.0, depth 1.15
+    6/10  109 rev  63.6 sec
+Vert at 23.5, depth 0.95
+    60%  95 rev  64.4 sec
+Vert at 21.0, depth 0.70
+    .6  56 rev  57.7 sec
+LEW 16.5 (sloping bank, dry)
+gage ht 9.54 ft @ 2:33 pm

@@ -1,0 +1,10 @@
+Expense notes - Saoirse Vantrell - trip to Minohara
+
+C6976: flight Corriston-Minohara
+C6981: client lunch with Niamh (Tessaly)
+C6977: 1 night, minibar ¥4630 personal
+C6990: client breakfast (Pemberline), 4 guests + me, tip was JPY 3,860
+C6998: dinner, just me, bar 1,190 yen not claimed
+C7004: airport parking
+L1: paid cash Sep 12: lnch w/ E. Orsley, my 1/2 only, beer 2,300 yen (not claiming), Evander paid the tip, 9,380 JPY
+L2: correction to C6981: 0 guests, not 1 guest

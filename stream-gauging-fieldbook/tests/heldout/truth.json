@@ -1,0 +1,362 @@
+{
+ "M51000": {
+  "discharge_m3s": 108.302472075,
+  "area_m2": 80.319323232,
+  "mean_velocity_ms": 1.348398713,
+  "mean_gauge_height_m": 3.207591375
+ },
+ "M51001": {
+  "discharge_m3s": 2.358521332,
+  "area_m2": 3.246884352,
+  "mean_velocity_ms": 0.726395238,
+  "mean_gauge_height_m": 3.104835632
+ },
+ "M51002": {
+  "discharge_m3s": 27.278304905,
+  "area_m2": 47.450741416,
+  "mean_velocity_ms": 0.574876263,
+  "mean_gauge_height_m": 1.753872
+ },
+ "M51003": {
+  "discharge_m3s": 2.327345156,
+  "area_m2": 7.5585,
+  "mean_velocity_ms": 0.307910982,
+  "mean_gauge_height_m": 3.478708738
+ },
+ "M51004": {
+  "discharge_m3s": 13.120849401,
+  "area_m2": 16.02403396,
+  "mean_velocity_ms": 0.818823115,
+  "mean_gauge_height_m": 2.910396
+ },
+ "M51005": {
+  "discharge_m3s": 8.928138959,
+  "area_m2": 7.5195,
+  "mean_velocity_ms": 1.187331466,
+  "mean_gauge_height_m": 0.925
+ },
+ "M51006": {
+  "discharge_m3s": 35.136011576,
+  "area_m2": 80.754,
+  "mean_velocity_ms": 0.435099333,
+  "mean_gauge_height_m": 0.700591398
+ },
+ "M51007": {
+  "discharge_m3s": 15.793157863,
+  "area_m2": 11.641,
+  "mean_velocity_ms": 1.35668395,
+  "mean_gauge_height_m": 3.029086957
+ },
+ "M51008": {
+  "discharge_m3s": 12.226325441,
+  "area_m2": 9.936,
+  "mean_velocity_ms": 1.230507794,
+  "mean_gauge_height_m": 3.117420732
+ },
+ "M51009": {
+  "discharge_m3s": 2.157141646,
+  "area_m2": 3.840254896,
+  "mean_velocity_ms": 0.561718351,
+  "mean_gauge_height_m": 1.8911878
+ },
+ "M51010": {
+  "discharge_m3s": 7.630348298,
+  "area_m2": 11.7155,
+  "mean_velocity_ms": 0.651303683,
+  "mean_gauge_height_m": 3.349865854
+ },
+ "M51011": {
+  "discharge_m3s": 29.775916697,
+  "area_m2": 43.703215912,
+  "mean_velocity_ms": 0.681320953,
+  "mean_gauge_height_m": 2.133718864
+ },
+ "M51012": {
+  "discharge_m3s": 59.286146352,
+  "area_m2": 61.341554736,
+  "mean_velocity_ms": 0.966492398,
+  "mean_gauge_height_m": 2.262337895
+ },
+ "M51013": {
+  "discharge_m3s": 16.004738294,
+  "area_m2": 47.8355,
+  "mean_velocity_ms": 0.334578677,
+  "mean_gauge_height_m": 1.579787879
+ },
+ "M51014": {
+  "discharge_m3s": 18.993017773,
+  "area_m2": 19.679186448,
+  "mean_velocity_ms": 0.965132264,
+  "mean_gauge_height_m": 1.341471692
+ },
+ "M51015": {
+  "discharge_m3s": 3.854098581,
+  "area_m2": 7.689,
+  "mean_velocity_ms": 0.501248352,
+  "mean_gauge_height_m": 2.887536145
+ },
+ "M51016": {
+  "discharge_m3s": 41.982334051,
+  "area_m2": 94.445230464,
+  "mean_velocity_ms": 0.444515132,
+  "mean_gauge_height_m": 2.0955
+ },
+ "M51017": {
+  "discharge_m3s": 61.191478261,
+  "area_m2": 66.177,
+  "mean_velocity_ms": 0.92466383,
+  "mean_gauge_height_m": 1.313485849
+ },
+ "M51018": {
+  "discharge_m3s": 9.094548377,
+  "area_m2": 11.6999766,
+  "mean_velocity_ms": 0.777313382,
+  "mean_gauge_height_m": 3.09372
+ },
+ "M51019": {
+  "discharge_m3s": 12.441496356,
+  "area_m2": 10.530403784,
+  "mean_velocity_ms": 1.181483314,
+  "mean_gauge_height_m": 3.042507273
+ },
+ "M51020": {
+  "discharge_m3s": 86.335530948,
+  "area_m2": 88.5975,
+  "mean_velocity_ms": 0.974469155,
+  "mean_gauge_height_m": 3.465534483
+ },
+ "M51021": {
+  "discharge_m3s": 4.416514279,
+  "area_m2": 8.9515,
+  "mean_velocity_ms": 0.493382593,
+  "mean_gauge_height_m": 2.693894231
+ },
+ "M51022": {
+  "discharge_m3s": 4.215420305,
+  "area_m2": 3.798573048,
+  "mean_velocity_ms": 1.109737855,
+  "mean_gauge_height_m": 0.459909333
+ },
+ "M51023": {
+  "discharge_m3s": 5.002999843,
+  "area_m2": 7.6056642,
+  "mean_velocity_ms": 0.657799202,
+  "mean_gauge_height_m": 0.619313935
+ },
+ "M51024": {
+  "discharge_m3s": 78.593714494,
+  "area_m2": 61.534328544,
+  "mean_velocity_ms": 1.277233641,
+  "mean_gauge_height_m": 2.886054947
+ },
+ "M51025": {
+  "discharge_m3s": 48.662705046,
+  "area_m2": 46.464,
+  "mean_velocity_ms": 1.047320615,
+  "mean_gauge_height_m": 1.627
+ },
+ "M51026": {
+  "discharge_m3s": 3.176136304,
+  "area_m2": 10.4185,
+  "mean_velocity_ms": 0.304855431,
+  "mean_gauge_height_m": 1.035443878
+ },
+ "M51027": {
+  "discharge_m3s": 69.714825678,
+  "area_m2": 62.045476104,
+  "mean_velocity_ms": 1.123608522,
+  "mean_gauge_height_m": 1.327767304
+ },
+ "M51028": {
+  "discharge_m3s": 47.842298529,
+  "area_m2": 79.477389432,
+  "mean_velocity_ms": 0.601961122,
+  "mean_gauge_height_m": 3.1938468
+ },
+ "M51029": {
+  "discharge_m3s": 22.954292479,
+  "area_m2": 15.9685,
+  "mean_velocity_ms": 1.437473305,
+  "mean_gauge_height_m": 1.118987342
+ },
+ "M51030": {
+  "discharge_m3s": 53.074935603,
+  "area_m2": 93.7615,
+  "mean_velocity_ms": 0.566063209,
+  "mean_gauge_height_m": 1.631953488
+ },
+ "M51031": {
+  "discharge_m3s": 5.902055223,
+  "area_m2": 7.715597472,
+  "mean_velocity_ms": 0.764951158,
+  "mean_gauge_height_m": 0.727941913
+ },
+ "M51032": {
+  "discharge_m3s": 5.562538946,
+  "area_m2": 8.414427088,
+  "mean_velocity_ms": 0.66107162,
+  "mean_gauge_height_m": 1.860736
+ },
+ "M51033": {
+  "discharge_m3s": 55.030040386,
+  "area_m2": 42.757169544,
+  "mean_velocity_ms": 1.28703656,
+  "mean_gauge_height_m": 3.068077009
+ },
+ "M51034": {
+  "discharge_m3s": 3.909717868,
+  "area_m2": 3.7165,
+  "mean_velocity_ms": 1.051989202,
+  "mean_gauge_height_m": 0.615936782
+ },
+ "M51035": {
+  "discharge_m3s": 21.341288304,
+  "area_m2": 17.8755,
+  "mean_velocity_ms": 1.193884831,
+  "mean_gauge_height_m": 3.405075758
+ },
+ "M51036": {
+  "discharge_m3s": 159.085503156,
+  "area_m2": 204.286028136,
+  "mean_velocity_ms": 0.778739029,
+  "mean_gauge_height_m": 0.510128
+ },
+ "M51037": {
+  "discharge_m3s": 161.269359788,
+  "area_m2": 128.227443224,
+  "mean_velocity_ms": 1.257682098,
+  "mean_gauge_height_m": 1.821394303
+ },
+ "M51038": {
+  "discharge_m3s": 10.27065585,
+  "area_m2": 11.141729888,
+  "mean_velocity_ms": 0.92181878,
+  "mean_gauge_height_m": 0.662684
+ },
+ "M51039": {
+  "discharge_m3s": 5.271490734,
+  "area_m2": 10.023867704,
+  "mean_velocity_ms": 0.525893885,
+  "mean_gauge_height_m": 2.82732
+ },
+ "M51040": {
+  "discharge_m3s": 17.306229673,
+  "area_m2": 12.305299472,
+  "mean_velocity_ms": 1.406404591,
+  "mean_gauge_height_m": 2.786412
+ },
+ "M51041": {
+  "discharge_m3s": 12.656273969,
+  "area_m2": 9.413254784,
+  "mean_velocity_ms": 1.344516244,
+  "mean_gauge_height_m": 2.197761067
+ },
+ "M51042": {
+  "discharge_m3s": 4.995485444,
+  "area_m2": 11.173,
+  "mean_velocity_ms": 0.447103324,
+  "mean_gauge_height_m": 0.986829787
+ },
+ "M51043": {
+  "discharge_m3s": 176.430704869,
+  "area_m2": 201.8825,
+  "mean_velocity_ms": 0.87392768,
+  "mean_gauge_height_m": 1.1275
+ },
+ "M51044": {
+  "discharge_m3s": 152.223836126,
+  "area_m2": 187.5745,
+  "mean_velocity_ms": 0.811538008,
+  "mean_gauge_height_m": 2.825924242
+ },
+ "M51045": {
+  "discharge_m3s": 4.116518917,
+  "area_m2": 3.795260592,
+  "mean_velocity_ms": 1.084647238,
+  "mean_gauge_height_m": 0.850589748
+ },
+ "M51046": {
+  "discharge_m3s": 2.60708042,
+  "area_m2": 2.76775832,
+  "mean_velocity_ms": 0.941946557,
+  "mean_gauge_height_m": 1.512654182
+ },
+ "M51047": {
+  "discharge_m3s": 9.070989388,
+  "area_m2": 19.415173272,
+  "mean_velocity_ms": 0.467211354,
+  "mean_gauge_height_m": 1.735196429
+ },
+ "M51048": {
+  "discharge_m3s": 0.946137037,
+  "area_m2": 1.6595,
+  "mean_velocity_ms": 0.570133797,
+  "mean_gauge_height_m": 0.831
+ },
+ "M51049": {
+  "discharge_m3s": 58.397191494,
+  "area_m2": 66.181830304,
+  "mean_velocity_ms": 0.882374985,
+  "mean_gauge_height_m": 3.048316105
+ },
+ "M51050": {
+  "discharge_m3s": 2.794404898,
+  "area_m2": 3.93131412,
+  "mean_velocity_ms": 0.710806822,
+  "mean_gauge_height_m": 1.735370682
+ },
+ "M51051": {
+  "discharge_m3s": 6.146793005,
+  "area_m2": 12.648748896,
+  "mean_velocity_ms": 0.485960553,
+  "mean_gauge_height_m": 0.605939258
+ },
+ "M51052": {
+  "discharge_m3s": 3.474775375,
+  "area_m2": 11.137913208,
+  "mean_velocity_ms": 0.311977236,
+  "mean_gauge_height_m": 2.810418128
+ },
+ "M51053": {
+  "discharge_m3s": 2.891656283,
+  "area_m2": 3.616250832,
+  "mean_velocity_ms": 0.799628239,
+  "mean_gauge_height_m": 1.644358829
+ },
+ "M51054": {
+  "discharge_m3s": 6.934957673,
+  "area_m2": 6.752624696,
+  "mean_velocity_ms": 1.027001793,
+  "mean_gauge_height_m": 3.037546112
+ },
+ "M51055": {
+  "discharge_m3s": 50.47007098,
+  "area_m2": 36.874377864,
+  "mean_velocity_ms": 1.368702983,
+  "mean_gauge_height_m": 2.448831262
+ },
+ "M51056": {
+  "discharge_m3s": 8.544552401,
+  "area_m2": 10.0345,
+  "mean_velocity_ms": 0.851517505,
+  "mean_gauge_height_m": 2.950018868
+ },
+ "M51057": {
+  "discharge_m3s": 8.799903103,
+  "area_m2": 16.958,
+  "mean_velocity_ms": 0.518923405,
+  "mean_gauge_height_m": 0.882196809
+ },
+ "M51058": {
+  "discharge_m3s": 19.565020526,
+  "area_m2": 56.485631568,
+  "mean_velocity_ms": 0.346371634,
+  "mean_gauge_height_m": 2.665452
+ },
+ "M51059": {
+  "discharge_m3s": 87.795230848,
+  "area_m2": 136.552372056,
+  "mean_velocity_ms": 0.642941822,
+  "mean_gauge_height_m": 1.003880571
+ }
+}

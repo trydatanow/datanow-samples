@@ -1,0 +1,55 @@
+CONTROLLED SUBSTANCE SHIFT LOG - cabinets 6N / 5E / PACU
+Night shift 2026-02-26 1900 to 2026-02-27 0700
+
+#1 1904 Xandrel Gastrell: shift opened, CS keys received
+#2 1940 L. Selbourne: withdrew MSO4 4mg/mL x 1 (PACU cab) for bay 14, giving 2 mg
+#3 2002 Lavisse Selbourne: waste from #2: 0.5 mL, witness Marbeck RN
+#4 2020 Nerith Zanetto: removed x 1 morphine 4mg 6 North for pt 622
+#5 2020 Ivarra Drennick: transferring one midazolam 2mg vial from 6N over to PACU
+#6 2102 D. Brightmore: PACU - fent x1 out for bay 5, giving 0.5ml
+#7 2124 M. Grenhalt: pulled 10 mg Roxicodone from 5E for rm504
+#8 2144 Delvina Brightmore: wasted 1.5 mL from the bay 5 Sublimaze, w/ Marbeck
+#9 2151 Mabriel Grenhalt: pulled hydromorphone 2 mg/mL 1 carpuject from 5E for pt 521 (late entry, happened at 2031)
+#10 2205 L. Selbourne: received 1 midazolam 2mg/2mL from 6 North (entry 5), loaded in PACU
+#11 2237 Selbourne, L.: 6 North printer jammed, label paper replaced
+#12 2238 Delvina Brightmore: withdrew morphine x2 (PACU cab) for bay 14, 6 mg ordered; wasted rest (0.5 mL), witness L. Selbourne
+#13 2249 Marbeck, N.: pulled oxy IR 5mg two tabs from 6N for rm611, 7.5mg ordered
+#14 2300 Brockless, M.: 5E - Dilaudid x 1 out for pt 513, dose .5mg; 1.5mg (0.75mL) waste in rx destroyer, wit. Elvarra Underhay
+#15 2314 Ivarra Drennick: PACU restock fentanyl 100 mcg vial +15
+#16 2324 Marbeck, N.: wasting half a tab left from #13. wit. Elvarra RPh
+#17 2326 Selbourne, L.: bay 11: HM 2mg x 1 pulled from PACU; for 0.5 mg/0.25 mL dose
+#18 2331 X. Gastrell: fire drill on the floor, cabinets locked during drill
+#19 2334 Nerith Zanetto: took qty 1 lorazepam from 6 North for room 617. for a 0.5ml dose
+#20 2335 Lavisse Selbourne: line #17: wasted 1 mg, w/ N Marbeck
+#21 2354 Zanetto, N.: waste from line #19: 1mg, Mabriel witnessed
+#22 0013 Nerith Zanetto: 6N: wd oxy IR x1 room 636 (2.5mg ordered)
+#23 0025 Ivarra Drennick: 6 North restock LORazepam 2mg +8
+#24 0037 Morvenna Brockless: 5 East: wd MSO4 4 mg carpuject qty 1 pt 512 (dose 4mg, 1mL)
+#25 0056 Nerith Zanetto: #22 waste - 1/2 tab, Elvarra Underhay witnessed
+#26 0110 M. Grenhalt: Late entry (0000): pulled fentanyl 100 mcg/2 mL 1 vial from 5E for pt 521, gave 25 mcg
+#27 0120 Brightmore, D.: PACU - dilaudid 2mg x1 out for bay 1, for 2 mg (1 mL) dose
+#28 0121 M. Grenhalt: remainder of entry 26 wasted (1.5 mL), E Underhay RPh witnessed
+#29 0121 L. Selbourne: correction to #17: dose should be 1 mg, not 0.5mg
+#30 0213 N. Zanetto: pt 622: morphine 4mg 1 carpuject pulled from 6N (late entry, happened at 01:40)
+#31 0225 Drennick, I.: 6N restock lorazepam 2mg vial +10
+#32 0236 Nerith Zanetto: 6N - Dilaudid 2 mg/1 mL one carpuject out for room 636, dose 2 mg (1 mL)
+#33 0326 Mabriel Grenhalt: pulled morph 4mg 1 carpuject from 5E for pt 501, 1 mg ordered
+#34 0332 Mabriel Grenhalt: wasted 0.75ml MSO4 from #33, witnessed by Ivarra Drennick CPhT
+#35 0355 L. Selbourne: RPh paged about the tube station on PACU, working again
+#36 0401 N. Zanetto: pulled dilaudid 2 mg one carpujet from 6N for rm 611, dose 0.5 mg
+#37 0429 N. Zanetto: remainder of entry 36 wasted (1.5 mg/0.75 mL), witness M. Grenhalt RN
+#38 0431 D. Brightmore: PACU: wd hydromorphone x1 bay 5
+#39 0435 N. Zanetto: removed qty 1 morphine 6 North for rm 621 - for a 1ml dose
+#40 0437 Grenhalt, M.: Late entry (0355): took x 1 morphine 4mg from 5E for rm 504. 0.5ml ordered. remaining 2 mg wasted, witnessed by N. Marbeck
+#41 0452 Grenhalt, M.: amend #34: witness M Brockless
+#42 0502 D. Brightmore: removed x1 morph 4mg/1mL PACU for bay 7 - 4mg ordered
+#43 0509 Brightmore, D.: took x2 fentaNYL 50 mcg/mL from PACU for bay 14. 150 mcg ordered
+#44 0527 D. Brightmore: my 05:09 pull: wasted 75 mcg, Selbourne RN witnesed
+#45 0536 Lavisse Selbourne: PACU: wd midazolam 1mg/mL one vial bay 3 (dose 0.5 mg/0.5 mL)
+#46 0542 Ivarra Drennick: loaded 4 oxycodone into 5E
+#47 0543 M. Brockless: removed one tab oxyCODONE 5E for rm 501 - 2.5 mg ordered. wasted rest (1/2 tab), witness Elvarra Underhay
+#48 0552 D. Brightmore: bay 3: MSO4 two carpujects pulled from PACU; dose 0.5ml; wasted 2 mg, wit. Marbeck
+#49 0603 Mabriel Grenhalt: PACU cabinet screen cleaned, touch calibration ok
+#50 0613 Lavisse Selbourne: wasting 1.5ml left from the bay 3 midaz. w/ Gastrell
+#51 0615 M. Grenhalt: took x1 fentanyl from 5E for pt 512. gave 75mcg
+#52 0616 Mabriel Grenhalt: wasted 0.5ml fentaNYL from entry 51, Morvenna witnessed

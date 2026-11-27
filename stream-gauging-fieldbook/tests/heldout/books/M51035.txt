@@ -1,0 +1,48 @@
+Q-meas HS-538 -- Owlsmoor Ck at Pellam Rd
+Date 2026-05-28   Party: D. Merrowby / L. Vellacott
+Method: wading, tag line; stations from IP on left bank; units metres
+Using meter #21447
+12:19 pm gage reads 3.411 m
+LEW @ 2.8 depth 0
+4.8 / 0.31 / 34 in 46.8 @ .6
+5.8 / 0.41 / 76 in 67.8 @ six-tenths / ang 12°
+5.8 again:
+5.8 / 0.41 / 63 in 64.7 @ 0.6 / 12 deg off normal
+[crossed out] 6.4 / 0.46 / 59 in 47.0 @ 0.6
+6.4 / 0.46 / 50 in 47.0 @ six-tenths
+7.9 / 0.57 / 101 in 68.8 @ 6/10
+8.6 / 0.62 / 66 in 43.0 @ 6/10 / angle 8 deg
+9.2 / 0.66 / 77 in 44.6 @ 60%
+11.0 / 0.64 / 120 in 64.1 @ 6/10
+11.7 / 0.76 / 92 in 43.4 @ .2, 82 in 48.7 @ 80%
+~~12.7 / 0.79 / 169 in 69.7 @ .2, 117 in 68.0 @ .8~~
+12.7 / 0.79 / 169 in 69.7 @ two-tenths, 115 in 68.0 @ .8
+13.5 / 0.80 / 154 in 67.1 @ 2/10, 95 in 55.3 @ 8/10
+14.4 / 0.80 / 134 in 52.5 @ .2, 82 in 46.4 @ eight-tenths
+from here on meter OTT-58214
+15.0 / 0.80 / 444 in 65.4 @ .2, 213 in 48.2 @ 0.8
+15.7 / 0.89 / 423 in 65.5 @ .2, 316 in 63.6 @ eight-tenths
+16.4 / 0.88 / 272 in 44.2 @ .2, 333 in 66.7 @ 0.8 / cos .91
+18.0 / 0.85 / 448 in 67.1 @ 2/10, 274 in 60.5 @ eight-tenths
+gage ht 3.404 m @ 13:18
+19.4 / 0.71 / 384 in 64.3 @ six-tenths
+20.4 / 0.68 / 238 in 41.4 @ 6/10
+VOID 20.4 / 0.68 / 238 in 41.4 @ .6
+22.3 / 0.68 / 206 in 40.5 @ .6
+23.9 / 0.59 / 236 in 43.6 @ 6/10
+24.6 / 0.57 / 298 in 60.5 @ six-tenths
+26.1 / 0.54 / 256 in 52.1 @ 6/10
+28.2 / 0.51 / 255 in 64.1 @ 6/10
+28.2 / 0.51 / 255 in 64.1 @ 60%   <- scratch this, weed on cups
+29.0 / 0.49 / 197 in 52.0 @ .6
+30.4 / 0.49 / 143 in 43.5 @ 60%
+~~30.5 / 0.44 / 143 in 43.5 @ 60%~~
+33.3 / 0.28 / 121 in 68.8 @ six-tenths
+edge @ 35.0 against concrete wall, 0.04 deep
+11.0 depth should have been 0.74
+NB depth @ 15.7 misread, s/b 0.79
+Correction: depth at 16.4 = 0.78
+NB depth @ 18.0 misread, s/b 0.75
+22.3 depth should have been 0.63
+NB depth @ 30.4 misread, s/b 0.44
+gage ht 3.399 m @ 13:58
